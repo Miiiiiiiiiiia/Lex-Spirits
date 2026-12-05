@@ -16,11 +16,18 @@ const Source = z.object({
   verification: z.string(),
   note: z.string().optional(),
 });
-const ReleaseApproval = z.object({
-  basis: z.literal("explicit-user-instruction"),
-  instruction: z.literal("直接加入正式題庫"),
-  sourceId: z.literal("source.user-provided.civil.phase2.v1"),
-});
+const ReleaseApproval = z.union([
+  z.object({
+    basis: z.literal("explicit-user-instruction"),
+    instruction: z.literal("直接加入正式題庫"),
+    sourceId: z.literal("source.user-provided.civil.phase2.v1"),
+  }),
+  z.object({
+    basis: z.literal("explicit-user-instruction"),
+    instruction: z.literal("開始逐條建立題目"),
+    sourceId: z.literal("source.user-provided.civil.general.1-13.v1"),
+  }),
+]);
 export const StatuteSchema = z.object({
   id: Id,
   lawId: Id,

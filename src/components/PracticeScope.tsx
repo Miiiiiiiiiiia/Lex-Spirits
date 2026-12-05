@@ -5,19 +5,6 @@ import {
   statutePath,
 } from "../engine/hierarchy";
 import type { ContentPack } from "../engine/schema";
-const options = [
-  { id: "tort", label: "侵權行為 · §184～§198", chapters: ["tw.civil.tort"] },
-  {
-    id: "damages",
-    label: "損害賠償 · §213～§218之1",
-    chapters: ["tw.civil.damages"],
-  },
-  {
-    id: "both",
-    label: "兩個範圍都練",
-    chapters: ["tw.civil.tort", "tw.civil.damages"],
-  },
-];
 export function PracticeScope({
   chapters,
   content,
@@ -34,6 +21,21 @@ export function PracticeScope({
   name: string;
 }) {
   const playable = playableStatutes(content);
+  const options = content.catalog.chapters
+    .filter((c) => playable.some((s) => s.chapterId === c.id))
+    .map((c) => {
+      const rows = playable.filter((s) => s.chapterId === c.id);
+      return {
+        id: c.id,
+        label: `${c.name} · §${rows[0].number}～§${rows.at(-1)!.number}${rows.at(-1)!.suffix ? "之" + rows.at(-1)!.suffix : ""}`,
+        chapters: [c.id],
+      };
+    });
+  options.push({
+    id: "all",
+    label: "全部已建立範圍",
+    chapters: options.map((o) => o.id),
+  });
   const selected = playable.filter(
     (s) =>
       chapters.includes(s.chapterId) &&
