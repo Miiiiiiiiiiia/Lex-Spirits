@@ -81,6 +81,25 @@ export function Trial({
     q.type === "match"
       ? q.pairs!.map((p) => `${p.left} → ${p.right}`).join("；")
       : q.acceptedAnswers!.map((a) => a.join("／")).join("、");
+  const normalize = (value: string) =>
+    value.normalize("NFKC").replace(/\s/g, "").trim();
+  const blankCorrect = (index: number) =>
+    q.acceptedAnswers?.[index]?.some(
+      (answer) => normalize(answer) === normalize(values[index] ?? ""),
+    );
+  const resultClass = (correct: boolean | undefined) =>
+    answered ? (correct ? "answer-right" : "answer-wrong") : "";
+  const userAnswerText =
+    q.type === "match"
+      ? q
+          .pairs!.map(
+            (pair) =>
+              `${pair.left} → ${q.pairs!.find((p) => p.id === selectedMatches[pair.id])?.right ?? "未配對"}`,
+          )
+          .join("；")
+      : q.type === "error"
+        ? `${q.tokens?.[selectedError ?? -1] ?? "未選片段"} → ${values[0] ?? "未填答"}`
+        : values.join("、");
   function setBlank(index: number, value: string) {
     setBlanks((old) => {
       const n = [...old];
@@ -99,7 +118,9 @@ export function Trial({
           <X size={20} />
         </button>
         <div>
-          <span className="eyebrow">MEMORY TRIAL · {q.mode === "formal" ? "正式練習" : "示範"}</span>
+          <span className="eyebrow">
+            MEMORY TRIAL · {q.mode === "formal" ? "正式練習" : "示範"}
+          </span>
           <strong>{typeNames[q.type]}</strong>
         </div>
         <span className="trial-count">
@@ -129,7 +150,9 @@ export function Trial({
           {q.type === "single" && (
             <p className="law-text">
               {q.segments![0]}
-              <span className="blank-seal">{values[0] || "？"}</span>
+              <span className={`blank-seal ${resultClass(blankCorrect(0))}`}>
+                {values[0] || "？"}
+              </span>
               {q.segments![1]}
             </p>
           )}
@@ -141,6 +164,8 @@ export function Trial({
                   {i < q.acceptedAnswers!.length && (
                     <input
                       aria-label={`第${i + 1}個空格`}
+                      className={resultClass(blankCorrect(i))}
+                      aria-invalid={answered ? !blankCorrect(i) : undefined}
                       value={values[i] ?? ""}
                       disabled={!!answered}
                       placeholder={`空格 ${i + 1}`}
@@ -160,7 +185,11 @@ export function Trial({
                   key={i}
                   disabled={!!answered}
                   onClick={() => setErrorIndex(i)}
-                  className={selectedError === i ? "chosen-token" : ""}
+                  className={
+                    selectedError === i
+                      ? `chosen-token ${resultClass(i === q.errorIndex)}`
+                      : ""
+                  }
                   aria-pressed={selectedError === i}
                 >
                   {token}
@@ -169,55 +198,68 @@ export function Trial({
             </p>
           )}
           {q.type === "match" && (
-            <div className="pair-grid">
-              <div>
-                {q.pairs!.map((pair) => (
-                  <button
-                    key={pair.id}
-                    disabled={!!answered}
-                    className={activePair === pair.id ? "pair-active" : ""}
-                    onClick={() => setActivePair(pair.id)}
-                  >
-                    {pair.left}
-                    <small>
-                      {selectedMatches[pair.id]
-                        ? q.pairs!.find(
-                            (p) => p.id === selectedMatches[pair.id],
-                          )?.right
-                        : "點選後連結右側碎片"}
-                    </small>
-                  </button>
-                ))}
+            <>
+              <div className="pair-instructions">
+                <strong>點選配對，不需要拖曳</strong>
+                <p>
+                  ① 點左邊卡片 → ②
+                  點右邊對應內容。全部配好後，按下方「修復法則」。改配時，再點左邊卡片重新選擇。
+                </p>
+                <p role="status">
+                  已配對 {Object.keys(selectedMatches).length}／
+                  {q.pairs!.length}
+                  {!answered &&
+                    ` · 目前選擇：${q.pairs!.find((p) => p.id === activePair)?.left ?? "請點左側卡片"}`}
+                </p>
               </div>
-              <div>
-                {[...q.pairs!].reverse().map((pair) => (
-                  <button
-                    key={pair.id}
-                    disabled={!!answered}
-                    className={
-                      Object.values(selectedMatches).includes(pair.id)
-                        ? "pair-assigned"
-                        : ""
-                    }
-                    onClick={() => {
-                      setMatches((old) => {
-                        const next = { ...old };
-                        for (const key of Object.keys(next))
-                          if (next[key] === pair.id) delete next[key];
-                        next[activePair] = pair.id;
-                        return next;
-                      });
-                      const next = q.pairs!.find(
-                        (p) => p.id !== activePair && !matches[p.id],
-                      );
-                      if (next) setActivePair(next.id);
-                    }}
-                  >
-                    {pair.right}
-                  </button>
-                ))}
+              <div className="pair-grid">
+                <div>
+                  {q.pairs!.map((pair) => (
+                    <button
+                      key={pair.id}
+                      disabled={!!answered}
+                      className={`${!answered && activePair === pair.id ? "pair-active" : ""} ${resultClass(selectedMatches[pair.id] === pair.id)}`}
+                      aria-pressed={!answered && activePair === pair.id}
+                      onClick={() => setActivePair(pair.id)}
+                    >
+                      {pair.left}
+                      <small>
+                        {answered &&
+                          (selectedMatches[pair.id] === pair.id
+                            ? "✓ 配對正確："
+                            : "✕ 配對錯誤：")}
+                        {selectedMatches[pair.id]
+                          ? q.pairs!.find(
+                              (p) => p.id === selectedMatches[pair.id],
+                            )?.right
+                          : "點選後連結右側碎片"}
+                      </small>
+                    </button>
+                  ))}
+                </div>
+                <div>
+                  {[...q.pairs!].reverse().map((pair) => (
+                    <button
+                      key={pair.id}
+                      disabled={!!answered}
+                      className={`${Object.values(selectedMatches).includes(pair.id) ? "pair-assigned" : ""} ${resultClass(selectedMatches[pair.id] === pair.id)}`}
+                      onClick={() => {
+                        const nextMatches = { ...matches };
+                        for (const key of Object.keys(nextMatches))
+                          if (nextMatches[key] === pair.id)
+                            delete nextMatches[key];
+                        nextMatches[activePair] = pair.id;
+                        setMatches(nextMatches);
+                        const next = q.pairs!.find((p) => !nextMatches[p.id]);
+                        if (next) setActivePair(next.id);
+                      }}
+                    >
+                      {pair.right}
+                    </button>
+                  ))}
+                </div>
               </div>
-            </div>
+            </>
           )}
         </div>
         {(q.type === "single" ||
@@ -269,16 +311,23 @@ export function Trial({
               {answered.correct ? (
                 <>
                   <Check size={18} />
-                  記憶之光，已經接上。
+                  答對了 · 記憶之光，已經接上。
                 </>
               ) : (
                 <>
                   <Flag size={18} />
-                  還有一道裂紋，我們一起修復。
+                  答錯了 · 請核對下方正解。
                 </>
               )}
             </strong>
-            <p>正解：{answerText}</p>
+            <p
+              className={
+                answered.correct ? "your-answer-right" : "your-answer-wrong"
+              }
+            >
+              你的答案：{userAnswerText}
+            </p>
+            <p className="correct-answer">正解：{answerText}</p>
             <p>{q.explanation}</p>
             <a href={q.source.url} target="_blank" rel="noreferrer">
               <BookOpen size={12} />
@@ -289,7 +338,9 @@ export function Trial({
                 ? `+${answered.xp} 精靈經驗 · +${answered.crystals} 記憶結晶`
                 : answered.hinted
                   ? "提示已記錄；不增加進化證據與資源。"
-                  : "本次已記錄；同日同知識點不重複發放資源。"}
+                  : !answered.correct
+                    ? "本題答錯，不增加精靈經驗與記憶結晶。"
+                    : "本次已記錄；同日同知識點不重複發放資源。"}
             </small>
           </section>
         )}

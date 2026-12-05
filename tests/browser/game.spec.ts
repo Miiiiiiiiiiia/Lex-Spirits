@@ -182,9 +182,7 @@ test("three-minute trial reaches every Phase 1 format; wrong answer and hint do 
     const q = await answerCurrent(page, !first);
     seen.add(q.type);
     if (first) {
-      await expect(page.locator(".answer-feedback")).toContainText(
-        "還有一道裂紋",
-      );
+      await expect(page.locator(".answer-feedback")).toContainText("答錯了");
       const state = await saved(page);
       expect(state.xp).toBe(0);
       first = false;
@@ -1042,4 +1040,98 @@ test("home screen installation guide offers real prompt and backup without reset
   expect(manifest.display).toBe("standalone");
   expect(manifest.scope).toBe("./");
   expect(manifest.icons[0].src).toContain("icon-cat-app-v3");
+});
+
+test("pairing instructions guide taps, reassignment stays usable, and wrong answers are red", async ({
+  page,
+  context,
+}) => {
+  await page.goto("./");
+  await page.getByRole("button", { name: /開始正式試煉/ }).click();
+  const state = await saved(page);
+  const questions = ["match", "single", "multi", "error"].map((type) =>
+    state.content.questions.find(
+      (q: Question) =>
+        q.type === type &&
+        q.mode === "formal" &&
+        (type !== "error" || q.errorIndex !== 0),
+    )!,
+  );
+  state.session.queue = questions.map((q) => q.id);
+  state.session.index = 0;
+  state.session.answers = [];
+  state.settings.enabledChapters = state.content.catalog.chapters.map(
+    (c: any) => c.id,
+  );
+  delete state.settings.enabledStatuteIds;
+  await replaceSaved(page, state);
+  await page.reload();
+  await page.getByRole("button", { name: /繼續未完成/ }).click();
+  await expect(page.locator(".pair-instructions")).toContainText(
+    "點選配對，不需要拖曳",
+  );
+  const q = questions[0];
+  const left = page.locator(".pair-grid>div").first().getByRole("button");
+  const right = page.locator(".pair-grid>div").nth(1);
+  await expect(
+    page.getByRole("button", { name: "修復法則", exact: true }),
+  ).toBeDisabled();
+  // Deliberately rotate every connection so no pair is correct.
+  for (let i = 0; i < q.pairs!.length; i++) {
+    await left.nth(i).click();
+    await right
+      .getByRole("button", {
+        name: q.pairs![(i + 1) % q.pairs!.length].right,
+        exact: true,
+      })
+      .click();
+  }
+  // Reusing a right card removes its previous connection, then auto-selects the unpaired left card.
+  await left.nth(0).click();
+  await right
+    .getByRole("button", { name: q.pairs![0].right, exact: true })
+    .click();
+  await expect(
+    page.getByRole("button", { name: "修復法則", exact: true }),
+  ).toBeDisabled();
+  for (let i = 0; i < q.pairs!.length; i++) {
+    await left.nth(i).click();
+    await right
+      .getByRole("button", {
+        name: q.pairs![(i + 1) % q.pairs!.length].right,
+        exact: true,
+      })
+      .click();
+  }
+  await expect(page.locator(".pair-instructions")).toContainText(
+    `已配對 ${q.pairs!.length}／${q.pairs!.length}`,
+  );
+  await page.getByRole("button", { name: "修復法則", exact: true }).click();
+  await expect(page.locator(".answer-feedback")).toContainText("答錯了");
+  await expect(left.first()).toHaveClass(/answer-wrong/);
+  await expect(left.first()).toContainText("✕ 配對錯誤");
+  await expect(page.locator(".your-answer-wrong")).toHaveCSS(
+    "color",
+    "rgb(255, 180, 180)",
+  );
+  await expect(left.first()).toHaveCSS("color", "rgb(255, 180, 180)");
+  await page.reload();
+  await page.getByRole("button", { name: /繼續未完成/ }).click();
+  await expect(page.locator(".answer-feedback")).toContainText("答錯了");
+  for (const type of ["single", "multi", "error"]) {
+    await page.getByRole("button", { name: "下一道法則" }).click();
+    const current = await answerCurrent(page, false);
+    expect(current.type).toBe(type);
+    await expect(page.locator(".your-answer-wrong")).toHaveCSS(
+      "color",
+      "rgb(255, 180, 180)",
+    );
+    if (type === "single")
+      await expect(page.locator(".blank-seal")).toHaveClass(/answer-wrong/);
+    if (type === "multi")
+      await expect(page.getByLabel("第1個空格")).toHaveClass(/answer-wrong/);
+  }
+  await page.evaluate(async () => navigator.serviceWorker.ready);
+  await context.setOffline(true);
+  await expect(page.locator(".answer-feedback.repair")).toBeVisible();
 });
