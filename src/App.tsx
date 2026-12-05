@@ -447,14 +447,16 @@ export default function App() {
               <h2>選擇練習章節</h2>
               <PracticeScope
                 name="trial-scope"
+                content={state.content}
+                statuteIds={state.settings.enabledStatuteIds}
                 chapters={state.settings.enabledChapters}
                 disabled={busy}
-                onChange={(chapters) => {
+                onChange={(chapters, statuteIds) => {
                   const previous = state;
-                  setState(setPracticeChapters(state, chapters));
-                  void change((s) => setPracticeChapters(s, chapters)).catch(
-                    () => setState(previous),
-                  );
+                  setState(setPracticeChapters(state, chapters, statuteIds));
+                  void change((s) =>
+                    setPracticeChapters(s, chapters, statuteIds),
+                  ).catch(() => setState(previous));
                 }}
               />
             </section>
@@ -692,7 +694,11 @@ export default function App() {
                 state={state}
                 onSettings={(settings) =>
                   change((s) => ({
-                    ...setPracticeChapters(s, settings.enabledChapters),
+                    ...setPracticeChapters(
+                      s,
+                      settings.enabledChapters,
+                      settings.enabledStatuteIds,
+                    ),
                     settings,
                   })).then(() => {})
                 }

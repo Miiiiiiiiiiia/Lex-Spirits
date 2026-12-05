@@ -184,9 +184,15 @@ export function Settings({
       </label>
       <PracticeScope
         name="settings-scope"
+        content={state.content}
+        statuteIds={draftSettings.enabledStatuteIds}
         chapters={draftSettings.enabledChapters}
-        onChange={(chapters) =>
-          void updateSettings({ ...draftSettings, enabledChapters: chapters })
+        onChange={(chapters, statuteIds) =>
+          void updateSettings({
+            ...draftSettings,
+            enabledChapters: chapters,
+            enabledStatuteIds: statuteIds,
+          })
         }
       />
       <h3>離線素材包</h3>

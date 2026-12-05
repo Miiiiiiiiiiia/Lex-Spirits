@@ -89,3 +89,5 @@ npm run test:e2e
 ## Phase 2內容準備
 
 見PHASE2_CONTENT_PLAN.md。法典圖書館可查看26條產品擴充目標與實際可用題庫。`npm run sources:collect -- --dry-run`只列出來源，不發送網路請求。官網網域開通後才可用`--fetch`擷取候選來源，擷取不等於審查或自動上架。原本學習紀錄與美術不變。
+
+練習範圍可依民法五編逐層展開至章、節／款與單條，支援指定單條，例如第217條。選擇後顯示本次範圍與可練條數，備份會保留選擇。整部民法擴充範圍與尚待補齊項目見[CIVIL_CONTENT_PLAN.md](CIVIL_CONTENT_PLAN.md)；目前正式題庫仍是26條63題。
