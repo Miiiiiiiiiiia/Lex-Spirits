@@ -218,12 +218,43 @@ export async function transactGame(
   await tx.done;
   return next;
 }
+export function setPracticeChapters(
+  state: GameState,
+  chapters: string[],
+): GameState {
+  if (
+    !chapters.length ||
+    chapters.some(
+      (id) =>
+        !state.content.questions.some(
+          (q) => q.mode === "formal" && q.chapterId === id,
+        ),
+    )
+  )
+    throw Error("請選擇有題目的練習範圍");
+  const selected = [...new Set(chapters)];
+  if (
+    selected.length === state.settings.enabledChapters.length &&
+    selected.every((id) => state.settings.enabledChapters.includes(id))
+  )
+    return state;
+  const next = state.session ? finishSession(state) : structuredClone(state);
+  next.settings.enabledChapters = selected;
+  return next;
+}
 export function startSession(
   state: GameState,
   duration: 30 | 60 | 180,
   now = Date.now(),
 ): GameState {
-  if (state.session) return state;
+  if (state.session) {
+    const valid = state.session.queue.slice(state.session.index).every((id) => {
+      const q = state.content.questions.find((q) => q.id === id);
+      return q && state.settings.enabledChapters.includes(q.chapterId);
+    });
+    if (valid) return state;
+    state = finishSession(state);
+  }
   const next = structuredClone(state);
   const queue = makeQueue(
     next.content,

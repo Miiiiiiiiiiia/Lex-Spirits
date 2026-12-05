@@ -3,6 +3,7 @@ import { bundledPack, demoPack } from "../src/data/content";
 import { validatePack } from "../src/engine/schema";
 import {
   importContent,
+  setPracticeChapters,
   initialState,
   startSession,
   submitAnswer,
@@ -83,5 +84,47 @@ describe("chapter coverage scheduling", () => {
     expect(articles[0]).toBe("tw.civil.code.art184");
     expect(articles[1]).not.toBe("tw.civil.code.art184");
     expect(new Set(articles).size).toBeGreaterThanOrEqual(4);
+  });
+});
+
+describe("scope switch while a trial is paused", () => {
+  it("archives the old queue, retains earned progress and starts only the selected range", () => {
+    let state = startSession(initialState(), 30);
+    const q = state.content.questions.find(
+      (q) => q.id === state.session!.queue[0],
+    )!;
+    state = submitAnswer(
+      state,
+      { blanks: q.acceptedAnswers!.map((a) => a[0]) },
+      false,
+    );
+    const progress = structuredClone(state.progress);
+    const xp = state.xp;
+    const changed = setPracticeChapters(state, ["tw.civil.damages"]);
+    expect(changed.session).toBeNull();
+    expect(changed.lastSession?.answers).toHaveLength(1);
+    expect(changed.progress).toEqual(progress);
+    expect(changed.xp).toBe(xp);
+    const started = startSession(changed, 30);
+    expect(
+      started.session!.queue.every(
+        (id) =>
+          started.content.questions.find((q) => q.id === id)!.chapterId ===
+          "tw.civil.damages",
+      ),
+    ).toBe(true);
+  });
+  it("rejects out-of-range persisted queues when resuming older saves", () => {
+    const state = startSession(initialState(), 30);
+    state.settings.enabledChapters = ["tw.civil.damages"];
+    const resumed = startSession(state, 30);
+    expect(resumed.session!.id).not.toBe(state.session!.id);
+    expect(
+      resumed.session!.queue.every(
+        (id) =>
+          resumed.content.questions.find((q) => q.id === id)!.chapterId ===
+          "tw.civil.damages",
+      ),
+    ).toBe(true);
   });
 });
