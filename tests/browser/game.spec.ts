@@ -712,3 +712,44 @@ test("an ongoing unchanged 0.3 trial survives immediate addition of through-250 
   expect(upgraded.progress).toEqual(state.progress);
   expect(upgraded.xp).toBe(state.xp);
 });
+
+test("result continue starts a new trial with the same scope and duration, offline without duplicate rewards", async ({
+  page,
+  context,
+}) => {
+  await page.goto("./");
+  await page.getByRole("button", { name: /開始正式試煉/ }).click();
+  const first = await saved(page);
+  while ((await saved(page)).session) {
+    await answerCurrent(page);
+    const next = page.getByRole("button", { name: "下一道法則" });
+    if (await next.count()) await next.click();
+    else await page.getByRole("button", { name: "收下這次的星光" }).click();
+  }
+  const completed = await saved(page);
+  await expect(
+    page.getByRole("button", { name: "略過動畫並關閉" }),
+  ).toHaveCount(0);
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready;
+  });
+  await context.setOffline(true);
+  await page.getByRole("button", { name: "繼續練習", exact: true }).click();
+  await expect(page.locator(".trial-body")).toBeVisible();
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  const continued = await saved(page);
+  expect(continued.session.id).not.toBe(first.session.id);
+  expect(continued.session.duration).toBe(first.session.duration);
+  expect(continued.settings).toEqual(completed.settings);
+  expect(
+    continued.session.queue.every(
+      (id: string) =>
+        continued.content.questions.find((q: Question) => q.id === id)
+          .chapterId === "tw.civil.tort",
+    ),
+  ).toBe(true);
+  expect(continued.xp).toBe(completed.xp);
+  expect(continued.crystals).toBe(completed.crystals);
+  expect(continued.lastSession.answers).toEqual(completed.lastSession.answers);
+  await context.setOffline(false);
+});

@@ -155,6 +155,7 @@ export default function App() {
   async function begin(duration: 30 | 60 | 180) {
     try {
       await change((s) => startSession(s, duration));
+      setResult(null);
       setPlaying(true);
     } catch {
       /* The visible error explains the failure. */
@@ -902,8 +903,12 @@ export default function App() {
               回到精靈身邊
               <ArrowRight size={17} />
             </button>
-            <button className="quiet-button" onClick={() => setResult(null)}>
-              略過動畫並關閉
+            <button
+              className="quiet-button"
+              disabled={busy}
+              onClick={() => void begin(result.duration)}
+            >
+              繼續練習
             </button>
           </div>
         </Dialog>
