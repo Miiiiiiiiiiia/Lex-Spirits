@@ -4,7 +4,7 @@
     "element": "金繼",
     "race": "林間守護族",
     "reviewStatus": "pending",
-    "evolutionId": "evo.evidence-v1",
+    "evolutionId": "evo.companion-xp-v2",
     "masteryFrom": "knowledge-points",
     "collectionFrom": "learning",
     "assetVersion": 1,
@@ -23,7 +23,9 @@
     "assets": {
       "egg": "egg",
       "born": "shuro-born",
-      "growth": "shuro-growth"
+      "growth": "shuro-growth",
+      "awakened": "shuro-awakened",
+      "complete": "shuro-complete"
     },
     "available": true
   },

@@ -10,4 +10,10 @@ ASSET_MANIFEST.json每張實際素材與後續佇列都有獨立ID、可交給Im
 
 匯入指令：npm run assets:import -- <asset-id> <image-path>。會保存新版原圖、配置對應資源位置、最佳化WebP、更新hash／版本並重設待審查。新角色與不同進化必須引用相應設定圖；不要直接把未生成的Prompt當作素材。
 
-後續工作佇列含覺醒、完全體、動作、其他精靈設定圖、魔王、獨立建築、祭壇、稀有造型、成就與裝飾UI。其狀態明確為queued-not-generated，不屬Phase1已完成素材。
+後續工作佇列含動作、其他精靈設定圖、魔王、獨立建築、祭壇、稀有造型、成就與裝飾UI。其狀態明確為queued-not-generated，不屬已完成素材；覺醒與完全體已在下述養成修正批次生成。
+
+## 養成獎勵新增素材
+
+已實際生成shuro-advanced-atlas-v1.png（1774×887）、decorations-original-atlas-v1.png（2172×724），並以ImageGen去除裝飾背景，產出decorations-cutout-atlas-v1.png（2172×724）。透明邊緣與實際UI仍需觀察，列為AI初審、待使用者驗收，不冒充人工美術驗收。
+
+完整Prompt與參考關係保存在art/companion-rewards-generation.json。scripts/prepare-companion-rewards.mjs為本次原始工具輸出的單次匯入紀錄，保留原圖後依格切分及WebP最佳化；執行環境重建後可直接使用已保存原圖，應用建置不依賴generated_images。新素材規格表在art/companion-reward-asset-specs.json，asset-catalog會合併這些已生成項目，不再將覺醒／完全體標成未生成。

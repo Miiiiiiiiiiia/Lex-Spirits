@@ -1,3 +1,9 @@
+import { GrowthPanel } from "./components/GrowthPanel";
+import {
+  companionLevel,
+  companionGrowth,
+  companionRules,
+} from "./engine/companion";
 import { PracticeScope } from "./components/PracticeScope";
 import { ScopeCoverage } from "./components/ScopeCoverage";
 import { useCallback, useEffect, useState } from "react";
@@ -28,6 +34,8 @@ import {
   submitAnswer,
   advanceSession,
   finishSession,
+  purchaseDecoration,
+  equipDecoration,
   initialState,
   readBackup,
   importContent,
@@ -47,7 +55,7 @@ const nav = [
   { id: "trials", name: "試煉", icon: Swords },
   { id: "islands", name: "群島", icon: Compass },
   { id: "codex", name: "圖鑑", icon: BookOpen },
-  { id: "summon", name: "召喚", icon: Sparkles },
+  { id: "summon", name: "獎勵", icon: Sparkles },
 ] as const;
 function soundFeedback(enabled: boolean, correct: boolean) {
   if (!enabled) return;
@@ -212,10 +220,11 @@ export default function App() {
   const points = state.content.knowledgePoints.filter((k) =>
     new Set<string>(main.knowledgePointIds).has(k.id),
   );
-  const learned = points.filter(
-    (k) => (state.progress.formal[k.id]?.tier ?? 0) >= 1,
-  ).length;
-  const due = points.filter(
+  const growth = companionGrowth(state.xp, state.stage);
+  const equipped = companionRules.decorations.find(
+    (d) => d.id === state.equippedDecoration,
+  );
+  const due = state.content.knowledgePoints.filter(
     (k) =>
       state.progress.formal[k.id] &&
       state.progress.formal[k.id].dueAt <= Date.now(),
@@ -329,10 +338,17 @@ export default function App() {
                 <Spirit stage={state.stage} />
                 <span className="companion-shadow" />
               </button>
+              {equipped && (
+                <img
+                  className="home-decoration"
+                  src={asset(equipped.asset)}
+                  alt={`家園裝飾：${equipped.name}`}
+                />
+              )}
               <div className="scene-caption">
                 <span className="scene-location">
                   <Compass size={13} />
-                  侵權行為島嶼
+                  拾珞的金繼家園
                 </span>
                 <span className="scene-version">
                   A LITTLE LIGHT, A LITTLE CLOSER
@@ -351,10 +367,9 @@ export default function App() {
                       ? "有一位小小守護者，正在等你。"
                       : "拾珞，正記得與你同行的每一步。"}
                   </h2>
-                  <p>
-                    {state.stage === 0
-                      ? "每修復一段法則，沉睡的精靈就離醒來更近一點。"
-                      : "那些曾經模糊的法則，正慢慢成為你的力量。"}
+                  <p className="companion-level-tag">
+                    Lv.{growth.level} · {stageNames[state.stage]} · {state.xp}{" "}
+                    陪伴經驗
                   </p>
                 </div>
               </div>
@@ -402,6 +417,7 @@ export default function App() {
                   沒有體力限制，沒有連續登入的壓力。
                 </p>
               </div>
+              <GrowthPanel xp={state.xp} stage={state.stage} />
               <button
                 className="memory-letter"
                 onClick={() => setModal("spirit")}
@@ -417,8 +433,9 @@ export default function App() {
                       : "「每一道金紋，都記得你的努力。」"}
                   </h3>
                   <span>
-                    {stageNames[state.stage]} · {learned} / {points.length}{" "}
-                    個知識點已有辨識證據
+                    {growth.next
+                      ? `再${growth.nextStageXp}經驗 → ${growth.next.name}`
+                      : `Lv.${growth.level} · 完全體仍持續成長`}
                   </span>
                 </div>
                 <ChevronRight size={17} />
@@ -626,29 +643,81 @@ export default function App() {
         {tab === "summon" && (
           <section className="page-content summon-page">
             <PageHeading
-              eyebrow="A WISH AMONG THE STARS"
-              title="星光召喚"
-              text="每一顆結晶，都來自一段真實的回憶。"
+              eyebrow="A HOME FULL OF LITTLE REWARDS"
+              title="星光小舖"
+              text="用練習得到的結晶，為拾珞的家添一點光。"
             />
-            <img
-              className="summon-crystal"
-              src={asset("crystal")}
-              alt="黃銅葉座上的青瓷記憶結晶"
-            />
-            <h2>星光，正在緩緩匯集。</h2>
-            <p>
-              本次停在 Phase 1，召喚祭壇尚未開放。
-              <br />
-              目前的結晶會保存在本機，沒有付費、廣告或抽取行為。
-            </p>
             <span className="resource-seal">
               <Diamond size={17} />
               {state.crystals} 顆記憶結晶
             </span>
-            <div className="notice">
-              主要法條精靈永遠由學習取得，不會被抽卡鎖住。未來召喚只提供外觀收藏；機率、保底與重複物品兌換會在
-              Phase 3 上線前公開。此頁不顯示未實作的抽卡按鈕。
+            <p className="micro">
+              每個知識點每天首次不靠提示答對，可獲得8經驗與2結晶。兌換後會立即擺放在家園，已擁有的裝飾可免費切換。
+            </p>
+            <div className="decoration-shop">
+              {companionRules.decorations.map((item) => {
+                const owned = state.ownedDecorations.includes(item.id);
+                const active = state.equippedDecoration === item.id;
+                return (
+                  <article key={item.id} className="decoration-card">
+                    <img src={asset(item.asset)} alt={item.name} />
+                    <div>
+                      <h2>{item.name}</h2>
+                      <p>{item.description}</p>
+                      <small>
+                        {owned ? "已收藏" : `${item.price}顆結晶 · 永久收藏`}
+                      </small>
+                    </div>
+                    <button
+                      className="outline-button"
+                      disabled={
+                        busy ||
+                        active ||
+                        (!owned && state.crystals < item.price)
+                      }
+                      onClick={() =>
+                        void change((s) =>
+                          owned
+                            ? equipDecoration(s, item.id)
+                            : purchaseDecoration(s, item.id),
+                        )
+                          .then(() =>
+                            setToast(
+                              owned ? "已擺放到家園" : "兌換成功，已擺放到家園",
+                            ),
+                          )
+                          .catch(() => {})
+                      }
+                    >
+                      {active
+                        ? "家園擺放中"
+                        : owned
+                          ? "擺放到家園"
+                          : `兌換並擺放 · ${item.price}結晶`}
+                    </button>
+                    {!owned && state.crystals < item.price && (
+                      <small>
+                        再收集{item.price - state.crystals}顆即可兌換
+                      </small>
+                    )}
+                  </article>
+                );
+              })}
             </div>
+            {state.equippedDecoration && (
+              <button
+                className="quiet-button"
+                disabled={busy}
+                onClick={() =>
+                  void change((s) => equipDecoration(s, null)).catch(() => {})
+                }
+              >
+                收起家園裝飾
+              </button>
+            )}
+            <p className="notice">
+              裝飾只改變家園外觀。精靈成長來自陪伴經驗，法律熟練度依答題證據另計；沒有付費或隨機抽取。
+            </p>
           </section>
         )}
       </main>
@@ -750,22 +819,36 @@ export default function App() {
                   </h2>
                   <p>{main.story}</p>
                   <span className="tag">
-                    {stageNames[state.stage]} · 經驗 {state.xp}
+                    Lv.{growth.level} · {stageNames[state.stage]} · {state.xp}{" "}
+                    陪伴經驗
                   </span>
                 </div>
               </div>
               <div className="notice">
                 盾牌與金繼只是記憶聯想，不取代精確法律要件。本批正文由使用者提供並指定發布，尚未獨立查核。
               </div>
-              <h3>成長來自證據，而不是次數</h3>
-              <ul className="evidence-rules">
-                <li>孵化：2 個不同知識點，無額外提示的客觀正確證據。</li>
-                <li>成長：至少 3 個知識點、2 種題型、2 個不同成功日期。</li>
-                <li>
-                  覺醒與完全體：需要未來版本的無提示與延遲回憶證據。本版不開放。
-                </li>
-              </ul>
-              <h3>逐知識點的記憶核心</h3>
+              <GrowthPanel xp={state.xp} stage={state.stage} />
+              <h3>五階形態預覽</h3>
+              <div className="stage-previews">
+                {companionRules.stages.map((s) => (
+                  <div
+                    key={s.stage}
+                    className={
+                      state.stage >= s.stage ? "unlocked" : "locked-preview"
+                    }
+                  >
+                    <Spirit stage={s.stage} thumbnail />
+                    <strong>{s.name}</strong>
+                    <small>
+                      {state.stage >= s.stage ? "已解鎖" : `${s.xp}陪伴經驗`}
+                    </small>
+                  </div>
+                ))}
+              </div>
+              <h3>第184條的法律記憶紀錄</h3>
+              <p className="micro">
+                以下是獨立的知識點證據，與陪伴等級分開；其他法條的答題紀錄也會保存並參與複習安排。
+              </p>
               <div className="knowledge-list">
                 {points.map((k) => {
                   const p = state.progress.formal[k.id] ?? freshPoint();
@@ -878,6 +961,13 @@ export default function App() {
               完成 {result.answers.length} 題 · 客觀正確{" "}
               {result.answers.filter((a) => a.correct).length} 題
             </p>
+            <p className="level-result">
+              {result.startXp !== undefined &&
+              companionLevel(state.xp) > companionLevel(result.startXp)
+                ? `升級！Lv.${companionLevel(result.startXp)} → Lv.${growth.level}`
+                : `拾珞 Lv.${growth.level}`}{" "}
+              · {stageNames[state.stage]}
+            </p>
             <div className="result-rewards">
               <span>
                 +{result.answers.reduce((n, a) => n + a.xp, 0)} 精靈經驗
@@ -893,6 +983,7 @@ export default function App() {
               <br />
               既有示範紀錄保留，正式練習進度另行累積。
             </p>
+            <GrowthPanel xp={state.xp} stage={state.stage} />
             <button
               className="gold-button"
               onClick={() => {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "styleVersion": "1.1",
+  "styleVersion": "1.2",
   "assets": [
     {
       "id": "ref.shuro",
@@ -8,7 +8,10 @@
       "original": "art/originals/reference.png",
       "usage": "角色一致性設定圖",
       "targetSize": "1536×1024",
-      "actualSize": [1536, 1024],
+      "actualSize": [
+        1536,
+        1024
+      ],
       "transparentBackgroundRequired": false,
       "hasAlpha": false,
       "alphaRange": null,
@@ -28,7 +31,10 @@
       "original": "art/originals/home.png",
       "usage": "家園／載入／主視覺共用",
       "targetSize": "1024×1536",
-      "actualSize": [900, 1350],
+      "actualSize": [
+        900,
+        1350
+      ],
       "transparentBackgroundRequired": false,
       "hasAlpha": false,
       "alphaRange": null,
@@ -48,7 +54,10 @@
       "original": "art/originals/world.png",
       "usage": "法律群島地圖",
       "targetSize": "1536×1024",
-      "actualSize": [1400, 933],
+      "actualSize": [
+        1400,
+        933
+      ],
       "transparentBackgroundRequired": false,
       "hasAlpha": false,
       "alphaRange": null,
@@ -68,15 +77,23 @@
       "original": "art/originals/atlas.png",
       "usage": "家園與進化圖鑑",
       "targetSize": "627×627 cell",
-      "actualSize": [447, 600],
+      "actualSize": [
+        447,
+        600
+      ],
       "transparentBackgroundRequired": true,
       "hasAlpha": true,
-      "alphaRange": [0, 255],
+      "alphaRange": [
+        0,
+        255
+      ],
       "version": 1,
       "reviewStatus": "ai-initial-review-pending-user",
       "generator": "OpenAI ImageGen",
       "prompt": "原創成人向日系幻想RPG，柔和水彩與細膩筆觸；午夜藍、森林墨綠、青瓷綠、柔紫、月白、黃銅金，低至中飽和度；精緻浪漫、具微縮立體感；禁止商業IP、文字、條號、數字與UI。單顆月白陶瓷精靈蛋，青瓷葉紋、黃銅菱形和細金繼紋，透明背景、全物件留白。",
-      "references": ["art/originals/reference.png"],
+      "references": [
+        "art/originals/reference.png"
+      ],
       "sha256": "151eed10dcb91bebbc3e89cd856e49bbad5eb3e94322f923aba9e1b740abf63d",
       "bytes": 84412,
       "gameLocation": "家園與進化圖鑑",
@@ -88,15 +105,23 @@
       "original": "art/originals/atlas.png",
       "usage": "初生精靈立繪",
       "targetSize": "627×627 cell",
-      "actualSize": [569, 600],
+      "actualSize": [
+        569,
+        600
+      ],
       "transparentBackgroundRequired": true,
       "hasAlpha": true,
-      "alphaRange": [0, 255],
+      "alphaRange": [
+        0,
+        255
+      ],
       "version": 1,
       "reviewStatus": "ai-initial-review-pending-user",
       "generator": "OpenAI ImageGen",
       "prompt": "原創成人向日系幻想RPG，柔和水彩與細膩筆觸；午夜藍、森林墨綠、青瓷綠、柔紫、月白、黃銅金，低至中飽和度；精緻浪漫、具微縮立體感；禁止商業IP、文字、條號、數字與UI。拾珞：奶白毛、灰青長耳、青瓷眼、眉心單顆黃銅菱形、森林綠披肩、三葉黃銅別針，右手金繼圓盾、左手無字法典，非人類森林守護獸，維持參考圖比例和配件位置。初生全身立繪，抱破盾，透明背景，全身留白。",
-      "references": ["art/originals/reference.png"],
+      "references": [
+        "art/originals/reference.png"
+      ],
       "sha256": "1d3d7bd43bf8002806b2eeb30d04a603dee7297b7383c8d04d763c410643bb26",
       "bytes": 128978,
       "gameLocation": "初生精靈立繪",
@@ -108,15 +133,23 @@
       "original": "art/originals/atlas.png",
       "usage": "成長精靈立繪",
       "targetSize": "627×627 cell",
-      "actualSize": [571, 600],
+      "actualSize": [
+        571,
+        600
+      ],
       "transparentBackgroundRequired": true,
       "hasAlpha": true,
-      "alphaRange": [0, 255],
+      "alphaRange": [
+        0,
+        255
+      ],
       "version": 1,
       "reviewStatus": "ai-initial-review-pending-user",
       "generator": "OpenAI ImageGen",
       "prompt": "原創成人向日系幻想RPG，柔和水彩與細膩筆觸；午夜藍、森林墨綠、青瓷綠、柔紫、月白、黃銅金，低至中飽和度；精緻浪漫、具微縮立體感；禁止商業IP、文字、條號、數字與UI。拾珞：奶白毛、灰青長耳、青瓷眼、眉心單顆黃銅菱形、森林綠披肩、三葉黃銅別針，右手金繼圓盾、左手無字法典，非人類森林守護獸，維持參考圖比例和配件位置。成長階段，小型金葉冠、修復更完整的盾與精緻花紋披肩，不能只換色，透明背景。",
-      "references": ["art/originals/reference.png"],
+      "references": [
+        "art/originals/reference.png"
+      ],
       "sha256": "d1a73f603b4d758e15d6570ccf1f2c7e92e590b1bc26f04b8bde410b84905ebe",
       "bytes": 147748,
       "gameLocation": "成長精靈立繪",
@@ -126,12 +159,18 @@
       "id": "item.memory-crystal",
       "file": "public/assets/crystal.webp",
       "original": "art/originals/atlas.png",
-      "usage": "學習資源與未開放召喚頁",
+      "usage": "學習資源與獎勵小舖",
       "targetSize": "627×627 cell",
-      "actualSize": [337, 600],
+      "actualSize": [
+        337,
+        600
+      ],
       "transparentBackgroundRequired": true,
       "hasAlpha": true,
-      "alphaRange": [0, 255],
+      "alphaRange": [
+        0,
+        255
+      ],
       "version": 1,
       "reviewStatus": "ai-initial-review-pending-user",
       "generator": "OpenAI ImageGen",
@@ -139,38 +178,76 @@
       "references": [],
       "sha256": "58254c005ff8931279f2cab063462dc0bd551a00dda0e17670f2574d2fdd78ec",
       "bytes": 75744,
-      "gameLocation": "學習資源與未開放召喚頁",
+      "gameLocation": "學習資源與獎勵小舖",
       "rights": "本專案原創AI生成；未引用第三方角色或素材；使用仍依生成工具條款。"
     },
     {
       "id": "spirit.shuro.awakened",
-      "file": null,
-      "original": null,
-      "usage": "拾珞覺醒：金繼盾完全修復，背後細緻葉環，保持原角色辨識度。",
-      "targetSize": "1536×1536",
+      "file": "public/assets/shuro-awakened.webp",
+      "original": "art/originals/shuro-advanced-atlas-v1.png",
+      "usage": "覺醒階段立繪",
+      "targetSize": "600×600內等比",
       "transparentBackgroundRequired": true,
-      "version": 0,
-      "reviewStatus": "queued-not-generated",
-      "generator": null,
-      "prompt": "原創成人向日系幻想RPG，柔和水彩與細膩筆觸；午夜藍、森林墨綠、青瓷綠、柔紫、月白、黃銅金，低至中飽和度；精緻浪漫、具微縮立體感；禁止商業IP、文字、條號、數字與UI。拾珞：奶白毛、灰青長耳、青瓷眼、眉心單顆黃銅菱形、森林綠披肩、三葉黃銅別針，右手金繼圓盾、左手無字法典，非人類森林守護獸，維持參考圖比例和配件位置。拾珞覺醒：金繼盾完全修復，背後細緻葉環，保持原角色辨識度。 構圖置中、四周保留至少8%留白，禁止裁切主體、無字無數字無UI。",
-      "references": ["art/originals/reference.png"],
-      "gameLocation": "future-phase",
-      "rights": "尚未生成"
+      "version": 1,
+      "reviewStatus": "ai-initial-review-pending-user",
+      "generator": "OpenAI ImageGen",
+      "prompt": "Create an original game character sprite atlas on a truly transparent background, TWO completely separate full-body characters arranged in two equal columns LEFT and RIGHT, no overlap, generous empty gutter, no text no letters no UI. Use the attached image as strict identity/style reference: Shuro, ivory-furred long drooping eared forest guardian, pale sage green eyes, dark forest green embroidered cape, leaf gold brooch, cream ceramic kintsugi golden cracked round shield and dark old book. Painterly Japanese fantasy watercolor with delicate fine edges, muted celadon forest green cream and antique brass. LEFT character is the next AWAKENED evolution: slightly taller graceful guardian, luminous small crescent and leaf crown, layered sage cape, larger shield with star-shaped golden repair, a few tiny floating book leaves. RIGHT character is final COMPLETE evolution, recognizably same face/ears/personality yet visibly more magnificent: tall elegant two-pronged leaf and crescent crown, flowing layered emerald-and-ivory ceremonial mantle, floating small open codex and large ornate ceramic kintsugi shield, subtle pale gold moon ribbon. Both must be full body including feet with complete silhouettes, front three-quarter view, each centered inside its own half with 10 percent clear margins on ALL edges. Avoid cropped ears or shield, no scene, no rectangle or frame, no existing franchise character resemblance. Maintain same warm refined soft watercolor rendering as reference; distinct evolution costumes and silhouettes, NOT just color shifts. Transparent background.",
+      "references": [
+        "public/assets/shuro-growth.webp"
+      ],
+      "gameLocation": "覺醒階段立繪",
+      "rights": "本專案原創AI生成；未引用第三方角色或素材；使用仍依生成工具條款。",
+      "sourceCrop": {
+        "left": 0,
+        "top": 0,
+        "width": 816,
+        "height": 887
+      },
+      "actualSize": [
+        546,
+        600
+      ],
+      "hasAlpha": true,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "sha256": "f68c35150db2b06ae5480cc9599f225e53a53bf2d70794d58ad123b992d76856",
+      "bytes": 152922
     },
     {
       "id": "spirit.shuro.complete",
-      "file": null,
-      "original": null,
-      "usage": "拾珞完全體：優雅成熟森林守護者，金葉光環與精緻長披肩，保留同一臉型耳型與配件。",
-      "targetSize": "1536×1536",
+      "file": "public/assets/shuro-complete.webp",
+      "original": "art/originals/shuro-advanced-atlas-v1.png",
+      "usage": "完全體階段立繪",
+      "targetSize": "600×600內等比",
       "transparentBackgroundRequired": true,
-      "version": 0,
-      "reviewStatus": "queued-not-generated",
-      "generator": null,
-      "prompt": "原創成人向日系幻想RPG，柔和水彩與細膩筆觸；午夜藍、森林墨綠、青瓷綠、柔紫、月白、黃銅金，低至中飽和度；精緻浪漫、具微縮立體感；禁止商業IP、文字、條號、數字與UI。拾珞：奶白毛、灰青長耳、青瓷眼、眉心單顆黃銅菱形、森林綠披肩、三葉黃銅別針，右手金繼圓盾、左手無字法典，非人類森林守護獸，維持參考圖比例和配件位置。拾珞完全體：優雅成熟森林守護者，金葉光環與精緻長披肩，保留同一臉型耳型與配件。 構圖置中、四周保留至少8%留白，禁止裁切主體、無字無數字無UI。",
-      "references": ["art/originals/reference.png"],
-      "gameLocation": "future-phase",
-      "rights": "尚未生成"
+      "version": 1,
+      "reviewStatus": "ai-initial-review-pending-user",
+      "generator": "OpenAI ImageGen",
+      "prompt": "Create an original game character sprite atlas on a truly transparent background, TWO completely separate full-body characters arranged in two equal columns LEFT and RIGHT, no overlap, generous empty gutter, no text no letters no UI. Use the attached image as strict identity/style reference: Shuro, ivory-furred long drooping eared forest guardian, pale sage green eyes, dark forest green embroidered cape, leaf gold brooch, cream ceramic kintsugi golden cracked round shield and dark old book. Painterly Japanese fantasy watercolor with delicate fine edges, muted celadon forest green cream and antique brass. LEFT character is the next AWAKENED evolution: slightly taller graceful guardian, luminous small crescent and leaf crown, layered sage cape, larger shield with star-shaped golden repair, a few tiny floating book leaves. RIGHT character is final COMPLETE evolution, recognizably same face/ears/personality yet visibly more magnificent: tall elegant two-pronged leaf and crescent crown, flowing layered emerald-and-ivory ceremonial mantle, floating small open codex and large ornate ceramic kintsugi shield, subtle pale gold moon ribbon. Both must be full body including feet with complete silhouettes, front three-quarter view, each centered inside its own half with 10 percent clear margins on ALL edges. Avoid cropped ears or shield, no scene, no rectangle or frame, no existing franchise character resemblance. Maintain same warm refined soft watercolor rendering as reference; distinct evolution costumes and silhouettes, NOT just color shifts. Transparent background.",
+      "references": [
+        "public/assets/shuro-growth.webp"
+      ],
+      "gameLocation": "完全體階段立繪",
+      "rights": "本專案原創AI生成；未引用第三方角色或素材；使用仍依生成工具條款。",
+      "sourceCrop": {
+        "left": 816,
+        "top": 0,
+        "width": 958,
+        "height": 887
+      },
+      "actualSize": [
+        600,
+        558
+      ],
+      "hasAlpha": true,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "sha256": "19c0dbad3061f0fef4a1ffcbc590e385ebfb77388fe4e674e1f4db3beb6309bb",
+      "bytes": 183250
     },
     {
       "id": "spirit.shuro.happy",
@@ -183,7 +260,9 @@
       "reviewStatus": "queued-not-generated",
       "generator": null,
       "prompt": "原創成人向日系幻想RPG，柔和水彩與細膩筆觸；午夜藍、森林墨綠、青瓷綠、柔紫、月白、黃銅金，低至中飽和度；精緻浪漫、具微縮立體感；禁止商業IP、文字、條號、數字與UI。拾珞：奶白毛、灰青長耳、青瓷眼、眉心單顆黃銅菱形、森林綠披肩、三葉黃銅別針，右手金繼圓盾、左手無字法典，非人類森林守護獸，維持參考圖比例和配件位置。拾珞開心動作：輕抱盾牌、閉眼微笑，全身。 構圖置中、四周保留至少8%留白，禁止裁切主體、無字無數字無UI。",
-      "references": ["art/originals/reference.png"],
+      "references": [
+        "art/originals/reference.png"
+      ],
       "gameLocation": "future-phase",
       "rights": "尚未生成"
     },
@@ -198,7 +277,9 @@
       "reviewStatus": "queued-not-generated",
       "generator": null,
       "prompt": "原創成人向日系幻想RPG，柔和水彩與細膩筆觸；午夜藍、森林墨綠、青瓷綠、柔紫、月白、黃銅金，低至中飽和度；精緻浪漫、具微縮立體感；禁止商業IP、文字、條號、數字與UI。拾珞：奶白毛、灰青長耳、青瓷眼、眉心單顆黃銅菱形、森林綠披肩、三葉黃銅別針，右手金繼圓盾、左手無字法典，非人類森林守護獸，維持參考圖比例和配件位置。拾珞思考動作：以手托下巴，盾與法典仍清楚可辨。 構圖置中、四周保留至少8%留白，禁止裁切主體、無字無數字無UI。",
-      "references": ["art/originals/reference.png"],
+      "references": [
+        "art/originals/reference.png"
+      ],
       "gameLocation": "future-phase",
       "rights": "尚未生成"
     },
@@ -213,7 +294,9 @@
       "reviewStatus": "queued-not-generated",
       "generator": null,
       "prompt": "原創成人向日系幻想RPG，柔和水彩與細膩筆觸；午夜藍、森林墨綠、青瓷綠、柔紫、月白、黃銅金，低至中飽和度；精緻浪漫、具微縮立體感；禁止商業IP、文字、條號、數字與UI。拾珞：奶白毛、灰青長耳、青瓷眼、眉心單顆黃銅菱形、森林綠披肩、三葉黃銅別針，右手金繼圓盾、左手無字法典，非人類森林守護獸，維持參考圖比例和配件位置。拾珞安睡動作：窩在披肩裡，耳朵自然垂落。 構圖置中、四周保留至少8%留白，禁止裁切主體、無字無數字無UI。",
-      "references": ["art/originals/reference.png"],
+      "references": [
+        "art/originals/reference.png"
+      ],
       "gameLocation": "future-phase",
       "rights": "尚未生成"
     },
@@ -351,6 +434,108 @@
       "references": [],
       "gameLocation": "future-phase",
       "rights": "尚未生成"
+    },
+    {
+      "id": "decor.moon-lantern",
+      "file": "public/assets/decor-moon-lantern.webp",
+      "original": "art/originals/decorations-cutout-atlas-v1.png",
+      "usage": "結晶小舖／月晶燈盞",
+      "targetSize": "400×400內等比",
+      "transparentBackgroundRequired": true,
+      "version": 1,
+      "reviewStatus": "ai-initial-review-pending-user",
+      "generator": "OpenAI ImageGen",
+      "prompt": "Background removal / clean sprite cutout edit only. Preserve these exact THREE objects, their designs, colors, and left-center-right arrangement. REMOVE ALL white watercolor paper, white glow, grey hazy wash, ground shadows and all background pixels around and between the objects. Background must be genuinely fully transparent right up to the silhouettes, including spaces inside lantern frame and star globe frame. NO painted white halo, NO translucent white cloud, NO card, NO ground plane. Retain only actual object pixels; softly glowing crystal is allowed only INSIDE the lantern glass, not around the object. Clean anti-aliased watercolor object edges. Three separate complete objects each in its own equal third with clear transparent gutters and margin on all canvas borders. Do not add labels or change the original objects.",
+      "references": [
+        "art/originals/decorations-original-atlas-v1.png"
+      ],
+      "gameLocation": "結晶小舖／月晶燈盞",
+      "rights": "本專案原創AI生成；未引用第三方角色或素材；使用仍依生成工具條款。",
+      "sourceCrop": {
+        "left": 0,
+        "top": 0,
+        "width": 724,
+        "height": 724
+      },
+      "actualSize": [
+        233,
+        400
+      ],
+      "hasAlpha": true,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "sha256": "8e4b55e81a409d631d4a4dd5d2a97f4d83a0f979c7fc4cf82a5418cfe859688d",
+      "bytes": 52852
+    },
+    {
+      "id": "decor.fern-planter",
+      "file": "public/assets/decor-fern-planter.webp",
+      "original": "art/originals/decorations-cutout-atlas-v1.png",
+      "usage": "結晶小舖／青瓷蕨盆",
+      "targetSize": "400×400內等比",
+      "transparentBackgroundRequired": true,
+      "version": 1,
+      "reviewStatus": "ai-initial-review-pending-user",
+      "generator": "OpenAI ImageGen",
+      "prompt": "Background removal / clean sprite cutout edit only. Preserve these exact THREE objects, their designs, colors, and left-center-right arrangement. REMOVE ALL white watercolor paper, white glow, grey hazy wash, ground shadows and all background pixels around and between the objects. Background must be genuinely fully transparent right up to the silhouettes, including spaces inside lantern frame and star globe frame. NO painted white halo, NO translucent white cloud, NO card, NO ground plane. Retain only actual object pixels; softly glowing crystal is allowed only INSIDE the lantern glass, not around the object. Clean anti-aliased watercolor object edges. Three separate complete objects each in its own equal third with clear transparent gutters and margin on all canvas borders. Do not add labels or change the original objects.",
+      "references": [
+        "art/originals/decorations-original-atlas-v1.png"
+      ],
+      "gameLocation": "結晶小舖／青瓷蕨盆",
+      "rights": "本專案原創AI生成；未引用第三方角色或素材；使用仍依生成工具條款。",
+      "sourceCrop": {
+        "left": 724,
+        "top": 0,
+        "width": 724,
+        "height": 724
+      },
+      "actualSize": [
+        363,
+        400
+      ],
+      "hasAlpha": true,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "sha256": "fd6f79aec2926911bb4f800ec5a1ab888b4227a3b4ef73f85881d7c0e607523f",
+      "bytes": 82914
+    },
+    {
+      "id": "decor.star-globe",
+      "file": "public/assets/decor-star-globe.webp",
+      "original": "art/originals/decorations-cutout-atlas-v1.png",
+      "usage": "結晶小舖／星環儀",
+      "targetSize": "400×400內等比",
+      "transparentBackgroundRequired": true,
+      "version": 1,
+      "reviewStatus": "ai-initial-review-pending-user",
+      "generator": "OpenAI ImageGen",
+      "prompt": "Background removal / clean sprite cutout edit only. Preserve these exact THREE objects, their designs, colors, and left-center-right arrangement. REMOVE ALL white watercolor paper, white glow, grey hazy wash, ground shadows and all background pixels around and between the objects. Background must be genuinely fully transparent right up to the silhouettes, including spaces inside lantern frame and star globe frame. NO painted white halo, NO translucent white cloud, NO card, NO ground plane. Retain only actual object pixels; softly glowing crystal is allowed only INSIDE the lantern glass, not around the object. Clean anti-aliased watercolor object edges. Three separate complete objects each in its own equal third with clear transparent gutters and margin on all canvas borders. Do not add labels or change the original objects.",
+      "references": [
+        "art/originals/decorations-original-atlas-v1.png"
+      ],
+      "gameLocation": "結晶小舖／星環儀",
+      "rights": "本專案原創AI生成；未引用第三方角色或素材；使用仍依生成工具條款。",
+      "sourceCrop": {
+        "left": 1448,
+        "top": 0,
+        "width": 724,
+        "height": 724
+      },
+      "actualSize": [
+        298,
+        400
+      ],
+      "hasAlpha": true,
+      "alphaRange": [
+        0,
+        255
+      ],
+      "sha256": "b507f8e7bad9de6b93a066bb6e03b210604065c203348464aa0052d0afc5d61e",
+      "bytes": 72360
     }
   ]
 }

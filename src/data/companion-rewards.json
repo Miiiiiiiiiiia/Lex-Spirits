@@ -1,0 +1,15 @@
+{
+  "xpPerLevel": 40,
+  "stages": [
+    {"stage":0,"xp":0,"name":"沉睡精靈蛋"},
+    {"stage":1,"xp":16,"name":"初生精靈"},
+    {"stage":2,"xp":120,"name":"成長精靈"},
+    {"stage":3,"xp":320,"name":"覺醒精靈"},
+    {"stage":4,"xp":640,"name":"完全體精靈"}
+  ],
+  "decorations": [
+    {"id":"decor.moon-lantern","name":"月晶燈盞","price":32,"asset":"decor-moon-lantern","description":"把一盞月光擺在拾珞身旁。"},
+    {"id":"decor.fern-planter","name":"青瓷蕨盆","price":48,"asset":"decor-fern-planter","description":"金繼之庭多了一簇安靜的新綠。"},
+    {"id":"decor.star-globe","name":"星環儀","price":80,"asset":"decor-star-globe","description":"讓微小星軌陪伴每次回到家園。"}
+  ]
+}

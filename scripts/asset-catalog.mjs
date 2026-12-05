@@ -70,7 +70,7 @@ const specs = [
   [
     "item.memory-crystal",
     "public/assets/crystal.webp",
-    "學習資源與未開放召喚頁",
+    "學習資源與獎勵小舖",
     "627×627 cell",
     true,
     "單顆細膩青瓷魔法結晶，黃銅葉片鑲座，晶面內柔和星光，收藏級道具，透明背景。",
@@ -223,15 +223,34 @@ for (const [id, description, transparent, targetSize] of queue)
     gameLocation: "future-phase",
     rights: "尚未生成",
   });
+const companionSpecs = JSON.parse(
+  await readFile("art/companion-reward-asset-specs.json", "utf8"),
+);
+for (const spec of companionSpecs) {
+  const meta = await sharp(spec.file).metadata();
+  const data = await readFile(spec.file);
+  const stats = await sharp(spec.file).stats();
+  const record = {
+    ...spec,
+    actualSize: [meta.width, meta.height],
+    hasAlpha: meta.hasAlpha,
+    alphaRange: [stats.channels[3]?.min, stats.channels[3]?.max],
+    sha256: createHash("sha256").update(data).digest("hex"),
+    bytes: data.length,
+  };
+  const index = assets.findIndex((a) => a.id === spec.id);
+  if (index >= 0) assets[index] = record;
+  else assets.push(record);
+}
 await writeFile(
   "ASSET_MANIFEST.json",
-  JSON.stringify({ schemaVersion: 1, styleVersion: "1.1", assets }, null, 2) +
+  JSON.stringify({ schemaVersion: 1, styleVersion: "1.2", assets }, null, 2) +
     "\n",
 );
 console.log(
   "Asset manifest written:",
   assets.length,
   "entries;",
-  specs.length,
+  specs.length + companionSpecs.length,
   "actual asset records.",
 );
