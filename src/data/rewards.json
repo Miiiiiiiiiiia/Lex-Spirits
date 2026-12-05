@@ -1,0 +1,9 @@
+[
+  {
+    "id": "reward.memory",
+    "name": "記憶結晶",
+    "asset": "crystal",
+    "kind": "learning-resource",
+    "paid": false
+  }
+]

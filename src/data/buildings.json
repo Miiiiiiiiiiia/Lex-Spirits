@@ -1,0 +1,18 @@
+[
+  {
+    "id": "building.library",
+    "islandId": "island.tort",
+    "name": "法典圖書館",
+    "available": true,
+    "function": "knowledge-library",
+    "art": "embedded-in-home"
+  },
+  {
+    "id": "building.kintsugi",
+    "islandId": "island.tort",
+    "name": "金繼修復工坊",
+    "available": false,
+    "phase": 4,
+    "art": null
+  }
+]

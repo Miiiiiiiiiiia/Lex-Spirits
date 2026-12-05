@@ -1,0 +1,307 @@
+[
+  {
+    "id": "q.civil.184.fault.single",
+    "type": "single",
+    "knowledgePointIds": ["kp.civil.184.fault"],
+    "chapterId": "tw.civil.tort",
+    "reviewStatus": "pending",
+    "mode": "demo",
+    "source": {
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=184",
+      "version": "現行法版本未核對",
+      "amendedAt": null,
+      "checkedAt": null,
+      "verification": "official-unavailable",
+      "note": "官方請求回傳403；以下為示範轉錄，非已查核原文。"
+    },
+    "prompt": "修復盾牌上的第一道法則。",
+    "explanation": "示範轉錄第1項前段為「因故意或過失」。這裡測的是文字提取，不是完整責任判斷。",
+    "version": "demo-1",
+    "segments": ["因故意或", "，不法侵害他人之權利者，負損害賠償責任。"],
+    "choices": ["過失", "重大過失", "不可抗力"],
+    "acceptedAnswers": [["過失"]],
+    "hint": "與「故意」並列的主觀歸責文字。"
+  },
+  {
+    "id": "q.civil.184.rights.single",
+    "type": "single",
+    "knowledgePointIds": ["kp.civil.184.rights"],
+    "chapterId": "tw.civil.tort",
+    "reviewStatus": "pending",
+    "mode": "demo",
+    "source": {
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=184",
+      "version": "現行法版本未核對",
+      "amendedAt": null,
+      "checkedAt": null,
+      "verification": "official-unavailable",
+      "note": "官方請求回傳403；以下為示範轉錄，非已查核原文。"
+    },
+    "prompt": "找回被遺落的法律用語。",
+    "explanation": "第1項前段示範文字為「不法侵害他人之權利」。不能據此推論所有侵權類型都只保護權利。",
+    "version": "demo-1",
+    "segments": ["因故意或過失，不法侵害他人之", "者，負損害賠償責任。"],
+    "choices": ["權利", "任何期待", "全部利益"],
+    "acceptedAnswers": [["權利"]],
+    "hint": "請辨認第1項前段的用語。"
+  },
+  {
+    "id": "q.civil.184.morals.single",
+    "type": "single",
+    "knowledgePointIds": ["kp.civil.184.morals"],
+    "chapterId": "tw.civil.tort",
+    "reviewStatus": "pending",
+    "mode": "demo",
+    "source": {
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=184",
+      "version": "現行法版本未核對",
+      "amendedAt": null,
+      "checkedAt": null,
+      "verification": "official-unavailable",
+      "note": "官方請求回傳403；以下為示範轉錄，非已查核原文。"
+    },
+    "prompt": "修復背於善良風俗的法則。",
+    "explanation": "第1項後段示範文字以「故意」起首，不能將其偷換成過失。",
+    "version": "demo-1",
+    "segments": ["", "以背於善良風俗之方法，加損害於他人者亦同。"],
+    "choices": ["故意", "過失", "重大過失"],
+    "acceptedAnswers": [["故意"]],
+    "hint": "後段與前段的文字不同。"
+  },
+  {
+    "id": "q.civil.184.proviso.single",
+    "type": "single",
+    "knowledgePointIds": ["kp.civil.184.proviso"],
+    "chapterId": "tw.civil.tort",
+    "reviewStatus": "pending",
+    "mode": "demo",
+    "source": {
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=184",
+      "version": "現行法版本未核對",
+      "amendedAt": null,
+      "checkedAt": null,
+      "verification": "official-unavailable",
+      "note": "官方請求回傳403；以下為示範轉錄，非已查核原文。"
+    },
+    "prompt": "點亮但書的記憶。",
+    "explanation": "示範轉錄但書為「但能證明其行為無過失者，不在此限」。",
+    "version": "demo-1",
+    "segments": ["但能證明其行為", "者，不在此限。"],
+    "choices": ["無過失", "無故意", "無重大過失"],
+    "acceptedAnswers": [["無過失"]],
+    "hint": "原文並非僅要求沒有故意。"
+  },
+  {
+    "id": "q.civil.184.fault.multi",
+    "type": "multi",
+    "knowledgePointIds": ["kp.civil.184.fault", "kp.civil.184.rights"],
+    "chapterId": "tw.civil.tort",
+    "reviewStatus": "pending",
+    "mode": "demo",
+    "source": {
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=184",
+      "version": "現行法版本未核對",
+      "amendedAt": null,
+      "checkedAt": null,
+      "verification": "official-unavailable",
+      "note": "官方請求回傳403；以下為示範轉錄，非已查核原文。"
+    },
+    "prompt": "讓法典的兩片記憶結晶重新拼合。",
+    "explanation": "兩格分別是「過失」與「權利」。即使未使用字庫，仍有法條上下文提示，僅屬有提示回憶。",
+    "version": "demo-1",
+    "segments": ["因故意或", "，不法侵害他人之", "者，負損害賠償責任。"],
+    "choices": ["過失", "權利", "利益", "無故意"],
+    "acceptedAnswers": [["過失"], ["權利"]],
+    "hint": "先回憶歸責文字，再回憶保護客體。"
+  },
+  {
+    "id": "q.civil.184.morals.multi",
+    "type": "multi",
+    "knowledgePointIds": ["kp.civil.184.morals"],
+    "chapterId": "tw.civil.tort",
+    "reviewStatus": "pending",
+    "mode": "demo",
+    "source": {
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=184",
+      "version": "現行法版本未核對",
+      "amendedAt": null,
+      "checkedAt": null,
+      "verification": "official-unavailable",
+      "note": "官方請求回傳403；以下為示範轉錄，非已查核原文。"
+    },
+    "prompt": "不看字庫，補齊後段法則。",
+    "explanation": "示範文字為「故意以背於善良風俗之方法」。這是上下文挖空，不是完整無提示回憶。",
+    "version": "demo-1",
+    "segments": ["", "以背於", "之方法，加損害於他人者亦同。"],
+    "choices": ["故意", "善良風俗", "過失", "公序良俗"],
+    "acceptedAnswers": [["故意"], ["善良風俗"]],
+    "hint": "第1項後段的起首與方法用語。"
+  },
+  {
+    "id": "q.civil.184.protection.multi",
+    "type": "multi",
+    "knowledgePointIds": ["kp.civil.184.protection", "kp.civil.184.proviso"],
+    "chapterId": "tw.civil.tort",
+    "reviewStatus": "pending",
+    "mode": "demo",
+    "source": {
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=184",
+      "version": "現行法版本未核對",
+      "amendedAt": null,
+      "checkedAt": null,
+      "verification": "official-unavailable",
+      "note": "官方請求回傳403；以下為示範轉錄，非已查核原文。"
+    },
+    "prompt": "回憶第2項的本文與但書。",
+    "explanation": "示範用語分別為「法律」與「無過失」。法律是否屬保護他人之法律仍須個案解釋。",
+    "version": "demo-1",
+    "segments": [
+      "違反保護他人之",
+      "，致生損害於他人者，負賠償責任。但能證明其行為",
+      "者，不在此限。"
+    ],
+    "choices": ["法律", "無過失", "命令", "無故意"],
+    "acceptedAnswers": [["法律"], ["無過失"]],
+    "hint": "一格是規範類型，一格是但書文字。"
+  },
+  {
+    "id": "q.civil.184.fault.error",
+    "type": "error",
+    "knowledgePointIds": ["kp.civil.184.fault"],
+    "chapterId": "tw.civil.tort",
+    "reviewStatus": "pending",
+    "mode": "demo",
+    "source": {
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=184",
+      "version": "現行法版本未核對",
+      "amendedAt": null,
+      "checkedAt": null,
+      "verification": "official-unavailable",
+      "note": "官方請求回傳403；以下為示範轉錄，非已查核原文。"
+    },
+    "prompt": "幻影悄悄改動了一個詞。點出錯字，再修復它。",
+    "explanation": "前段為「故意或過失」，不是「故意或重大過失」。這只是文字錯誤辨識。",
+    "version": "demo-1",
+    "tokens": [
+      "因故意或",
+      "重大過失",
+      "，不法侵害他人之權利者，負損害賠償責任。"
+    ],
+    "errorIndex": 1,
+    "choices": ["過失", "無過失", "故意"],
+    "acceptedAnswers": [["過失"]],
+    "hint": "檢查過失程度是否被加重。"
+  },
+  {
+    "id": "q.civil.184.rights.error",
+    "type": "error",
+    "knowledgePointIds": ["kp.civil.184.rights"],
+    "chapterId": "tw.civil.tort",
+    "reviewStatus": "pending",
+    "mode": "demo",
+    "source": {
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=184",
+      "version": "現行法版本未核對",
+      "amendedAt": null,
+      "checkedAt": null,
+      "verification": "official-unavailable",
+      "note": "官方請求回傳403；以下為示範轉錄，非已查核原文。"
+    },
+    "prompt": "找出被幻影替換的保護客體。",
+    "explanation": "本示範的第1項前段使用「權利」。後段與第2項須另行理解，不能混為同一要件。",
+    "version": "demo-1",
+    "tokens": ["因故意或過失，不法侵害他人之", "期待", "者，負損害賠償責任。"],
+    "errorIndex": 1,
+    "choices": ["權利", "重大利益", "約定"],
+    "acceptedAnswers": [["權利"]],
+    "hint": "僅辨識第1項前段文字。"
+  },
+  {
+    "id": "q.civil.184.proviso.error",
+    "type": "error",
+    "knowledgePointIds": ["kp.civil.184.proviso"],
+    "chapterId": "tw.civil.tort",
+    "reviewStatus": "pending",
+    "mode": "demo",
+    "source": {
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=184",
+      "version": "現行法版本未核對",
+      "amendedAt": null,
+      "checkedAt": null,
+      "verification": "official-unavailable",
+      "note": "官方請求回傳403；以下為示範轉錄，非已查核原文。"
+    },
+    "prompt": "但書中的細微差異，會改變整片島嶼。",
+    "explanation": "第2項但書文字為「無過失」，不僅是「無故意」。",
+    "version": "demo-1",
+    "tokens": ["但能證明其行為", "無故意", "者，不在此限。"],
+    "errorIndex": 1,
+    "choices": ["無過失", "無重大過失", "正當"],
+    "acceptedAnswers": [["無過失"]],
+    "hint": "沒有故意，不等於沒有過失。"
+  },
+  {
+    "id": "q.civil.184.clauses.match",
+    "type": "match",
+    "knowledgePointIds": ["kp.civil.184.fault", "kp.civil.184.morals"],
+    "chapterId": "tw.civil.tort",
+    "reviewStatus": "pending",
+    "mode": "demo",
+    "source": {
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=184",
+      "version": "現行法版本未核對",
+      "amendedAt": null,
+      "checkedAt": null,
+      "verification": "official-unavailable",
+      "note": "官方請求回傳403；以下為示範轉錄，非已查核原文。"
+    },
+    "prompt": "將記憶碎片送回對應的位置。",
+    "explanation": "此配對只練習第1項前、後段的文字定位，不處理全部成立要件或爭議問題。",
+    "version": "demo-1",
+    "pairs": [
+      {
+        "id": "pair.front",
+        "left": "第1項前段",
+        "right": "故意或過失"
+      },
+      {
+        "id": "pair.back",
+        "left": "第1項後段",
+        "right": "故意・背於善良風俗"
+      }
+    ],
+    "hint": "前段與後段的主觀文字並不相同。"
+  },
+  {
+    "id": "q.civil.184.protection.match",
+    "type": "match",
+    "knowledgePointIds": ["kp.civil.184.protection", "kp.civil.184.proviso"],
+    "chapterId": "tw.civil.tort",
+    "reviewStatus": "pending",
+    "mode": "demo",
+    "source": {
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=184",
+      "version": "現行法版本未核對",
+      "amendedAt": null,
+      "checkedAt": null,
+      "verification": "official-unavailable",
+      "note": "官方請求回傳403；以下為示範轉錄，非已查核原文。"
+    },
+    "prompt": "將本文與但書接回法則星圖。",
+    "explanation": "第2項本文與但書應分開辨認。此處不將爭議法律解釋設成唯一答案。",
+    "version": "demo-1",
+    "pairs": [
+      {
+        "id": "pair.main",
+        "left": "第2項本文",
+        "right": "違反保護他人之法律"
+      },
+      {
+        "id": "pair.except",
+        "left": "第2項但書",
+        "right": "能證明其行為無過失"
+      }
+    ],
+    "hint": "先分辨責任本文與排除的但書。"
+  }
+]

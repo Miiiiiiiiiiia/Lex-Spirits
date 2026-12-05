@@ -1,0 +1,52 @@
+import { readFileSync, existsSync } from "node:fs";
+import { bundledPack } from "../src/data/content";
+import { validatePack } from "../src/engine/schema";
+const p = validatePack(bundledPack);
+const read = (name: string) =>
+  JSON.parse(
+    readFileSync(new URL(`../src/data/${name}.json`, import.meta.url), "utf8"),
+  );
+const islandRows = read("islands"),
+  spiritRows = read("spirits"),
+  buildingRows = read("buildings"),
+  evolutions = read("evolutions"),
+  rewards = read("rewards"),
+  balance = read("game-balance");
+for (const rows of [islandRows, spiritRows, buildingRows, evolutions, rewards])
+  if (new Set(rows.map((r: { id: string }) => r.id)).size !== rows.length)
+    throw Error("遊戲設定ID重複");
+for (const s of spiritRows) {
+  if (!islandRows.some((i: { id: string }) => i.id === s.islandId))
+    throw Error("精靈島嶼失聯");
+  if (s.available && !p.statutes.some((l) => l.id === s.statuteId))
+    throw Error("可玩精靈法條失聯");
+  for (const k of s.knowledgePointIds)
+    if (!p.knowledgePoints.some((point) => point.id === k))
+      throw Error("精靈知識點失聯");
+}
+for (const b of buildingRows)
+  if (!islandRows.some((i: { id: string }) => i.id === b.islandId))
+    throw Error("建築島嶼失聯");
+if (evolutions.some((e: { stages: unknown[] }) => e.stages.length !== 5))
+  throw Error("進化階段不完整");
+if (
+  Math.abs(
+    Object.values(balance.gacha.plannedRates).reduce(
+      (n: number, v) => n + Number(v),
+      0,
+    ) - 1,
+  ) > 1e-9
+)
+  throw Error("未啟用召喚候選機率總和錯誤");
+const manifest = JSON.parse(
+  readFileSync(new URL("../ASSET_MANIFEST.json", import.meta.url), "utf8"),
+);
+for (const asset of manifest.assets)
+  if (asset.file && !existsSync(new URL("../" + asset.file, import.meta.url)))
+    throw Error("素材清單指向不存在的圖片");
+console.log(
+  `PASS ${p.statutes.length} statutes, ${p.knowledgePoints.length} points, ${p.questions.length} questions. All demo / pending; official-reviewed formal bank: ${p.questions.filter((q) => q.mode === "formal").length}.`,
+);
+console.log(
+  `PASS spirit/island/building/evolution/reward relations; ${manifest.assets.length} asset manifest entries, only actual files treated as generated.`,
+);

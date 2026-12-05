@@ -1,0 +1,57 @@
+[
+  {
+    "id": "kp.civil.184.fault",
+    "statuteId": "tw.civil.code.art184",
+    "nodeId": "tw.civil.code.art184.p1.front",
+    "chapterId": "tw.civil.tort",
+    "title": "故意或過失",
+    "kind": "teaching-summary",
+    "summary": "第1項前段文字包含「故意或過失」。",
+    "reviewStatus": "pending",
+    "confusableIds": ["kp.civil.184.morals"]
+  },
+  {
+    "id": "kp.civil.184.rights",
+    "statuteId": "tw.civil.code.art184",
+    "nodeId": "tw.civil.code.art184.p1.front",
+    "chapterId": "tw.civil.tort",
+    "title": "權利侵害",
+    "kind": "teaching-summary",
+    "summary": "前段文字使用「權利」，不以教學比喻代替法律要件。",
+    "reviewStatus": "pending",
+    "confusableIds": ["kp.civil.184.morals"]
+  },
+  {
+    "id": "kp.civil.184.morals",
+    "statuteId": "tw.civil.code.art184",
+    "nodeId": "tw.civil.code.art184.p1.back",
+    "chapterId": "tw.civil.tort",
+    "title": "背於善良風俗",
+    "kind": "teaching-summary",
+    "summary": "第1項後段以故意及背於善良風俗之方法為文字辨識重點。",
+    "reviewStatus": "pending",
+    "confusableIds": ["kp.civil.184.fault", "kp.civil.184.rights"]
+  },
+  {
+    "id": "kp.civil.184.protection",
+    "statuteId": "tw.civil.code.art184",
+    "nodeId": "tw.civil.code.art184.p2.main",
+    "chapterId": "tw.civil.tort",
+    "title": "保護他人之法律",
+    "kind": "teaching-summary",
+    "summary": "第2項本文的文字辨識重點。",
+    "reviewStatus": "pending",
+    "confusableIds": ["kp.civil.184.proviso"]
+  },
+  {
+    "id": "kp.civil.184.proviso",
+    "statuteId": "tw.civil.code.art184",
+    "nodeId": "tw.civil.code.art184.p2.proviso",
+    "chapterId": "tw.civil.tort",
+    "title": "無過失但書",
+    "kind": "teaching-summary",
+    "summary": "第2項但書包含「能證明其行為無過失」。",
+    "reviewStatus": "pending",
+    "confusableIds": ["kp.civil.184.protection"]
+  }
+]

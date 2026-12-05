@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "worldId": "lex.tw",
+  "subjects": [
+    {
+      "id": "tw.civil",
+      "name": "民法"
+    },
+    {
+      "id": "tw.criminal",
+      "name": "刑法"
+    },
+    {
+      "id": "tw.administrative",
+      "name": "行政法",
+      "multiStatute": true
+    },
+    {
+      "id": "tw.constitution",
+      "name": "憲法"
+    },
+    {
+      "id": "tw.civil-procedure",
+      "name": "民事訴訟法"
+    },
+    {
+      "id": "tw.criminal-procedure",
+      "name": "刑事訴訟法"
+    },
+    {
+      "id": "tw.commercial",
+      "name": "商事法"
+    }
+  ],
+  "laws": [
+    {
+      "id": "tw.civil.code",
+      "subjectId": "tw.civil",
+      "name": "民法",
+      "officialCode": "B0000001"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "tw.civil.tort",
+      "lawId": "tw.civil.code",
+      "name": "侵權行為",
+      "enabled": true
+    },
+    {
+      "id": "tw.civil.general",
+      "lawId": "tw.civil.code",
+      "name": "民法總則",
+      "enabled": false
+    },
+    {
+      "id": "tw.civil.restitution",
+      "lawId": "tw.civil.code",
+      "name": "不當得利",
+      "enabled": false
+    },
+    {
+      "id": "tw.civil.damages",
+      "lawId": "tw.civil.code",
+      "name": "損害賠償",
+      "enabled": false
+    }
+  ],
+  "pendingScope": [
+    "民法1–31",
+    "民法179–183",
+    "民法185–198（198是否正式納入待使用者確認）",
+    "民法213–218之1",
+    "無因管理：學習範圍待確認"
+  ]
+}

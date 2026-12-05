@@ -1,0 +1,66 @@
+[
+  {
+    "islandId": "island.tort",
+    "element": "金繼",
+    "race": "林間守護族",
+    "reviewStatus": "pending",
+    "evolutionId": "evo.evidence-v1",
+    "masteryFrom": "knowledge-points",
+    "collectionFrom": "learning",
+    "assetVersion": 1,
+    "id": "spirit.shuro",
+    "name": "拾珞",
+    "statuteId": "tw.civil.code.art184",
+    "personality": "謹慎而溫柔",
+    "story": "拾起散落的法則，讓破碎的盾重新守護世界。每一道金紋，都記著一次真實的回憶。",
+    "knowledgePointIds": [
+      "kp.civil.184.fault",
+      "kp.civil.184.rights",
+      "kp.civil.184.morals",
+      "kp.civil.184.protection",
+      "kp.civil.184.proviso"
+    ],
+    "assets": {
+      "egg": "egg",
+      "born": "shuro-born",
+      "growth": "shuro-growth"
+    },
+    "available": true
+  },
+  {
+    "islandId": "island.tort",
+    "element": "金繼",
+    "race": "林間守護族",
+    "reviewStatus": "pending",
+    "evolutionId": "evo.evidence-v1",
+    "masteryFrom": "knowledge-points",
+    "collectionFrom": "learning",
+    "assetVersion": 1,
+    "id": "spirit.linkstar",
+    "name": "繫星",
+    "statuteId": "tw.civil.code.art185",
+    "personality": "團結",
+    "story": "連結彼此的光。資料與原畫尚待製作。",
+    "knowledgePointIds": [],
+    "assets": {},
+    "available": false
+  },
+  {
+    "islandId": "island.tort",
+    "element": "金繼",
+    "race": "林間守護族",
+    "reviewStatus": "pending",
+    "evolutionId": "evo.evidence-v1",
+    "masteryFrom": "knowledge-points",
+    "collectionFrom": "learning",
+    "assetVersion": 1,
+    "id": "spirit.shelter",
+    "name": "庇羽",
+    "statuteId": "tw.civil.code.art188",
+    "personality": "可靠",
+    "story": "守護者與助手的同行故事。資料與原畫尚待製作。",
+    "knowledgePointIds": [],
+    "assets": {},
+    "available": false
+  }
+]

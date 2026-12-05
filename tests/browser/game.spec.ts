@@ -1,0 +1,362 @@
+import { test, expect, type Page } from "@playwright/test";
+import { readFileSync, writeFileSync } from "node:fs";
+import type { Question } from "../../src/engine/schema";
+const bundledPack = {
+  questions: JSON.parse(
+    readFileSync(
+      new URL("../../src/data/questions.json", import.meta.url),
+      "utf8",
+    ),
+  ) as Question[],
+};
+async function saved(page: Page) {
+  return page.evaluate(async () => {
+    const db = await new Promise<IDBDatabase>((resolve, reject) => {
+      const request = indexedDB.open("lex-spirits", 2);
+      request.onsuccess = () => resolve(request.result);
+      request.onerror = () => reject(request.error);
+    });
+    return new Promise<any>((resolve, reject) => {
+      const r = db.transaction("state").objectStore("state").get("game");
+      r.onsuccess = () => {
+        resolve(r.result);
+        db.close();
+      };
+      r.onerror = () => reject(r.error);
+    });
+  });
+}
+async function answerCurrent(page: Page, correct = true) {
+  const state = await saved(page);
+  const q = bundledPack.questions.find(
+    (q) => q.id === state.session.queue[state.session.index],
+  )!;
+  if (q.type === "single") {
+    await page
+      .locator(".word-bank")
+      .getByRole("button", {
+        name: correct
+          ? q.acceptedAnswers![0][0]
+          : q.choices!.find((c) => !q.acceptedAnswers![0].includes(c))!,
+        exact: true,
+      })
+      .click();
+  } else if (q.type === "multi") {
+    for (let i = 0; i < q.acceptedAnswers!.length; i++)
+      await page
+        .getByLabel(`第${i + 1}個空格`)
+        .fill(correct ? q.acceptedAnswers![i][0] : "錯誤詞");
+  } else if (q.type === "error") {
+    await page
+      .locator(".error-text")
+      .getByRole("button", {
+        name: q.tokens![correct ? q.errorIndex! : 0],
+        exact: true,
+      })
+      .click();
+    await page
+      .locator(".word-bank")
+      .getByRole("button", { name: q.acceptedAnswers![0][0], exact: true })
+      .click();
+  } else
+    for (const pair of q.pairs!) {
+      await page
+        .locator(".pair-grid>div")
+        .first()
+        .getByRole("button", { name: new RegExp(pair.left) })
+        .click();
+      await page
+        .locator(".pair-grid>div")
+        .nth(1)
+        .getByRole("button", { name: pair.right, exact: true })
+        .click();
+    }
+  await page.getByRole("button", { name: "修復法則", exact: true }).click();
+  await expect(page.locator(".answer-feedback")).toBeVisible();
+  return q;
+}
+test("phone loop: objective answers, pause/resume, hatch and backup restore", async ({
+  page,
+  browser,
+}) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await page.goto("./");
+  await expect(
+    page.getByRole("button", { name: /開始示範試煉/ }),
+  ).toBeVisible();
+  await page.screenshot({
+    path: "docs/screenshots/home-iphone.png",
+    fullPage: false,
+  });
+  await page.getByRole("button", { name: /開始示範試煉/ }).click();
+  await answerCurrent(page);
+  await page.screenshot({
+    path: "docs/screenshots/trial-iphone.png",
+    fullPage: false,
+  });
+  let before = await saved(page);
+  expect(before.session.answers).toHaveLength(1);
+  const xp = before.xp;
+  await page.getByRole("button", { name: "暫停試煉並返回家園" }).click();
+  await page.reload();
+  await page.getByRole("button", { name: /繼續未完成/ }).click();
+  await expect(page.getByRole("button", { name: "下一道法則" })).toBeVisible();
+  expect((await saved(page)).xp).toBe(xp);
+  await page.getByRole("button", { name: "下一道法則" }).click();
+  await answerCurrent(page);
+  await page.getByRole("button", { name: "收下這次的星光" }).click();
+  await expect(page.getByRole("dialog")).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "拾珞・初生精靈" }),
+  ).toBeVisible();
+  expect((await saved(page)).stage).toBe(1);
+  await page.locator(".result-scene > img").evaluate(async (img) => {
+    await Promise.all(img.getAnimations().map((a) => a.finished));
+  });
+  await page.screenshot({
+    path: "docs/screenshots/hatching-iphone.png",
+    fullPage: false,
+  });
+  await page.getByRole("button", { name: "回到精靈身邊" }).click();
+  await page.getByRole("button", { name: "開啟設定與備份" }).click();
+  const download = page.waitForEvent("download");
+  await page.getByRole("button", { name: "匯出進度備份" }).click();
+  const file = await (await download).path();
+  expect(file).toBeTruthy();
+  const context = await browser.newContext({
+    baseURL: "http://127.0.0.1:4173/Lex-Spirits/",
+    viewport: { width: 390, height: 844 },
+  });
+  const other = await context.newPage();
+  await other.goto("./");
+  await other.getByRole("button", { name: "開啟設定與備份" }).click();
+  await other.locator("input[type=file]").first().setInputFiles(file!);
+  await other.getByRole("button", { name: "確認還原這份備份" }).click();
+  await expect(other.getByRole("status")).toContainText("已還原本機備份");
+  expect((await saved(other)).xp).toBe((await saved(page)).xp);
+  expect((await saved(other)).session).toBeNull();
+  await context.close();
+  expect(errors).toEqual([]);
+});
+test("three-minute trial reaches every Phase 1 format; wrong answer and hint do not grant false evidence", async ({
+  page,
+}) => {
+  await page.goto("./");
+  await page.getByRole("button", { name: /3 分鐘/ }).click();
+  const seen = new Set<string>();
+  let first = true;
+  while ((await saved(page)).session) {
+    const q = await answerCurrent(page, !first);
+    seen.add(q.type);
+    if (first) {
+      await expect(page.locator(".answer-feedback")).toContainText(
+        "還有一道裂紋",
+      );
+      const state = await saved(page);
+      expect(state.xp).toBe(0);
+      first = false;
+    }
+    const next = page.getByRole("button", { name: "下一道法則" });
+    if (await next.count()) await next.click();
+    else await page.getByRole("button", { name: "收下這次的星光" }).click();
+  }
+  expect(seen.size).toBe(4);
+  expect((await saved(page)).stage).toBeLessThan(2);
+  await page.getByRole("button", { name: "回到精靈身邊" }).click();
+  await page.getByRole("button", { name: /開始示範試煉/ }).click();
+  await page.getByRole("button", { name: /查看提示/ }).click();
+  await answerCurrent(page);
+  const current = (await saved(page)).session.answers[0];
+  expect(current.hinted).toBe(true);
+  expect(current.xp).toBe(0);
+});
+test("PWA scoped shell, lazy world assets, offline answer and reload preserve progress", async ({
+  page,
+  context,
+}) => {
+  await page.goto("./");
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready;
+  });
+  await page.waitForFunction(() => !!navigator.serviceWorker.controller);
+  const manifest = await page.evaluate(
+    async () => await (await fetch("./manifest.webmanifest")).json(),
+  );
+  expect(manifest.start_url).toBe("./");
+  expect(
+    await page.evaluate(() => navigator.serviceWorker.controller!.scriptURL),
+  ).toContain("/Lex-Spirits/sw.js");
+  const cachesBefore = await page.evaluate(async () => {
+    const keys = await caches.keys();
+    let out: string[] = [];
+    for (const key of keys)
+      out.push(...(await (await caches.open(key)).keys()).map((r) => r.url));
+    return out;
+  });
+  expect(cachesBefore.some((url) => url.endsWith("world.webp"))).toBe(false);
+  await context.setOffline(true);
+  await page.reload();
+  await page.getByRole("button", { name: /開始示範試煉/ }).click();
+  await answerCurrent(page);
+  expect((await saved(page)).session.answers).toHaveLength(1);
+  await page.getByRole("button", { name: "暫停試煉並返回家園" }).click();
+  await page.reload();
+  await expect(page.getByRole("button", { name: /繼續未完成/ })).toBeVisible();
+  await page.screenshot({
+    path: "docs/screenshots/offline-iphone.png",
+    fullPage: false,
+  });
+  await context.setOffline(false);
+  await page.getByRole("button", { name: "群島", exact: true }).click();
+  await expect(page.locator(".world-map img")).toBeVisible();
+  await page.waitForFunction(async () => {
+    for (const key of await caches.keys())
+      if (
+        key.startsWith("lex-optional-") &&
+        (await (await caches.open(key)).keys()).some((r) =>
+          r.url.endsWith("world.webp"),
+        )
+      )
+        return true;
+    return false;
+  });
+  await context.setOffline(true);
+  await page.reload();
+  await page.getByRole("button", { name: "群島", exact: true }).click();
+  await expect(page.locator(".world-map img")).toHaveJSProperty(
+    "complete",
+    true,
+  );
+  await context.setOffline(false);
+});
+test("iPhone, iPad portrait/landscape and desktop layouts have valid art and no overflow", async ({
+  browser,
+}) => {
+  for (const [name, width, height] of [
+    ["iphone-se", 375, 667],
+    ["ipad", 768, 1024],
+    ["ipad-landscape", 1024, 768],
+    ["desktop", 1440, 1000],
+  ] as const) {
+    const context = await browser.newContext({
+      baseURL: "http://127.0.0.1:4173/Lex-Spirits/",
+      viewport: { width, height },
+      reducedMotion: "reduce",
+    });
+    const page = await context.newPage();
+    await page.goto("./");
+    await expect(
+      page.getByRole("button", { name: /開始示範試煉/ }),
+    ).toBeVisible();
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth > innerWidth,
+      ),
+    ).toBe(false);
+    const start = await page
+      .getByRole("button", { name: /開始示範試煉/ })
+      .boundingBox();
+    if (width < 500) expect(start!.y + start!.height).toBeLessThan(height - 64);
+    const images = await page
+      .locator("img")
+      .evaluateAll((images) =>
+        images.map(
+          (i) =>
+            (i as HTMLImageElement).complete &&
+            (i as HTMLImageElement).naturalWidth > 0,
+        ),
+      );
+    expect(images.every(Boolean)).toBe(true);
+    await page.screenshot({
+      path: `docs/screenshots/home-${name}.png`,
+      fullPage: false,
+    });
+    await page.getByRole("button", { name: "圖鑑", exact: true }).click();
+    await expect(page.getByRole("heading", { name: "精靈圖鑑" })).toBeVisible();
+    await page.screenshot({
+      path: `docs/screenshots/codex-${name}.png`,
+      fullPage: false,
+    });
+    await context.close();
+  }
+});
+test("content update preserves learning and archives old law, invalid packs stay out", async ({
+  page,
+}) => {
+  await page.goto("./");
+  await page.getByRole("button", { name: /開始示範試煉/ }).click();
+  await answerCurrent(page);
+  await page.getByRole("button", { name: /現在收尾/ }).click();
+  await page.getByRole("button", { name: "回到精靈身邊" }).click();
+  const original = await saved(page);
+  const pointId = Object.keys(original.progress.demo)[0];
+  const attempts = original.progress.demo[pointId].attempts;
+  await page.getByRole("button", { name: "開啟設定與備份" }).click();
+  const input = page.locator("input[type=file]").nth(1);
+  await input.setInputFiles({
+    name: "invalid.json",
+    mimeType: "application/json",
+    buffer: Buffer.from("{}"),
+  });
+  await expect(page.locator(".settings-message")).not.toBeEmpty();
+  expect((await saved(page)).content.version).toBe(original.content.version);
+  const pack = structuredClone(original.content);
+  pack.version = "browser-update-2";
+  pack.statutes[0].version = "browser-law-v2";
+  await input.setInputFiles({
+    name: "review-demo.json",
+    mimeType: "application/json",
+    buffer: Buffer.from(JSON.stringify(pack)),
+  });
+  await expect(page.locator(".settings-message")).toContainText(
+    "通過驗證並匯入",
+  );
+  const updated = await saved(page);
+  expect(updated.progress.demo[pointId].attempts).toBe(attempts);
+  expect(updated.progress.demo[pointId].needsRecheck).toBe(true);
+  expect(updated.contentHistory).toHaveLength(1);
+  await page.locator(".chapter-settings input").first().uncheck();
+  await page.getByRole("button", { name: "關閉視窗" }).click();
+  await page.getByRole("button", { name: /開始示範試煉/ }).click();
+  await expect(page.getByRole("alert")).toContainText("沒有可用的示範題目");
+});
+test("PWA update notice activates a new scoped cache without losing saved answers", async ({
+  page,
+}) => {
+  const path = new URL("../../dist/sw.js", import.meta.url);
+  const original = readFileSync(path, "utf8");
+  try {
+    await page.goto("./");
+    await page.evaluate(async () => {
+      await navigator.serviceWorker.ready;
+    });
+    await page.waitForFunction(() => !!navigator.serviceWorker.controller);
+    await page.getByRole("button", { name: /開始示範試煉/ }).click();
+    await answerCurrent(page);
+    await page.getByRole("button", { name: "暫停試煉並返回家園" }).click();
+    const before = await saved(page);
+    const modified = original.replace(
+      /const VERSION = "([^"]+)"/,
+      'const VERSION = "$1-e2e-update"',
+    );
+    expect(modified).not.toBe(original);
+    writeFileSync(path, modified);
+    await page.evaluate(async () => {
+      const r = await navigator.serviceWorker.getRegistration();
+      await r!.update();
+    });
+    await page.getByRole("button", { name: /新版本已就緒/ }).click();
+    await expect(
+      page.getByRole("button", { name: /繼續未完成/ }),
+    ).toBeVisible();
+    await expect(
+      page.getByRole("button", { name: /新版本已就緒/ }),
+    ).toHaveCount(0);
+    const after = await saved(page);
+    expect(after.xp).toBe(before.xp);
+    expect(after.session.answers).toHaveLength(1);
+  } finally {
+    writeFileSync(path, original);
+  }
+});

@@ -1,0 +1,896 @@
+import { useCallback, useEffect, useState } from "react";
+import {
+  Home,
+  Swords,
+  Compass,
+  BookOpen,
+  Sparkles,
+  Settings2,
+  ArrowRight,
+  ChevronRight,
+  Diamond,
+  Clock3,
+  Leaf,
+  Lock,
+  Shield,
+  CloudOff,
+  Check,
+  Star,
+  Download,
+} from "lucide-react";
+import {
+  loadGame,
+  transactGame,
+  startSession,
+  submitAnswer,
+  advanceSession,
+  finishSession,
+  initialState,
+  readBackup,
+  importContent,
+  type GameState,
+  type Session,
+} from "./storage/game";
+import { type AnswerInput, tierNames, freshPoint } from "./engine/memory";
+import { Trial, typeNames } from "./components/Trial";
+import { Spirit, asset, stageNames } from "./components/Spirit";
+import { Dialog } from "./components/Dialog";
+import { Settings } from "./components/Settings";
+import islands from "./data/islands.json";
+import spirits from "./data/spirits.json";
+type Tab = "home" | "trials" | "islands" | "codex" | "summon";
+const nav = [
+  { id: "home", name: "家園", icon: Home },
+  { id: "trials", name: "試煉", icon: Swords },
+  { id: "islands", name: "群島", icon: Compass },
+  { id: "codex", name: "圖鑑", icon: BookOpen },
+  { id: "summon", name: "召喚", icon: Sparkles },
+] as const;
+function soundFeedback(enabled: boolean, correct: boolean) {
+  if (!enabled) return;
+  try {
+    const context = new AudioContext();
+    const oscillator = context.createOscillator();
+    const gain = context.createGain();
+    oscillator.type = "sine";
+    oscillator.frequency.value = correct ? 660 : 280;
+    gain.gain.setValueAtTime(0.035, context.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, context.currentTime + 0.2);
+    oscillator.connect(gain);
+    gain.connect(context.destination);
+    oscillator.start();
+    oscillator.stop(context.currentTime + 0.2);
+    oscillator.onended = () => void context.close();
+  } catch {
+    /* Audio is optional and never blocks saving. */
+  }
+}
+export default function App() {
+  const [state, setState] = useState<GameState | null>(null),
+    [tab, setTab] = useState<Tab>("home"),
+    [playing, setPlaying] = useState(false),
+    [modal, setModal] = useState<"settings" | "spirit" | "library" | null>(
+      null,
+    ),
+    [result, setResult] = useState<Session | null>(null),
+    [busy, setBusy] = useState(false),
+    [error, setError] = useState(""),
+    [toast, setToast] = useState(""),
+    [online, setOnline] = useState(navigator.onLine),
+    [install, setInstall] = useState<Event | null>(null),
+    [update, setUpdate] = useState<ServiceWorkerRegistration | null>(null);
+  useEffect(() => {
+    void loadGame()
+      .then(setState)
+      .catch(() =>
+        setError(
+          "無法開啟本機存檔。請確認不是禁止儲存的瀏覽模式，再按重新載入。",
+        ),
+      );
+    const refresh = () => {
+      setOnline(navigator.onLine);
+      if (document.visibilityState === "visible")
+        void loadGame()
+          .then(setState)
+          .catch(() => setError("恢復存檔失敗，請先保留目前頁面。"));
+    };
+    const capture = (e: Event) => {
+      e.preventDefault();
+      setInstall(e);
+    };
+    window.addEventListener("online", refresh);
+    window.addEventListener("offline", refresh);
+    document.addEventListener("visibilitychange", refresh);
+    window.addEventListener("beforeinstallprompt", capture);
+    return () => {
+      window.removeEventListener("online", refresh);
+      window.removeEventListener("offline", refresh);
+      document.removeEventListener("visibilitychange", refresh);
+      window.removeEventListener("beforeinstallprompt", capture);
+    };
+  }, []);
+  useEffect(() => {
+    if (!("serviceWorker" in navigator) || !import.meta.env.PROD) return;
+    void navigator.serviceWorker
+      .register(`${import.meta.env.BASE_URL}sw.js`)
+      .then((r) => {
+        if (r.waiting) setUpdate(r);
+        r.addEventListener("updatefound", () => {
+          r.installing?.addEventListener("statechange", () => {
+            if (r.waiting && navigator.serviceWorker.controller) setUpdate(r);
+          });
+        });
+      })
+      .catch(() => setToast("離線快取尚未啟用，請在 HTTPS 或本機預覽重試。"));
+  }, []);
+  useEffect(() => {
+    if (!state) return;
+    document.documentElement.dataset.motion = state.settings.reducedMotion
+      ? "reduced"
+      : "full";
+  }, [state?.settings.reducedMotion]);
+  useEffect(() => {
+    if (!toast) return;
+    const timer = setTimeout(() => setToast(""), 4500);
+    return () => clearTimeout(timer);
+  }, [toast]);
+  const closeModal = useCallback(() => setModal(null), []);
+  const change = useCallback(async (fn: (s: GameState) => GameState) => {
+    setBusy(true);
+    setError("");
+    try {
+      const next = await transactGame(fn);
+      setState(next);
+      return next;
+    } catch (e) {
+      setError(`未能儲存：${e instanceof Error ? e.message : "請再試一次"}`);
+      throw e;
+    } finally {
+      setBusy(false);
+    }
+  }, []);
+  async function begin(duration: 30 | 60 | 180) {
+    try {
+      await change((s) => startSession(s, duration));
+      setPlaying(true);
+    } catch {
+      /* The visible error explains the failure. */
+    }
+  }
+  async function answer(input: AnswerInput, hint: boolean) {
+    try {
+      const next = await change((s) => submitAnswer(s, input, hint));
+      const a = next.session?.answers.at(-1);
+      soundFeedback(next.settings.sound, a?.correct ?? false);
+      if (next.settings.vibration && "vibrate" in navigator)
+        navigator.vibrate(a?.correct ? 20 : [15, 35, 15]);
+    } catch {
+      /* Remain on this question until persisted. */
+    }
+  }
+  async function advance() {
+    try {
+      const next = await change(advanceSession);
+      if (!next.session) {
+        setResult(next.lastSession);
+        setPlaying(false);
+      }
+    } catch {}
+  }
+  async function finish() {
+    try {
+      const next = await change(finishSession);
+      setPlaying(false);
+      setResult(next.lastSession);
+    } catch {}
+  }
+  if (!state)
+    return (
+      <div className="boot-screen">
+        <img src={asset("home")} alt="月光下的金繼之庭" />
+        <div>
+          <p className="eyebrow">LEX SPIRITS</p>
+          <h1>
+            法則精靈<span>法典群島</span>
+          </h1>
+          <p>{error || "正在喚醒這座島的記憶…"}</p>
+          {error && (
+            <button className="gold-button" onClick={() => location.reload()}>
+              重新載入
+            </button>
+          )}
+        </div>
+      </div>
+    );
+  const main =
+    spirits.find((s) => s.id === state.companionId) ??
+    spirits.find((s) => s.available)!;
+  const points = state.content.knowledgePoints.filter((k) =>
+    new Set<string>(main.knowledgePointIds).has(k.id),
+  );
+  const learned = points.filter(
+    (k) => (state.progress.demo[k.id]?.tier ?? 0) >= 1,
+  ).length;
+  const due = points.filter(
+    (k) =>
+      state.progress.demo[k.id] &&
+      state.progress.demo[k.id].dueAt <= Date.now(),
+  ).length;
+  return (
+    <div className="game-shell">
+      <header className="game-header">
+        <button
+          className="wordmark"
+          onClick={() => setTab("home")}
+          aria-label="Lex Spirits 返回家園"
+        >
+          <span className="logo-glyph">
+            <Shield size={20} />
+          </span>
+          <span>
+            法則精靈<small>LEX SPIRITS</small>
+          </span>
+        </button>
+        <div className="header-right">
+          <span className="currency">
+            <img src={asset("crystal-thumb")} alt="" />
+            {state.crystals}
+          </span>
+          <button
+            className="icon-button"
+            aria-label="開啟設定與備份"
+            onClick={() => setModal("settings")}
+          >
+            <Settings2 size={20} />
+          </button>
+        </div>
+      </header>
+      <div className="demo-ribbon">
+        <span className="tiny-star" />
+        示範世界 · 法律內容待查核及審查
+        {!online && (
+          <span className="offline-label">
+            <CloudOff size={12} />
+            離線遊玩
+          </span>
+        )}
+      </div>
+      {error && (
+        <div className="error-banner" role="alert">
+          {error}
+          <button onClick={() => setError("")} aria-label="關閉錯誤訊息">
+            ×
+          </button>
+        </div>
+      )}
+      {update && (
+        <button
+          className="update-banner"
+          onClick={() => {
+            update.waiting?.postMessage({ type: "SKIP_WAITING" });
+            navigator.serviceWorker.addEventListener(
+              "controllerchange",
+              () => location.reload(),
+              { once: true },
+            );
+          }}
+        >
+          新版本已就緒 · 本機進度已保存，點此更新
+        </button>
+      )}
+      <main className={`game-main tab-${tab}`}>
+        {tab === "home" && (
+          <div className="home-layout">
+            <section className="home-scene" aria-label="金繼之庭精靈家園">
+              <img
+                className="scene-art"
+                src={asset("home")}
+                alt="月光照耀的浮空森林、法典圖書館與金繼石台"
+                fetchPriority="high"
+              />
+              <div className="scene-shade" />
+              <div className="scene-title">
+                <span className="eyebrow">
+                  <Leaf size={12} />
+                  CHAPTER I · 金繼之庭
+                </span>
+                <h1>
+                  每一次回憶，
+                  <br />
+                  都讓世界亮一點。
+                </h1>
+                <p>
+                  不必一次記住所有。
+                  <br />
+                  今天，先接回一小片星光。
+                </p>
+              </div>
+              <div className="fireflies" aria-hidden="true">
+                {Array.from({ length: 9 }, (_, i) => (
+                  <i
+                    key={i}
+                    style={{
+                      left: `${12 + i * 9}%`,
+                      top: `${38 + (i % 3) * 15}%`,
+                      animationDelay: `${i * 0.7}s`,
+                    }}
+                  />
+                ))}
+              </div>
+              <button
+                className="companion"
+                aria-label="查看拾珞與進化條件"
+                onClick={() => setModal("spirit")}
+              >
+                <Spirit stage={state.stage} />
+                <span className="companion-shadow" />
+              </button>
+              <div className="scene-caption">
+                <span className="scene-location">
+                  <Compass size={13} />
+                  侵權行為島嶼
+                </span>
+                <span className="scene-version">
+                  A LITTLE LIGHT, A LITTLE CLOSER
+                </span>
+              </div>
+            </section>
+            <section className="home-content">
+              <div className="companion-note">
+                <span className="note-symbol">
+                  <Leaf size={19} />
+                </span>
+                <div>
+                  <span className="eyebrow">YOUR LITTLE GUARDIAN</span>
+                  <h2>
+                    {state.stage === 0
+                      ? "有一位小小守護者，正在等你。"
+                      : "拾珞，正記得與你同行的每一步。"}
+                  </h2>
+                  <p>
+                    {state.stage === 0
+                      ? "每修復一段法則，沉睡的精靈就離醒來更近一點。"
+                      : "那些曾經模糊的法則，正慢慢成為你的力量。"}
+                  </p>
+                </div>
+              </div>
+              <div className="quick-trial">
+                <div className="section-kicker">
+                  <span>
+                    <Swords size={15} />
+                    拾起一片記憶
+                  </span>
+                  <small>隨時開始，也能隨時離開</small>
+                </div>
+                <button
+                  className="gold-button primary-start"
+                  disabled={busy}
+                  onClick={() => void begin(30)}
+                >
+                  <span className="button-star">
+                    <Sparkles size={24} />
+                  </span>
+                  <span>
+                    <strong>
+                      {state.session ? "繼續未完成的試煉" : "開始示範試煉"}
+                    </strong>
+                    <small>
+                      {state.session
+                        ? "已完成的作答都在這裡"
+                        : "約 30 秒 · 2 道法則 · 不必有壓力"}
+                    </small>
+                  </span>
+                  <ArrowRight size={20} />
+                </button>
+                <div className="duration-row">
+                  <button disabled={busy} onClick={() => void begin(60)}>
+                    <Clock3 size={14} />
+                    <strong>1 分鐘</strong>
+                    <small>約 4 題</small>
+                  </button>
+                  <button disabled={busy} onClick={() => void begin(180)}>
+                    <Clock3 size={14} />
+                    <strong>3 分鐘</strong>
+                    <small>最多 8 題</small>
+                  </button>
+                </div>
+                <p className="gentle-line">
+                  沒有體力限制，沒有連續登入的壓力。
+                </p>
+              </div>
+              <button
+                className="memory-letter"
+                onClick={() => setModal("spirit")}
+              >
+                <div className="letter-art">
+                  <Spirit stage={Math.max(1, state.stage)} thumbnail />
+                </div>
+                <div>
+                  <span className="eyebrow">A LETTER FROM SHURO</span>
+                  <h3>
+                    {state.stage === 0
+                      ? "「我會在法則的另一端，等你。」"
+                      : "「每一道金紋，都記得你的努力。」"}
+                  </h3>
+                  <span>
+                    {stageNames[state.stage]} · {learned} / {points.length}{" "}
+                    個知識點已有辨識證據
+                  </span>
+                </div>
+                <ChevronRight size={17} />
+              </button>
+              <div className="home-footnote">
+                <span>
+                  <span className="status-dot" />
+                  {due
+                    ? `${due} 個知識點等你溫習`
+                    : "今晚的風很溫柔，照自己的步調走吧。"}
+                </span>
+                <button onClick={() => setModal("library")}>
+                  翻開法典 <BookOpen size={12} />
+                </button>
+              </div>
+            </section>
+          </div>
+        )}
+        {tab === "trials" && (
+          <section className="page-content">
+            <PageHeading
+              eyebrow="THE MEMORY SANCTUARY"
+              title="記憶試煉"
+              text="不是考驗你有沒有努力，而是幫記憶找到回家的路。"
+            />
+            <div className="trial-invite">
+              <img src={asset("crystal")} alt="記憶結晶" />
+              <span className="eyebrow">ONE SMALL ADVENTURE</span>
+              <h2>今天，留一點時間給自己。</h2>
+              <p>
+                {due
+                  ? `${due} 個知識點已到期，出題時會優先照顧它們。`
+                  : "到期、近期錯題與較不熟悉的法則，會優先出現。"}
+              </p>
+              {[30, 60, 180].map((time, i) => (
+                <button
+                  className={i === 0 ? "gold-button" : "outline-button"}
+                  key={time}
+                  onClick={() => void begin(time as 30 | 60 | 180)}
+                  disabled={busy}
+                >
+                  <Clock3 size={16} />
+                  {time === 30
+                    ? "30 秒"
+                    : time === 60
+                      ? "1 分鐘"
+                      : "3 分鐘"} ·{" "}
+                  {i === 0 ? "2 題" : i === 1 ? "4 題" : "最多 8 題"}
+                  <ArrowRight size={17} />
+                </button>
+              ))}
+            </div>
+            <div className="mode-list">
+              {Object.entries(typeNames).map(([id, name], i) => (
+                <div key={id}>
+                  <span>0{i + 1}</span>
+                  <div>
+                    <strong>{name}</strong>
+                    <small>
+                      {
+                        [
+                          "找回一個具有法律意義的關鍵字",
+                          "用上下文補齊多個記憶缺口",
+                          "將法條片段與制度位置連起來",
+                          "辨識被悄悄改動的法律用語",
+                        ][i]
+                      }
+                    </small>
+                  </div>
+                  <Check size={15} />
+                </div>
+              ))}
+            </div>
+            <p className="notice">
+              目前只有示範題庫，正式題庫為 0
+              題。即使題目客觀判定正確，也不表示其法律內容已通過審查。
+            </p>
+          </section>
+        )}
+        {tab === "islands" && (
+          <section className="page-content islands-page">
+            <PageHeading
+              eyebrow="THE CODEX ARCHIPELAGO"
+              title="法典群島"
+              text="在遙遠的星海中，仍有許多法則等待被想起。"
+            />
+            <div className="world-map">
+              <img
+                src={asset("world")}
+                alt="星海中漂浮的金繼之庭與七座遠方島嶼"
+                loading="lazy"
+              />
+              <button
+                className="map-island-button"
+                onClick={() => {
+                  setTab("home");
+                  setToast("已抵達金繼之庭。");
+                }}
+              >
+                <span className="status-dot" />
+                金繼之庭<small>侵權行為 · 探索家園</small>
+                <ChevronRight size={15} />
+              </button>
+            </div>
+            <div className="island-index">
+              {islands.map((island) => (
+                <button
+                  disabled={!island.available}
+                  key={island.id}
+                  onClick={() => setTab("home")}
+                >
+                  <span>
+                    {island.available ? <Leaf size={18} /> : <Lock size={17} />}
+                  </span>
+                  <div>
+                    <strong>{island.name}</strong>
+                    <small>
+                      {island.chapter} ·{" "}
+                      {island.available ? "示範區域開放" : "仍在遠方迷霧中"}
+                    </small>
+                  </div>
+                  {island.available && <ChevronRight size={16} />}
+                </button>
+              ))}
+            </div>
+          </section>
+        )}
+        {tab === "codex" && (
+          <section className="page-content">
+            <PageHeading
+              eyebrow="THE SPIRIT ARCHIVE"
+              title="精靈圖鑑"
+              text="法則不只是文字，也是陪你成長的微小生命。"
+            />
+            <button
+              className="featured-spirit"
+              onClick={() => setModal("spirit")}
+            >
+              <div className="spirit-card-glow" />
+              <Spirit stage={Math.max(1, state.stage)} />
+              <span className="spirit-number">No. 001 · CIVIL</span>
+              <div>
+                <small>金繼守護族 · 民法第184條</small>
+                <h2>
+                  拾珞 <span>SHURO</span>
+                </h2>
+                <p>
+                  {stageNames[state.stage]} ·{" "}
+                  {state.stage === 0
+                    ? "尚未孵化，圖示為初生預覽"
+                    : "已透過學習相遇"}
+                </p>
+              </div>
+              <ChevronRight size={22} />
+            </button>
+            <div className="evolution-gallery">
+              {["egg", "born", "growth"].map((id, i) => (
+                <button
+                  key={id}
+                  onClick={() => setModal("spirit")}
+                  className={state.stage < i ? "locked-art" : ""}
+                >
+                  <Spirit stage={i} thumbnail />
+                  <strong>{stageNames[i]}</strong>
+                  <small>{state.stage >= i ? "已收藏" : "等待記憶證據"}</small>
+                </button>
+              ))}
+            </div>
+            <div className="upcoming-spirits">
+              {spirits
+                .filter((s) => !s.available)
+                .map((s) => (
+                  <div key={s.id}>
+                    <Lock size={18} />
+                    <span>
+                      <strong>{s.name}</strong>
+                      <small>尚未開放 · 原畫與法條資料待製作</small>
+                    </span>
+                  </div>
+                ))}
+            </div>
+          </section>
+        )}
+        {tab === "summon" && (
+          <section className="page-content summon-page">
+            <PageHeading
+              eyebrow="A WISH AMONG THE STARS"
+              title="星光召喚"
+              text="每一顆結晶，都來自一段真實的回憶。"
+            />
+            <img
+              className="summon-crystal"
+              src={asset("crystal")}
+              alt="黃銅葉座上的青瓷記憶結晶"
+            />
+            <h2>星光，正在緩緩匯集。</h2>
+            <p>
+              本次停在 Phase 1，召喚祭壇尚未開放。
+              <br />
+              目前的結晶會保存在本機，沒有付費、廣告或抽取行為。
+            </p>
+            <span className="resource-seal">
+              <Diamond size={17} />
+              {state.crystals} 顆記憶結晶
+            </span>
+            <div className="notice">
+              主要法條精靈永遠由學習取得，不會被抽卡鎖住。未來召喚只提供外觀收藏；機率、保底與重複物品兌換會在
+              Phase 3 上線前公開。此頁不顯示未實作的抽卡按鈕。
+            </div>
+          </section>
+        )}
+      </main>
+      <nav className="bottom-nav" aria-label="主要遊戲區域">
+        {nav.map((item) => (
+          <button
+            key={item.id}
+            onClick={() => {
+              setTab(item.id);
+              window.scrollTo({ top: 0, behavior: "instant" });
+            }}
+            className={tab === item.id ? "active" : ""}
+            aria-current={tab === item.id ? "page" : undefined}
+          >
+            <item.icon size={21} strokeWidth={1.5} />
+            <span>{item.name}</span>
+            {tab === item.id && <i />}
+          </button>
+        ))}
+      </nav>
+      {playing && state.session && (
+        <Trial
+          key={state.session.id}
+          state={state}
+          onAnswer={answer}
+          onNext={() => void advance()}
+          onPause={() => {
+            setPlaying(false);
+            setTab("home");
+          }}
+          onFinish={() => void finish()}
+          busy={busy}
+        />
+      )}
+      {modal && (
+        <Dialog
+          title={
+            modal === "settings"
+              ? "守護者的旅行箱"
+              : modal === "library"
+                ? "金繼之庭・法典圖書館"
+                : "拾珞的記憶檔案"
+          }
+          onClose={closeModal}
+        >
+          {modal === "settings" ? (
+            <>
+              <Settings
+                state={state}
+                onSettings={(settings) =>
+                  change((s) => ({ ...s, settings })).then(() => {})
+                }
+                onRestore={async (raw) => {
+                  const restored = readBackup(raw);
+                  await change(() => restored);
+                  setPlaying(false);
+                  setResult(null);
+                }}
+                onContent={async (raw) => {
+                  await change((s) => importContent(s, raw));
+                }}
+              />
+              {install ? (
+                <button
+                  className="outline-button"
+                  onClick={() => {
+                    void (
+                      install as Event & { prompt: () => Promise<void> }
+                    ).prompt();
+                    setInstall(null);
+                  }}
+                >
+                  <Download size={16} />
+                  安裝到主畫面
+                </button>
+              ) : (
+                <p className="micro">
+                  iPhone：Safari 分享選單 →
+                  加入主畫面。首次線上開啟並完成快取後才可離線使用。
+                </p>
+              )}
+            </>
+          ) : (
+            <>
+              <div className="spirit-profile">
+                <Spirit stage={modal === "library" ? 1 : state.stage} />
+                <div>
+                  <span className="eyebrow">FOREST GUARDIAN</span>
+                  <h2>
+                    拾珞 <small>SHURO</small>
+                  </h2>
+                  <p>{main.story}</p>
+                  <span className="tag">
+                    {stageNames[state.stage]} · 經驗 {state.xp}
+                  </span>
+                </div>
+              </div>
+              <div className="notice">
+                盾牌與金繼只是記憶聯想，不取代精確法律要件。所有本版法律文字均為未查核、待審查的示範轉錄。
+              </div>
+              <h3>成長來自證據，而不是次數</h3>
+              <ul className="evidence-rules">
+                <li>孵化：2 個不同知識點，無額外提示的客觀正確證據。</li>
+                <li>成長：至少 3 個知識點、2 種題型、2 個不同成功日期。</li>
+                <li>
+                  覺醒與完全體：需要未來版本的無提示與延遲回憶證據。本版不開放。
+                </li>
+              </ul>
+              <h3>逐知識點的記憶核心</h3>
+              <div className="knowledge-list">
+                {points.map((k) => {
+                  const p = state.progress.demo[k.id] ?? freshPoint();
+                  return (
+                    <details key={k.id}>
+                      <summary>
+                        <span>
+                          {k.title}
+                          <small>
+                            {p.needsRecheck
+                              ? "內容更新・需重新確認"
+                              : tierNames[p.tier]}
+                          </small>
+                        </span>
+                        <span className="knowledge-pips">
+                          {[0, 1, 2, 3, 4].map((i) => (
+                            <i
+                              key={i}
+                              className={p.attempts && i <= p.tier ? "lit" : ""}
+                            />
+                          ))}
+                        </span>
+                      </summary>
+                      <p>{k.summary}</p>
+                      <dl>
+                        <dt>作答／正確</dt>
+                        <dd>
+                          {p.attempts}／{p.correct}
+                        </dd>
+                        <dt>提示／自行評分</dt>
+                        <dd>
+                          {p.hinted}／{p.selfRated}
+                        </dd>
+                        <dt>不同成功日期</dt>
+                        <dd>{p.successfulDays.length} 天</dd>
+                        <dt>已使用題型</dt>
+                        <dd>
+                          {p.types
+                            .map((t) =>
+                              t === "recall" ? "無提示回憶" : typeNames[t],
+                            )
+                            .join("、") || "尚未作答"}
+                        </dd>
+                        <dt>下次複習</dt>
+                        <dd>
+                          {p.dueAt
+                            ? new Date(p.dueAt).toLocaleString("zh-TW")
+                            : "完成首次練習後安排"}
+                        </dd>
+                      </dl>
+                    </details>
+                  );
+                })}
+              </div>
+              <h3>示範法條轉錄 · 非已查核原文</h3>
+              {state.content.statutes
+                .filter((s) => s.id === main.statuteId)
+                .map((s) => (
+                  <div key={s.id} className="statute-text">
+                    <strong>
+                      民法{s.articleLabel} · {s.title}
+                    </strong>
+                    {s.nodes.map((n) => (
+                      <p key={n.id}>{n.text}</p>
+                    ))}
+                    <a href={s.source.url} target="_blank" rel="noreferrer">
+                      前往全國法規資料庫 ↗
+                    </a>
+                    <small>
+                      法規版本：{s.source.version}
+                      ；查核日期：尚未完成；審查狀態：待審查。
+                    </small>
+                  </div>
+                ))}
+            </>
+          )}
+        </Dialog>
+      )}
+      {result && (
+        <Dialog
+          title={
+            state.stage > result.startStage
+              ? "有一束光，醒來了。"
+              : "把今天的星光，好好收下。"
+          }
+          onClose={() => setResult(null)}
+        >
+          <div
+            className={`result-scene ${state.stage > result.startStage ? "evolved" : ""}`}
+          >
+            <Spirit stage={state.stage} />
+            <span className="eyebrow">
+              {state.stage > result.startStage
+                ? "A LITTLE GUARDIAN AWAKENS"
+                : "EVERY MEMORY MATTERS"}
+            </span>
+            <h2>
+              {state.stage > result.startStage
+                ? `拾珞・${stageNames[state.stage]}`
+                : "你的法則，亮了一點。"}
+            </h2>
+            <p>
+              完成 {result.answers.length} 題 · 客觀正確{" "}
+              {result.answers.filter((a) => a.correct).length} 題
+            </p>
+            <div className="result-rewards">
+              <span>
+                +{result.answers.reduce((n, a) => n + a.xp, 0)} 精靈經驗
+              </span>
+              <span>
+                +{result.answers.reduce((n, a) => n + a.crystals, 0)} 記憶結晶
+              </span>
+            </div>
+            <p className="micro">
+              {result.answers.length
+                ? "已逐題保存，下次將優先照顧到期與需要修復的記憶。"
+                : "沒有完成題目也沒關係，下次再一起出發。"}
+              <br />
+              示範進度不會併入未來正式法律熟練度。
+            </p>
+            <button
+              className="gold-button"
+              onClick={() => {
+                setResult(null);
+                setTab("home");
+              }}
+            >
+              回到精靈身邊
+              <ArrowRight size={17} />
+            </button>
+            <button className="quiet-button" onClick={() => setResult(null)}>
+              略過動畫並關閉
+            </button>
+          </div>
+        </Dialog>
+      )}
+      {toast && (
+        <div className="toast" role="status">
+          {toast}
+        </div>
+      )}
+    </div>
+  );
+}
+function PageHeading({
+  eyebrow,
+  title,
+  text,
+}: {
+  eyebrow: string;
+  title: string;
+  text: string;
+}) {
+  return (
+    <header className="page-heading">
+      <span className="eyebrow">{eyebrow}</span>
+      <h1>{title}</h1>
+      <p>{text}</p>
+    </header>
+  );
+}

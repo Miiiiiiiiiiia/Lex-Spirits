@@ -1,0 +1,61 @@
+[
+  {
+    "id": "tw.civil.code.art184",
+    "lawId": "tw.civil.code",
+    "chapterId": "tw.civil.tort",
+    "articleLabel": "第184條",
+    "number": 184,
+    "suffix": null,
+    "title": "一般侵權行為",
+    "version": "demo-1",
+    "legalStatus": "effective-unverified",
+    "reviewStatus": "pending",
+    "source": {
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=184",
+      "version": "現行法版本未核對",
+      "amendedAt": null,
+      "checkedAt": null,
+      "verification": "official-unavailable",
+      "note": "官方請求回傳403；以下為示範轉錄，非已查核原文。"
+    },
+    "nodes": [
+      {
+        "id": "tw.civil.code.art184.p1.front",
+        "paragraph": 1,
+        "item": null,
+        "subitem": null,
+        "segment": "front",
+        "kind": "statute-transcription",
+        "text": "因故意或過失，不法侵害他人之權利者，負損害賠償責任。"
+      },
+      {
+        "id": "tw.civil.code.art184.p1.back",
+        "paragraph": 1,
+        "item": null,
+        "subitem": null,
+        "segment": "back",
+        "kind": "statute-transcription",
+        "text": "故意以背於善良風俗之方法，加損害於他人者亦同。"
+      },
+      {
+        "id": "tw.civil.code.art184.p2.main",
+        "paragraph": 2,
+        "item": null,
+        "subitem": null,
+        "segment": "main",
+        "kind": "statute-transcription",
+        "text": "違反保護他人之法律，致生損害於他人者，負賠償責任。"
+      },
+      {
+        "id": "tw.civil.code.art184.p2.proviso",
+        "paragraph": 2,
+        "item": null,
+        "subitem": null,
+        "segment": "proviso",
+        "kind": "statute-transcription",
+        "text": "但能證明其行為無過失者，不在此限。"
+      }
+    ],
+    "references": []
+  }
+]

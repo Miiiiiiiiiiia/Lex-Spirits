@@ -1,0 +1,74 @@
+[
+  {
+    "id": "island.tort",
+    "name": "金繼之庭",
+    "subjectId": "tw.civil",
+    "chapter": "侵權行為",
+    "description": "金繼修復之島",
+    "available": true,
+    "asset": "home"
+  },
+  {
+    "id": "island.general",
+    "name": "時之森",
+    "subjectId": "tw.civil",
+    "chapter": "民法總則",
+    "description": "古老森林與時光遺跡",
+    "available": false,
+    "asset": null
+  },
+  {
+    "id": "island.statutory",
+    "name": "晶湖工坊",
+    "subjectId": "tw.civil",
+    "chapter": "法定之債",
+    "description": "水晶湖泊與魔法工坊",
+    "available": false,
+    "asset": null
+  },
+  {
+    "id": "island.damages",
+    "name": "星衡工坊",
+    "subjectId": "tw.civil",
+    "chapter": "損害賠償",
+    "description": "黃銅天秤與星光工坊",
+    "available": false,
+    "asset": null
+  },
+  {
+    "id": "island.contract",
+    "name": "契約之城",
+    "subjectId": "tw.civil",
+    "chapter": "契約之債",
+    "description": "契約商業都市",
+    "available": false,
+    "asset": null
+  },
+  {
+    "id": "island.property",
+    "name": "岩冠城",
+    "subjectId": "tw.civil",
+    "chapter": "物權",
+    "description": "岩石山脈與古代城堡",
+    "available": false,
+    "asset": null
+  },
+  {
+    "id": "island.family",
+    "name": "暖葉村",
+    "subjectId": "tw.civil",
+    "chapter": "親屬",
+    "description": "溫暖森林村落",
+    "available": false,
+    "asset": null
+  },
+  {
+    "id": "island.inheritance",
+    "name": "月樹神殿",
+    "subjectId": "tw.civil",
+    "chapter": "繼承",
+    "description": "月光古樹與記憶神殿",
+    "available": false,
+    "asset": null
+  }
+]
