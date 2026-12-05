@@ -3,6 +3,7 @@ export const Review = z.enum([
   "draft",
   "pending",
   "reviewed",
+  "user-authorized",
   "needs-fix",
   "update-pending",
 ]);
@@ -14,6 +15,11 @@ const Source = z.object({
   checkedAt: z.string().nullable(),
   verification: z.string(),
   note: z.string().optional(),
+});
+const ReleaseApproval = z.object({
+  basis: z.literal("explicit-user-instruction"),
+  instruction: z.literal("直接加入正式題庫"),
+  sourceId: z.literal("source.user-provided.civil.phase2.v1"),
 });
 export const StatuteSchema = z.object({
   id: Id,
@@ -27,6 +33,7 @@ export const StatuteSchema = z.object({
   legalStatus: z.string(),
   reviewStatus: Review,
   source: Source,
+  releaseApproval: ReleaseApproval.optional(),
   nodes: z
     .array(
       z.object({
@@ -62,6 +69,7 @@ export const QuestionSchema = z
     reviewStatus: Review,
     mode: z.enum(["demo", "formal"]),
     source: Source,
+    releaseApproval: ReleaseApproval.optional(),
     prompt: z.string().min(1),
     explanation: z.string().min(1),
     version: z.string(),
@@ -110,6 +118,7 @@ export const QuestionSchema = z
     }
     if (
       q.mode === "formal" &&
+      !isUserAuthorized(q) &&
       (q.reviewStatus !== "reviewed" ||
         !q.reviewer ||
         !q.source.checkedAt ||
@@ -154,6 +163,17 @@ export type Statute = z.infer<typeof StatuteSchema>;
 export type KnowledgePoint = z.infer<typeof KnowledgeSchema>;
 export type Question = z.infer<typeof QuestionSchema>;
 export type ContentPack = z.infer<typeof PackSchema>;
+export function isUserAuthorized(q: {
+  reviewStatus: string;
+  source: { verification: string };
+  releaseApproval?: z.infer<typeof ReleaseApproval>;
+}) {
+  return (
+    q.reviewStatus === "user-authorized" &&
+    q.source.verification === "user-provided-unverified" &&
+    !!q.releaseApproval
+  );
+}
 export function validatePack(raw: unknown): ContentPack {
   const p = PackSchema.parse(raw);
   const all = [...p.statutes, ...p.knowledgePoints, ...p.questions];
@@ -194,6 +214,11 @@ export function validatePack(raw: unknown): ContentPack {
       const law = statutes.get(k.statuteId)!;
       if (
         q.mode === "formal" &&
+        !(
+          isUserAuthorized(q) &&
+          isUserAuthorized(law) &&
+          k.reviewStatus === "user-authorized"
+        ) &&
         (law.reviewStatus !== "reviewed" ||
           k.reviewStatus !== "reviewed" ||
           law.source.verification !== "official-verified" ||

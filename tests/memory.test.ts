@@ -7,7 +7,7 @@ import {
   makeQueue,
   eligibleQuestions,
 } from "../src/engine/memory";
-import { bundledPack } from "../src/data/content";
+import { demoPack as bundledPack } from "../src/data/content";
 import {
   initialState,
   startSession,
@@ -203,7 +203,8 @@ describe("save, migration and content identity", () => {
     const restored = readBackup(makeBackup(state));
     expect(restored).toEqual(state);
     expect(advanceSession(restored).session!.index).toBe(1);
-    expect(restored.progress.formal).toEqual({});
+    expect(Object.keys(restored.progress.formal)).toHaveLength(1);
+    expect(restored.progress.demo).toEqual({});
   });
   it("migrates version one without discarding unknown point IDs", () => {
     const current = initialState();
@@ -222,8 +223,8 @@ describe("save, migration and content identity", () => {
       freshPoint(),
       evidence,
     ).point;
-    const pack = structuredClone(bundledPack);
-    pack.statutes[0].version = "demo-2";
+    const pack = structuredClone(state.content);
+    pack.statutes[0].version = "release-2";
     const next = importContent(state, pack);
     expect(next.progress.demo["kp.civil.184.fault"].attempts).toBe(1);
     expect(next.progress.demo["kp.civil.184.fault"].needsRecheck).toBe(true);

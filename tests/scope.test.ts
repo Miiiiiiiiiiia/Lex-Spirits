@@ -5,7 +5,7 @@ import {
   getScopeCoverage,
   checkOfficialResponse,
 } from "../src/engine/scope";
-import { bundledPack } from "../src/data/content";
+import { demoPack as bundledPack } from "../src/data/content";
 import { initialState } from "../src/storage/game";
 describe("approved Phase 2 content scope", () => {
   it("covers exactly 184–198 and 213–218 plus 218-1 without gaps or unintended articles", () => {

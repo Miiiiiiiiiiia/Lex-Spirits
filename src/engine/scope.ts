@@ -63,7 +63,7 @@ export function getScopeCoverage(pack: ContentPack) {
       q.knowledgePointIds.some((id) => pointIds.has(id)),
     );
     const formal = questions.filter(
-      (q) => q.mode === "formal" && q.reviewStatus === "reviewed",
+      (q) => q.mode === "formal" && ["reviewed", "user-authorized"].includes(q.reviewStatus),
     );
     return {
       ...article,

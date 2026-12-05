@@ -47,3 +47,7 @@ npm run sources:collect -- --fetch
 ## 使用者提供摘錄
 
 補入191之1、191之2、191之3、216之1，修正原範圍漏計。詳見content/review/README.md。npm run validate:review檢查範圍、項次、雜湊與未審查狀態；整部法規所報修正日期不套用於各條。此檔尚未匯入遊戲題庫。
+
+## 使用者指定正式發布
+
+使用者最新明確指示「直接加入正式題庫」，本批改以user-authorized發布，未變更原始來源紀錄的pending狀態。遊戲載入released-content.json，合併既有184條節點、知識點及12題為63道正式練習題。新增51道原文填空只測所提供文字，不增補未查核的法律見解。reviewed與official-verified保持獨立，發布授權不冒充專業審查。

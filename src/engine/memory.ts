@@ -171,7 +171,8 @@ export function eligibleQuestions(
     (q) =>
       q.mode === mode &&
       chapters.includes(q.chapterId) &&
-      (mode === "demo" || q.reviewStatus === "reviewed"),
+      (mode === "demo" ||
+        ["reviewed", "user-authorized"].includes(q.reviewStatus)),
   );
 }
 export function makeQueue(

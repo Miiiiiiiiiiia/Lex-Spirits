@@ -46,7 +46,7 @@ for (const asset of manifest.assets)
   if (asset.file && !existsSync(new URL("../" + asset.file, import.meta.url)))
     throw Error("素材清單指向不存在的圖片");
 console.log(
-  `PASS ${p.statutes.length} statutes, ${p.knowledgePoints.length} points, ${p.questions.length} questions. All demo / pending; official-reviewed formal bank: ${p.questions.filter((q) => q.mode === "formal").length}.`,
+  `PASS ${p.statutes.length} statutes, ${p.knowledgePoints.length} points, ${p.questions.length} questions. User-authorized release; formal bank: ${p.questions.filter((q) => q.mode === "formal").length}.`,
 );
 console.log(
   `PASS spirit/island/building/evolution/reward relations; ${manifest.assets.length} asset manifest entries, only actual files treated as generated.`,
@@ -54,5 +54,5 @@ console.log(
 
 const coverage = getScopeCoverage(p);
 console.log(
-  `PASS ${contentScope.articles.length} approved expansion targets; ${coverage.filter((a) => a.demoQuestionCount > 0).length} currently playable articles; scope does not grant mastery.`,
+  `PASS ${contentScope.articles.length} approved expansion targets; ${coverage.filter((a) => a.demoQuestionCount + a.formalQuestionCount > 0).length} currently playable articles; scope does not grant mastery.`,
 );

@@ -6,10 +6,7 @@ export function ScopeCoverage({ content }: { content: ContentPack }) {
   const playable = rows.filter(
     (row) => row.demoQuestionCount + row.formalQuestionCount > 0,
   ).length;
-  const reviewed = rows.filter(
-    (row) =>
-      row.sourceVerified && row.legalReviewed && row.formalQuestionCount > 0,
-  ).length;
+  const reviewed = rows.filter((row) => row.formalQuestionCount > 0).length;
   return (
     <section className="scope-coverage" aria-labelledby="scope-title">
       <div className="eyebrow">
@@ -37,7 +34,7 @@ export function ScopeCoverage({ content }: { content: ContentPack }) {
           </dd>
         </div>
         <div>
-          <dt>正式題庫已就緒</dt>
+          <dt>正式練習已開放</dt>
           <dd>
             {reviewed}
             <small>條</small>
@@ -45,7 +42,7 @@ export function ScopeCoverage({ content }: { content: ContentPack }) {
         </div>
       </dl>
       <p className="notice">
-        其餘條文的正文與題目，需取得官方來源並完成審查後才會加入。現在不會用猜測的條文填滿題庫。
+        本批依使用者指定發布；來源為使用者提供，尚未完成獨立官方查核與專業法律審查。
       </p>
       {[...new Set(rows.map((row) => row.chapterId))].map((chapter) => (
         <details key={chapter} className="scope-chapter">
@@ -65,10 +62,8 @@ export function ScopeCoverage({ content }: { content: ContentPack }) {
                   <div>
                     <strong>民法{row.articleLabel}</strong>
                     <small>
-                      {row.formalQuestionCount > 0 &&
-                      row.sourceVerified &&
-                      row.legalReviewed
-                        ? `${row.formalQuestionCount}道正式題`
+                      {row.formalQuestionCount > 0
+                        ? `${row.formalQuestionCount}道正式題・使用者提供，未獨立查核`
                         : row.demoQuestionCount > 0
                           ? `${row.demoQuestionCount}道示範題・尚待查核審查`
                           : "來源與題庫待完成"}

@@ -210,12 +210,12 @@ export default function App() {
     new Set<string>(main.knowledgePointIds).has(k.id),
   );
   const learned = points.filter(
-    (k) => (state.progress.demo[k.id]?.tier ?? 0) >= 1,
+    (k) => (state.progress.formal[k.id]?.tier ?? 0) >= 1,
   ).length;
   const due = points.filter(
     (k) =>
-      state.progress.demo[k.id] &&
-      state.progress.demo[k.id].dueAt <= Date.now(),
+      state.progress.formal[k.id] &&
+      state.progress.formal[k.id].dueAt <= Date.now(),
   ).length;
   return (
     <div className="game-shell">
@@ -248,7 +248,7 @@ export default function App() {
       </header>
       <div className="demo-ribbon">
         <span className="tiny-star" />
-        示範世界 · 法律內容待查核及審查
+        民法正式練習 · 使用者提供，未獨立查核
         {!online && (
           <span className="offline-label">
             <CloudOff size={12} />
@@ -373,7 +373,7 @@ export default function App() {
                   </span>
                   <span>
                     <strong>
-                      {state.session ? "繼續未完成的試煉" : "開始示範試煉"}
+                      {state.session ? "繼續未完成的試煉" : "開始正式試煉"}
                     </strong>
                     <small>
                       {state.session
@@ -490,8 +490,7 @@ export default function App() {
               ))}
             </div>
             <p className="notice">
-              目前只有示範題庫，正式題庫為 0
-              題。即使題目客觀判定正確，也不表示其法律內容已通過審查。
+              正式題庫已開放26條、63題。來源為使用者提供並指定發布，尚未完成獨立官方查核與專業法律審查。
             </p>
           </section>
         )}
@@ -534,7 +533,7 @@ export default function App() {
                     <strong>{island.name}</strong>
                     <small>
                       {island.chapter} ·{" "}
-                      {island.available ? "示範區域開放" : "仍在遠方迷霧中"}
+                      {island.available ? "練習區域開放" : "仍在遠方迷霧中"}
                     </small>
                   </div>
                   {island.available && <ChevronRight size={16} />}
@@ -724,7 +723,7 @@ export default function App() {
                 </div>
               </div>
               <div className="notice">
-                盾牌與金繼只是記憶聯想，不取代精確法律要件。所有本版法律文字均為未查核、待審查的示範轉錄。
+                盾牌與金繼只是記憶聯想，不取代精確法律要件。本批正文由使用者提供並指定發布，尚未獨立查核。
               </div>
               <h3>成長來自證據，而不是次數</h3>
               <ul className="evidence-rules">
@@ -737,7 +736,7 @@ export default function App() {
               <h3>逐知識點的記憶核心</h3>
               <div className="knowledge-list">
                 {points.map((k) => {
-                  const p = state.progress.demo[k.id] ?? freshPoint();
+                  const p = state.progress.formal[k.id] ?? freshPoint();
                   return (
                     <details key={k.id}>
                       <summary>
@@ -789,17 +788,19 @@ export default function App() {
                   );
                 })}
               </div>
-              <h3>示範法條轉錄 · 非已查核原文</h3>
+              <h3>法條文字 · 使用者提供，未獨立查核</h3>
               {state.content.statutes
-                .filter((s) => s.id === main.statuteId)
+                .filter((s) => s.nodes.length > 0)
                 .map((s) => (
                   <div key={s.id} className="statute-text">
                     <strong>
                       民法{s.articleLabel} · {s.title}
                     </strong>
-                    {s.nodes.map((n) => (
-                      <p key={n.id}>{n.text}</p>
-                    ))}
+                    {s.nodes
+                      .filter((n) => n.segment === "whole")
+                      .map((n) => (
+                        <p key={n.id}>{n.text}</p>
+                      ))}
                     <a href={s.source.url} target="_blank" rel="noreferrer">
                       前往全國法規資料庫 ↗
                     </a>
@@ -853,7 +854,7 @@ export default function App() {
                 ? "已逐題保存，下次將優先照顧到期與需要修復的記憶。"
                 : "沒有完成題目也沒關係，下次再一起出發。"}
               <br />
-              示範進度不會併入未來正式法律熟練度。
+              既有示範紀錄保留，正式練習進度另行累積。
             </p>
             <button
               className="gold-button"

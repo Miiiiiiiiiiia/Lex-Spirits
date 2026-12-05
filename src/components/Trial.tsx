@@ -99,7 +99,7 @@ export function Trial({
           <X size={20} />
         </button>
         <div>
-          <span className="eyebrow">MEMORY TRIAL · 示範</span>
+          <span className="eyebrow">MEMORY TRIAL · {q.mode === "formal" ? "正式練習" : "示範"}</span>
           <strong>{typeNames[q.type]}</strong>
         </div>
         <span className="trial-count">
@@ -123,7 +123,7 @@ export function Trial({
         </p>
         <h1>{q.prompt}</h1>
         <p className="micro legal-small">
-          示範題・法律文字尚未完成官方查核與人工審查
+          使用者提供並指定發布・尚未獨立查核與專業法律審查
         </p>
         <div className="law-parchment">
           {q.type === "single" && (

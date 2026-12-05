@@ -8,6 +8,13 @@ const bundledPack = {
       new URL("../../src/data/questions.json", import.meta.url),
       "utf8",
     ),
+  ).concat(
+    JSON.parse(
+      readFileSync(
+        new URL("../../src/data/released-content.json", import.meta.url),
+        "utf8",
+      ),
+    ).questions,
   ) as Question[],
 };
 async function saved(page: Page) {
@@ -84,13 +91,13 @@ test("phone loop: objective answers, pause/resume, hatch and backup restore", as
   page.on("pageerror", (e) => errors.push(e.message));
   await page.goto("./");
   await expect(
-    page.getByRole("button", { name: /開始示範試煉/ }),
+    page.getByRole("button", { name: /開始正式試煉/ }),
   ).toBeVisible();
   await page.screenshot({
     path: "docs/screenshots/home-iphone.png",
     fullPage: false,
   });
-  await page.getByRole("button", { name: /開始示範試煉/ }).click();
+  await page.getByRole("button", { name: /開始正式試煉/ }).click();
   await answerCurrent(page);
   await page.screenshot({
     path: "docs/screenshots/trial-iphone.png",
@@ -165,7 +172,7 @@ test("three-minute trial reaches every Phase 1 format; wrong answer and hint do 
   expect(seen.size).toBe(4);
   expect((await saved(page)).stage).toBeLessThan(2);
   await page.getByRole("button", { name: "回到精靈身邊" }).click();
-  await page.getByRole("button", { name: /開始示範試煉/ }).click();
+  await page.getByRole("button", { name: /開始正式試煉/ }).click();
   await page.getByRole("button", { name: /查看提示/ }).click();
   await answerCurrent(page);
   const current = (await saved(page)).session.answers[0];
@@ -198,7 +205,7 @@ test("PWA scoped shell, lazy world assets, offline answer and reload preserve pr
   expect(cachesBefore.some((url) => url.endsWith("world.webp"))).toBe(false);
   await context.setOffline(true);
   await page.reload();
-  await page.getByRole("button", { name: /開始示範試煉/ }).click();
+  await page.getByRole("button", { name: /開始正式試煉/ }).click();
   await answerCurrent(page);
   expect((await saved(page)).session.answers).toHaveLength(1);
   await page.getByRole("button", { name: "暫停試煉並返回家園" }).click();
@@ -248,7 +255,7 @@ test("iPhone, iPad portrait/landscape and desktop layouts have valid art and no 
     const page = await context.newPage();
     await page.goto("./");
     await expect(
-      page.getByRole("button", { name: /開始示範試煉/ }),
+      page.getByRole("button", { name: /開始正式試煉/ }),
     ).toBeVisible();
     expect(
       await page.evaluate(
@@ -256,7 +263,7 @@ test("iPhone, iPad portrait/landscape and desktop layouts have valid art and no 
       ),
     ).toBe(false);
     const start = await page
-      .getByRole("button", { name: /開始示範試煉/ })
+      .getByRole("button", { name: /開始正式試煉/ })
       .boundingBox();
     if (width < 500) expect(start!.y + start!.height).toBeLessThan(height - 64);
     const images = await page
@@ -286,13 +293,13 @@ test("content update preserves learning and archives old law, invalid packs stay
   page,
 }) => {
   await page.goto("./");
-  await page.getByRole("button", { name: /開始示範試煉/ }).click();
+  await page.getByRole("button", { name: /開始正式試煉/ }).click();
   await answerCurrent(page);
   await page.getByRole("button", { name: /現在收尾/ }).click();
   await page.getByRole("button", { name: "回到精靈身邊" }).click();
   const original = await saved(page);
-  const pointId = Object.keys(original.progress.demo)[0];
-  const attempts = original.progress.demo[pointId].attempts;
+  const pointId = Object.keys(original.progress.formal)[0];
+  const attempts = original.progress.formal[pointId].attempts;
   await page.getByRole("button", { name: "開啟設定與備份" }).click();
   const input = page.locator("input[type=file]").nth(1);
   await input.setInputFiles({
@@ -314,13 +321,13 @@ test("content update preserves learning and archives old law, invalid packs stay
     "通過驗證並匯入",
   );
   const updated = await saved(page);
-  expect(updated.progress.demo[pointId].attempts).toBe(attempts);
-  expect(updated.progress.demo[pointId].needsRecheck).toBe(true);
+  expect(updated.progress.formal[pointId].attempts).toBe(attempts);
+  expect(updated.progress.formal[pointId].needsRecheck).toBe(true);
   expect(updated.contentHistory).toHaveLength(1);
   await page.locator(".chapter-settings input").first().uncheck();
   await page.getByRole("button", { name: "關閉視窗" }).click();
-  await page.getByRole("button", { name: /開始示範試煉/ }).click();
-  await expect(page.getByRole("alert")).toContainText("沒有可用的示範題目");
+  await page.getByRole("button", { name: /開始正式試煉/ }).click();
+  await expect(page.getByRole("alert")).toContainText("沒有可用的正式題目");
 });
 test("PWA update notice activates a new scoped cache without losing saved answers", async ({
   page,
@@ -333,7 +340,7 @@ test("PWA update notice activates a new scoped cache without losing saved answer
       await navigator.serviceWorker.ready;
     });
     await page.waitForFunction(() => !!navigator.serviceWorker.controller);
-    await page.getByRole("button", { name: /開始示範試煉/ }).click();
+    await page.getByRole("button", { name: /開始正式試煉/ }).click();
     await answerCurrent(page);
     await page.getByRole("button", { name: "暫停試煉並返回家園" }).click();
     const before = await saved(page);
@@ -366,7 +373,7 @@ test("Phase 2 scope separates 26 content targets from playable and reviewed arti
 }) => {
   await page.goto("./");
   await expect(
-    page.getByRole("button", { name: /開始示範試煉/ }),
+    page.getByRole("button", { name: /開始正式試煉/ }),
   ).toBeVisible();
   const before = await saved(page);
   await page.getByRole("button", { name: "翻開法典" }).click();
@@ -375,8 +382,8 @@ test("Phase 2 scope separates 26 content targets from playable and reviewed arti
   ).toBeVisible();
   await expect(page.locator(".coverage-counts dd")).toHaveText([
     /26/,
-    /1/,
-    /0/,
+    /26/,
+    /26/,
   ]);
   for (const summary of await page.locator(".scope-chapter summary").all())
     await summary.click();
@@ -398,4 +405,53 @@ test("Phase 2 scope separates 26 content targets from playable and reviewed arti
     path: "docs/screenshots/phase2-content-scope-iphone.png",
     fullPage: false,
   });
+});
+
+test("existing Phase 1 save automatically receives formal content without converting demo evidence", async ({
+  page,
+}) => {
+  await page.goto("./");
+  await expect(
+    page.getByRole("button", { name: /開始正式試煉/ }),
+  ).toBeVisible();
+  const state = await saved(page);
+  const read = (name: string) =>
+    JSON.parse(
+      readFileSync(
+        new URL(`../../src/data/${name}.json`, import.meta.url),
+        "utf8",
+      ),
+    );
+  state.content = {
+    schemaVersion: 1,
+    id: "pack.tw.civil.tort.demo",
+    version: "0.1.0",
+    catalog: read("catalog"),
+    statutes: read("statutes"),
+    knowledgePoints: read("knowledge-points"),
+    questions: read("questions"),
+  };
+  await page.evaluate(async (value) => {
+    const db = await new Promise<IDBDatabase>((resolve) => {
+      const r = indexedDB.open("lex-spirits", 2);
+      r.onsuccess = () => resolve(r.result);
+    });
+    await new Promise<void>((resolve) => {
+      const tx = db.transaction("state", "readwrite");
+      tx.objectStore("state").put(value, "game");
+      tx.oncomplete = () => resolve();
+    });
+    db.close();
+  }, state);
+  await page.reload();
+  await expect(
+    page.getByRole("button", { name: /開始正式試煉/ }),
+  ).toBeVisible();
+  const upgraded = await saved(page);
+  expect(upgraded.content.version).toBe("0.2.0");
+  expect(
+    upgraded.content.questions.filter((q: Question) => q.mode === "formal"),
+  ).toHaveLength(63);
+  expect(upgraded.progress.demo).toEqual(state.progress.demo);
+  expect(upgraded.progress.formal).toEqual({});
 });

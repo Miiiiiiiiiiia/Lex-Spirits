@@ -194,6 +194,11 @@ export async function loadGame() {
   const d = await db();
   const raw = await d.get("state", "game");
   const state = raw ? migrate(raw) : initialState();
+  if (!state.session && state.content.version === "0.1.0") {
+    const updated = importContent(state, bundledPack);
+    await d.put("state", updated, "game");
+    return updated;
+  }
   if (!raw) await d.put("state", state, "game");
   return state;
 }
@@ -222,15 +227,15 @@ export function startSession(
   const next = structuredClone(state);
   const queue = makeQueue(
     next.content,
-    next.progress.demo,
-    "demo",
+    next.progress.formal,
+    "formal",
     next.settings.enabledChapters,
     balance.sessionTargets[
       String(duration) as keyof typeof balance.sessionTargets
     ],
     now,
   );
-  if (!queue.length) throw Error("啟用章節中沒有可用的示範題目");
+  if (!queue.length) throw Error("啟用章節中沒有可用的正式題目");
   next.session = {
     startStage: next.stage,
     id: crypto.randomUUID(),
@@ -263,15 +268,18 @@ export function submitAnswer(
     const version = next.content.statutes.find(
       (l) => l.id === kp.statuteId,
     )!.version;
-    const result = updatePoint(next.progress.demo[id] ?? freshPoint(version), {
-      at: now,
-      correct,
-      hinted,
-      assessment: "objective",
-      type: q.type,
-      unprompted: false,
-    });
-    next.progress.demo[id] = result.point;
+    const result = updatePoint(
+      next.progress[q.mode][id] ?? freshPoint(version),
+      {
+        at: now,
+        correct,
+        hinted,
+        assessment: "objective",
+        type: q.type,
+        unprompted: false,
+      },
+    );
+    next.progress[q.mode][id] = result.point;
     if (result.rewarded) {
       xp += balance.xpPerNewPointPerDay;
       crystals += balance.crystalsPerNewPointPerDay;
@@ -295,7 +303,12 @@ export function submitAnswer(
   for (const spirit of spirits.filter((s) => s.available)) {
     const spiritPoints = next.content.knowledgePoints
       .filter((k) => spirit.knowledgePointIds.some((id) => id === k.id))
-      .map((k) => next.progress.demo[k.id] ?? freshPoint());
+      .map(
+        (k) =>
+          next.progress.formal[k.id] ??
+          next.progress.demo[k.id] ??
+          freshPoint(),
+      );
     next.spiritStages[spirit.id] = Math.max(
       next.spiritStages[spirit.id] ?? 0,
       Math.min(2, evolution(spiritPoints)),
@@ -319,7 +332,9 @@ export function finishSession(state: GameState): GameState {
   const next = structuredClone(state);
   next.lastSession = next.session;
   next.session = null;
-  return next;
+  return next.content.version === "0.1.0"
+    ? importContent(next, bundledPack)
+    : next;
 }
 export function importContent(state: GameState, raw: unknown): GameState {
   const incoming = validatePack(raw);
