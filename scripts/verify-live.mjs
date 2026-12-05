@@ -50,16 +50,16 @@ if (sw.includes("__PRECACHE__") || sw.includes("__VERSION__"))
   throw Error("Unbuilt service worker template");
 for (const image of [
   "home",
-  "egg",
-  "shuro-born",
-  "shuro-growth",
-  "shuro-awakened",
-  "shuro-complete",
+  "crystal",
+  "world",
+  "shuro-cat-egg-v2",
+  "shuro-cat-born-v2",
+  "shuro-cat-growth-v2",
+  "shuro-cat-awakened-v2",
+  "shuro-cat-complete-v2",
   "decor-moon-lantern",
   "decor-fern-planter",
   "decor-star-globe",
-  "crystal",
-  "world",
 ])
   await get(`assets/${image}.webp`, /image\/webp/);
 console.log(`Verified published game resources: ${site.href}`);

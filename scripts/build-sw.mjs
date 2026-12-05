@@ -11,23 +11,17 @@ async function files(dir) {
 const output = (process.argv[2] || "dist").replace(/[\\/]+$/, "");
 const coreArt = new Set([
   "home.webp",
-  "egg.webp",
-  "shuro-born.webp",
-  "shuro-growth.webp",
   "crystal.webp",
-  "shuro-awakened.webp",
-  "shuro-complete.webp",
-  "shuro-awakened-thumb.webp",
-  "shuro-complete-thumb.webp",
+  "crystal-thumb.webp",
+  ...["egg", "born", "growth", "awakened", "complete"].flatMap((stage) => [
+    `shuro-cat-${stage}-v2.webp`,
+    `shuro-cat-${stage}-v2-thumb.webp`,
+  ]),
   "decor-moon-lantern.webp",
   "decor-fern-planter.webp",
   "decor-star-globe.webp",
-  "egg-thumb.webp",
-  "shuro-born-thumb.webp",
-  "shuro-growth-thumb.webp",
-  "crystal-thumb.webp",
-  "icon-192.png",
-  "icon-512.png",
+  "icon-cat-v2-192.png",
+  "icon-cat-v2-512.png",
 ]);
 const list = (await files(output))
   .filter((file) => {

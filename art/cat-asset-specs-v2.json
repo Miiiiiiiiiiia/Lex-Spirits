@@ -1,0 +1,137 @@
+[
+  {
+    "id": "ref.shuro",
+    "file": "art/originals/shuro-cat-reference-v2.png",
+    "original": "art/originals/shuro-cat-reference-v2.png",
+    "usage": "短腿圓臉小貓拾珞v2角色一致性設定",
+    "targetSize": "1536×1024",
+    "transparentBackgroundRequired": false,
+    "version": 2,
+    "reviewStatus": "ai-initial-review-pending-user",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Original character identity reference sheet for an adorable fantasy study companion named Shuro. This is a VERY CUTE SHORT-LEGGED ROUND-FACED CAT, a proper tiny chubby cat with four short feline legs, round paws, a large round cheeky kitten face, tiny triangular cat ears, pink nose, big round sage-green eyes with soft catchlights, plush cream fur with very faint apricot tabby forehead markings, a fluffy rounded tail. Keep it animal-like and kitten-cute, not a standing humanoid, not a rabbit, no long ears, no elf, no human hands or tall body. Show one large three-quarter front sitting cat, a smaller side view, a smaller back view, and three tiny face expressions, all clearly the same original cat identity. Accessories: very short dark forest-green shoulder cape / bandana with a tiny brass leaf brooch and diamond charm, a SMALL cream ceramic round shield with delicate gold kintsugi repair leaned beside one front paw, a SMALL closed old dark green law book with no writing next to the other front paw. Accessories must be secondary to the adorable cat face and chunky short-legged silhouette; paws stay feline. Cozy polished Japanese fantasy watercolor game illustration, fine soft painterly strokes, muted celadon, ivory, forest green and antique brass, gentle inviting mood, tasteful warm cream parchment reference-sheet background. NO text, labels, letters, numbers, UI, weapons, existing franchise motifs. Do not make an elaborate adult ceremonial guardian: the defining appeal is a soft round-faced short-legged kitten, even as it grows.",
+    "references": [],
+    "gameLocation": "角色一致性設定圖",
+    "rights": "本專案原創AI生成；使用仍依生成工具條款。"
+  },
+  {
+    "id": "spirit.shuro.egg",
+    "file": "public/assets/shuro-cat-egg-v2.webp",
+    "original": "art/originals/shuro-cat-cutout-atlas-v2.png",
+    "usage": "短腿圓臉小貓拾珞 egg 形態",
+    "targetSize": "600×600內等比",
+    "transparentBackgroundRequired": true,
+    "version": 2,
+    "reviewStatus": "ai-initial-review-pending-user",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Clean transparent-background cutout edit ONLY. Preserve the exact five adorable cat/egg sprites, their identities, colors, props, sizes and positions in this exact three-column two-row atlas. REMOVE ALL beige/brown/white hazy watercolor wash, glow, shadows, ground, and background around AND BETWEEN the five sprites. Background must be genuinely fully transparent all the way to the clean anti-aliased silhouettes. No cloud or translucent halo. Keep the small intentional gold stars and ribbons attached to each advanced cat, but no diffuse glow behind them. Keep top-left egg, top-center baby cat, top-right growth cat, bottom-left awakened cat, bottom-center complete cat, and bottom-right cell completely EMPTY and transparent. Retain complete bodies, small ears, paws, tails and props, with clear transparent gutters separating every cell. Do not redraw the animals, change their expressions, move or enlarge them, create extra objects or change the grid. No text, no labels. Only remove every background pixel and background glow; preserve the exact objects.",
+    "references": [
+      "art/originals/shuro-cat-atlas-v2.png"
+    ],
+    "designReference": "art/originals/shuro-cat-reference-v2.png",
+    "gameLocation": "家園／結果／形態預覽",
+    "rights": "本專案原創AI生成；使用仍依生成工具條款。",
+    "sourceCrop": {
+      "left": 0,
+      "top": 0,
+      "width": 512,
+      "height": 512
+    }
+  },
+  {
+    "id": "spirit.shuro.born",
+    "file": "public/assets/shuro-cat-born-v2.webp",
+    "original": "art/originals/shuro-cat-cutout-atlas-v2.png",
+    "usage": "短腿圓臉小貓拾珞 born 形態",
+    "targetSize": "600×600內等比",
+    "transparentBackgroundRequired": true,
+    "version": 2,
+    "reviewStatus": "ai-initial-review-pending-user",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Clean transparent-background cutout edit ONLY. Preserve the exact five adorable cat/egg sprites, their identities, colors, props, sizes and positions in this exact three-column two-row atlas. REMOVE ALL beige/brown/white hazy watercolor wash, glow, shadows, ground, and background around AND BETWEEN the five sprites. Background must be genuinely fully transparent all the way to the clean anti-aliased silhouettes. No cloud or translucent halo. Keep the small intentional gold stars and ribbons attached to each advanced cat, but no diffuse glow behind them. Keep top-left egg, top-center baby cat, top-right growth cat, bottom-left awakened cat, bottom-center complete cat, and bottom-right cell completely EMPTY and transparent. Retain complete bodies, small ears, paws, tails and props, with clear transparent gutters separating every cell. Do not redraw the animals, change their expressions, move or enlarge them, create extra objects or change the grid. No text, no labels. Only remove every background pixel and background glow; preserve the exact objects.",
+    "references": [
+      "art/originals/shuro-cat-atlas-v2.png"
+    ],
+    "designReference": "art/originals/shuro-cat-reference-v2.png",
+    "gameLocation": "家園／結果／形態預覽",
+    "rights": "本專案原創AI生成；使用仍依生成工具條款。",
+    "sourceCrop": {
+      "left": 512,
+      "top": 0,
+      "width": 512,
+      "height": 512
+    }
+  },
+  {
+    "id": "spirit.shuro.growth",
+    "file": "public/assets/shuro-cat-growth-v2.webp",
+    "original": "art/originals/shuro-cat-cutout-atlas-v2.png",
+    "usage": "短腿圓臉小貓拾珞 growth 形態",
+    "targetSize": "600×600內等比",
+    "transparentBackgroundRequired": true,
+    "version": 2,
+    "reviewStatus": "ai-initial-review-pending-user",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Clean transparent-background cutout edit ONLY. Preserve the exact five adorable cat/egg sprites, their identities, colors, props, sizes and positions in this exact three-column two-row atlas. REMOVE ALL beige/brown/white hazy watercolor wash, glow, shadows, ground, and background around AND BETWEEN the five sprites. Background must be genuinely fully transparent all the way to the clean anti-aliased silhouettes. No cloud or translucent halo. Keep the small intentional gold stars and ribbons attached to each advanced cat, but no diffuse glow behind them. Keep top-left egg, top-center baby cat, top-right growth cat, bottom-left awakened cat, bottom-center complete cat, and bottom-right cell completely EMPTY and transparent. Retain complete bodies, small ears, paws, tails and props, with clear transparent gutters separating every cell. Do not redraw the animals, change their expressions, move or enlarge them, create extra objects or change the grid. No text, no labels. Only remove every background pixel and background glow; preserve the exact objects.",
+    "references": [
+      "art/originals/shuro-cat-atlas-v2.png"
+    ],
+    "designReference": "art/originals/shuro-cat-reference-v2.png",
+    "gameLocation": "家園／結果／形態預覽",
+    "rights": "本專案原創AI生成；使用仍依生成工具條款。",
+    "sourceCrop": {
+      "left": 1024,
+      "top": 0,
+      "width": 512,
+      "height": 512
+    }
+  },
+  {
+    "id": "spirit.shuro.awakened",
+    "file": "public/assets/shuro-cat-awakened-v2.webp",
+    "original": "art/originals/shuro-cat-cutout-atlas-v2.png",
+    "usage": "短腿圓臉小貓拾珞 awakened 形態",
+    "targetSize": "600×600內等比",
+    "transparentBackgroundRequired": true,
+    "version": 2,
+    "reviewStatus": "ai-initial-review-pending-user",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Clean transparent-background cutout edit ONLY. Preserve the exact five adorable cat/egg sprites, their identities, colors, props, sizes and positions in this exact three-column two-row atlas. REMOVE ALL beige/brown/white hazy watercolor wash, glow, shadows, ground, and background around AND BETWEEN the five sprites. Background must be genuinely fully transparent all the way to the clean anti-aliased silhouettes. No cloud or translucent halo. Keep the small intentional gold stars and ribbons attached to each advanced cat, but no diffuse glow behind them. Keep top-left egg, top-center baby cat, top-right growth cat, bottom-left awakened cat, bottom-center complete cat, and bottom-right cell completely EMPTY and transparent. Retain complete bodies, small ears, paws, tails and props, with clear transparent gutters separating every cell. Do not redraw the animals, change their expressions, move or enlarge them, create extra objects or change the grid. No text, no labels. Only remove every background pixel and background glow; preserve the exact objects.",
+    "references": [
+      "art/originals/shuro-cat-atlas-v2.png"
+    ],
+    "designReference": "art/originals/shuro-cat-reference-v2.png",
+    "gameLocation": "家園／結果／形態預覽",
+    "rights": "本專案原創AI生成；使用仍依生成工具條款。",
+    "sourceCrop": {
+      "left": 0,
+      "top": 512,
+      "width": 512,
+      "height": 512
+    }
+  },
+  {
+    "id": "spirit.shuro.complete",
+    "file": "public/assets/shuro-cat-complete-v2.webp",
+    "original": "art/originals/shuro-cat-cutout-atlas-v2.png",
+    "usage": "短腿圓臉小貓拾珞 complete 形態",
+    "targetSize": "600×600內等比",
+    "transparentBackgroundRequired": true,
+    "version": 2,
+    "reviewStatus": "ai-initial-review-pending-user",
+    "generator": "OpenAI ImageGen",
+    "prompt": "Clean transparent-background cutout edit ONLY. Preserve the exact five adorable cat/egg sprites, their identities, colors, props, sizes and positions in this exact three-column two-row atlas. REMOVE ALL beige/brown/white hazy watercolor wash, glow, shadows, ground, and background around AND BETWEEN the five sprites. Background must be genuinely fully transparent all the way to the clean anti-aliased silhouettes. No cloud or translucent halo. Keep the small intentional gold stars and ribbons attached to each advanced cat, but no diffuse glow behind them. Keep top-left egg, top-center baby cat, top-right growth cat, bottom-left awakened cat, bottom-center complete cat, and bottom-right cell completely EMPTY and transparent. Retain complete bodies, small ears, paws, tails and props, with clear transparent gutters separating every cell. Do not redraw the animals, change their expressions, move or enlarge them, create extra objects or change the grid. No text, no labels. Only remove every background pixel and background glow; preserve the exact objects.",
+    "references": [
+      "art/originals/shuro-cat-atlas-v2.png"
+    ],
+    "designReference": "art/originals/shuro-cat-reference-v2.png",
+    "gameLocation": "家園／結果／形態預覽",
+    "rights": "本專案原創AI生成；使用仍依生成工具條款。",
+    "sourceCrop": {
+      "left": 512,
+      "top": 512,
+      "width": 512,
+      "height": 512
+    }
+  }
+]

@@ -29,8 +29,8 @@ export function Spirit({
       src={asset(id + (thumbnail ? "-thumb" : ""))}
       alt={
         stage === 0
-          ? "月白青瓷金繼精靈蛋"
-          : "拾珞：持金繼盾牌與法典的森林守護精靈"
+          ? "帶貓掌印的青瓷金繼精靈蛋"
+          : `拾珞：${stageNames[stage]}，短腿圓臉、奶油色毛茸茸的小貓`
       }
       draggable="false"
     />
