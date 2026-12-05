@@ -361,3 +361,41 @@ test("PWA update notice activates a new scoped cache without losing saved answer
     writeFileSync(path, original);
   }
 });
+test("Phase 2 scope separates 22 content targets from playable and reviewed articles", async ({
+  page,
+}) => {
+  await page.goto("./");
+  await expect(
+    page.getByRole("button", { name: /開始示範試煉/ }),
+  ).toBeVisible();
+  const before = await saved(page);
+  await page.getByRole("button", { name: "翻開法典" }).click();
+  await expect(
+    page.getByRole("heading", { name: "本批擴充的法則範圍" }),
+  ).toBeVisible();
+  await expect(page.locator(".coverage-counts dd")).toHaveText([
+    /22/,
+    /1/,
+    /0/,
+  ]);
+  for (const summary of await page.locator(".scope-chapter summary").all())
+    await summary.click();
+  await expect(page.locator(".scope-chapter li")).toHaveCount(22);
+  await expect(
+    page.getByRole("link", { name: "開啟民法第218條之1官方來源（尚未查核）" }),
+  ).toHaveAttribute(
+    "href",
+    "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=218-1",
+  );
+  const after = await saved(page);
+  expect(after.progress).toEqual(before.progress);
+  expect(after.xp).toBe(before.xp);
+  expect(after.stage).toBe(before.stage);
+  await page.locator(".sheet").evaluate((el) => {
+    el.scrollTop = 0;
+  });
+  await page.screenshot({
+    path: "docs/screenshots/phase2-content-scope-iphone.png",
+    fullPage: false,
+  });
+});

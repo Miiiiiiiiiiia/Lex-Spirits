@@ -1,3 +1,4 @@
+import { ScopeCoverage } from "./components/ScopeCoverage";
 import { useCallback, useEffect, useState } from "react";
 import {
   Home,
@@ -708,6 +709,7 @@ export default function App() {
             </>
           ) : (
             <>
+              {modal === "library" && <ScopeCoverage content={state.content} />}
               <div className="spirit-profile">
                 <Spirit stage={modal === "library" ? 1 : state.stage} />
                 <div>

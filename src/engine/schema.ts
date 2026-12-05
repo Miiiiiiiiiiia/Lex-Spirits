@@ -139,6 +139,7 @@ export const CatalogSchema = z.object({
     z.object({ id: Id, lawId: Id, name: z.string(), enabled: z.boolean() }),
   ),
   pendingScope: z.array(z.string()).optional(),
+  expansionScope: z.array(z.string()).optional(),
 });
 export const PackSchema = z.object({
   catalog: CatalogSchema,

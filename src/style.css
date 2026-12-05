@@ -2118,3 +2118,101 @@ input[type="file"] {
     margin-bottom: 13px;
   }
 }
+.scope-coverage {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 22px;
+  margin-bottom: 24px;
+}
+.scope-coverage > .eyebrow {
+  font-size: 8px;
+  letter-spacing: 1.5px;
+}
+.scope-coverage > h3 {
+  margin: 12px 0;
+}
+.coverage-counts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+  margin: 19px 0;
+}
+.coverage-counts > div {
+  border: 1px solid var(--line);
+  padding: 13px 8px;
+  text-align: center;
+  background: #1b303940;
+}
+.coverage-counts dt {
+  font-size: 9px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+.coverage-counts dd {
+  font: 25px Georgia;
+  margin: 10px 0 0;
+  color: #cfb981;
+}
+.coverage-counts dd small {
+  display: block;
+  font: 9px system-ui;
+  color: #8fa9a3;
+  margin-top: 7px;
+}
+.scope-chapter {
+  border-top: 1px solid #b8bda22a;
+}
+.scope-chapter > summary {
+  list-style: none;
+  cursor: pointer;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  gap: 10px;
+}
+.scope-chapter > summary span {
+  font-size: 9px;
+  color: var(--muted);
+}
+.scope-chapter ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.scope-chapter li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+  padding: 9px 1px;
+  border-top: 1px solid #b8bda21a;
+}
+.scope-chapter li strong {
+  font-size: 12px;
+  font-weight: 500;
+}
+.scope-chapter li small {
+  display: block;
+  font-size: 9px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+.scope-chapter li a {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+}
+.scope-footnote {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  margin-top: 14px;
+  font-size: 10px;
+}
+.scope-footnote svg {
+  margin-top: 4px;
+}

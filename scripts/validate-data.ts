@@ -1,3 +1,4 @@
+import { contentScope, getScopeCoverage } from "../src/engine/scope";
 import { readFileSync, existsSync } from "node:fs";
 import { bundledPack } from "../src/data/content";
 import { validatePack } from "../src/engine/schema";
@@ -49,4 +50,9 @@ console.log(
 );
 console.log(
   `PASS spirit/island/building/evolution/reward relations; ${manifest.assets.length} asset manifest entries, only actual files treated as generated.`,
+);
+
+const coverage = getScopeCoverage(p);
+console.log(
+  `PASS ${contentScope.articles.length} approved expansion targets; ${coverage.filter((a) => a.demoQuestionCount > 0).length} currently playable articles; scope does not grant mastery.`,
 );
