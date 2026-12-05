@@ -97,7 +97,7 @@ test("phone loop: objective answers, pause/resume, hatch and backup restore", as
     path: "docs/screenshots/home-iphone.png",
     fullPage: false,
   });
-  await page.getByRole("button", { name: /開始正式試煉/ }).click();
+  await page.getByRole("button", { name: /3 分鐘/ }).click();
   await answerCurrent(page);
   await page.screenshot({
     path: "docs/screenshots/trial-iphone.png",
@@ -112,7 +112,12 @@ test("phone loop: objective answers, pause/resume, hatch and backup restore", as
   await expect(page.getByRole("button", { name: "下一道法則" })).toBeVisible();
   expect((await saved(page)).xp).toBe(xp);
   await page.getByRole("button", { name: "下一道法則" }).click();
-  await answerCurrent(page);
+  while (true) {
+    await answerCurrent(page);
+    const next = page.getByRole("button", { name: "下一道法則" });
+    if (!(await next.count())) break;
+    await next.click();
+  }
   await page.getByRole("button", { name: "收下這次的星光" }).click();
   await expect(page.getByRole("dialog")).toBeVisible();
   await expect(
@@ -324,10 +329,10 @@ test("content update preserves learning and archives old law, invalid packs stay
   expect(updated.progress.formal[pointId].attempts).toBe(attempts);
   expect(updated.progress.formal[pointId].needsRecheck).toBe(true);
   expect(updated.contentHistory).toHaveLength(1);
-  await page.locator(".chapter-settings input").first().uncheck();
+  await expect(page.locator(".chapter-settings input").first()).toBeDisabled();
   await page.getByRole("button", { name: "關閉視窗" }).click();
   await page.getByRole("button", { name: /開始正式試煉/ }).click();
-  await expect(page.getByRole("alert")).toContainText("沒有可用的正式題目");
+  await expect(page.locator(".trial-body")).toBeVisible();
 });
 test("PWA update notice activates a new scoped cache without losing saved answers", async ({
   page,
@@ -454,4 +459,43 @@ test("existing Phase 1 save automatically receives formal content without conver
   ).toHaveLength(63);
   expect(upgraded.progress.demo).toEqual(state.progress.demo);
   expect(upgraded.progress.formal).toEqual({});
+});
+
+test("visible Chinese chapter picker persists and limits the next trial to damages", async ({
+  page,
+}) => {
+  await page.goto("./");
+  await page.getByRole("button", { name: "試煉", exact: true }).click();
+  const picker = page.getByRole("region", { name: "練習章節" });
+  await expect(
+    picker.getByRole("heading", { name: "選擇練習章節" }),
+  ).toBeVisible();
+  const tort = picker.getByRole("checkbox", { name: /侵權行為/ });
+  const damages = picker.getByRole("checkbox", { name: /損害賠償/ });
+  await expect(tort).toBeDisabled();
+  await damages.check();
+  await expect(tort).toBeEnabled();
+  await tort.uncheck();
+  await expect(damages).toBeDisabled();
+  await expect.poll(async () => (await saved(page)).settings.enabledChapters).toEqual(["tw.civil.damages"]);
+  await page.reload();
+  await page.getByRole("button", { name: "試煉", exact: true }).click();
+  await expect(
+    page
+      .getByRole("region", { name: "練習章節" })
+      .getByRole("checkbox", { name: /損害賠償/ }),
+  ).toBeChecked();
+  await page.screenshot({
+    path: "docs/screenshots/chapter-picker-trial-iphone.png",
+  });
+  await page.getByRole("button", { name: /30 秒/ }).click();
+  const current = await saved(page);
+  expect(current.settings.enabledChapters).toEqual(["tw.civil.damages"]);
+  expect(
+    current.session.queue.every(
+      (id: string) =>
+        current.content.questions.find((q: Question) => q.id === id)
+          .chapterId === "tw.civil.damages",
+    ),
+  ).toBe(true);
 });

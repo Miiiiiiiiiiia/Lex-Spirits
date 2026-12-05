@@ -52,3 +52,36 @@ describe("explicit user-authorized release", () => {
     expect(answered.progress.demo["kp.civil.184.fault"].attempts).toBe(0);
   });
 });
+
+describe("chapter coverage scheduling", () => {
+  it("gives new articles room while retaining an overdue review slot", async () => {
+    const { makeQueue } = await import("../src/engine/memory");
+    const progress: Record<string, ReturnType<typeof freshPoint>> = {};
+    for (const k of bundledPack.knowledgePoints.filter(
+      (k) => k.statuteId === "tw.civil.code.art184",
+    ))
+      progress[k.id] = {
+        ...freshPoint(),
+        attempts: 2,
+        tier: 1,
+        dueAt: Date.now() - 1,
+      };
+    const ids = makeQueue(
+      bundledPack,
+      progress,
+      "formal",
+      ["tw.civil.tort"],
+      8,
+      Date.now(),
+    );
+    const articles = ids.map((id) => {
+      const q = bundledPack.questions.find((q) => q.id === id)!;
+      return bundledPack.knowledgePoints.find(
+        (k) => k.id === q.knowledgePointIds[0],
+      )!.statuteId;
+    });
+    expect(articles[0]).toBe("tw.civil.code.art184");
+    expect(articles[1]).not.toBe("tw.civil.code.art184");
+    expect(new Set(articles).size).toBeGreaterThanOrEqual(4);
+  });
+});

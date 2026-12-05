@@ -2216,3 +2216,18 @@ input[type="file"] {
 .scope-footnote svg {
   margin-top: 4px;
 }
+
+.chapter-picker {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid #b8cfbf44;
+  border-radius: 18px;
+  background: #102d2c;
+}
+.chapter-picker h2 {
+  font-size: 1.1rem;
+  margin: 0 0 0.5rem;
+}
+.chapter-picker .setting-row span {
+  min-width: 0;
+}
