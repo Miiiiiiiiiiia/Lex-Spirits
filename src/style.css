@@ -2438,3 +2438,19 @@ input[type="file"] {
 .companion .spirit-image {
   object-position: center bottom;
 }
+.install-guide {
+  line-height: 1.8;
+}
+.install-guide ol {
+  padding-left: 1.5rem;
+}
+.install-guide li {
+  margin-bottom: 0.65rem;
+}
+.install-cat-icon {
+  width: 88px;
+  height: 88px;
+  border-radius: 22px;
+  display: block;
+  margin: 12px auto;
+}

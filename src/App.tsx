@@ -1,3 +1,4 @@
+import { InstallGuide } from "./components/InstallGuide";
 import { GrowthPanel } from "./components/GrowthPanel";
 import {
   companionLevel,
@@ -80,9 +81,9 @@ export default function App() {
   const [state, setState] = useState<GameState | null>(null),
     [tab, setTab] = useState<Tab>("home"),
     [playing, setPlaying] = useState(false),
-    [modal, setModal] = useState<"settings" | "spirit" | "library" | null>(
-      null,
-    ),
+    [modal, setModal] = useState<
+      "settings" | "spirit" | "library" | "install" | null
+    >(null),
     [result, setResult] = useState<Session | null>(null),
     [busy, setBusy] = useState(false),
     [error, setError] = useState(""),
@@ -249,6 +250,13 @@ export default function App() {
             <img src={asset("crystal-thumb")} alt="" />
             {state.crystals}
           </span>
+          <button
+            className="icon-button"
+            aria-label="加入手機主畫面"
+            onClick={() => setModal("install")}
+          >
+            <Download size={20} />
+          </button>
           <button
             className="icon-button"
             aria-label="開啟設定與備份"
@@ -755,15 +763,23 @@ export default function App() {
       {modal && (
         <Dialog
           title={
-            modal === "settings"
-              ? "守護者的旅行箱"
-              : modal === "library"
-                ? "金繼之庭・法典圖書館"
-                : "拾珞的記憶檔案"
+            modal === "install"
+              ? "把拾珞加入手機主畫面"
+              : modal === "settings"
+                ? "守護者的旅行箱"
+                : modal === "library"
+                  ? "金繼之庭・法典圖書館"
+                  : "拾珞的記憶檔案"
           }
           onClose={closeModal}
         >
-          {modal === "settings" ? (
+          {modal === "install" ? (
+            <InstallGuide
+              state={state}
+              install={install}
+              onConsumed={() => setInstall(null)}
+            />
+          ) : modal === "settings" ? (
             <>
               <Settings
                 state={state}
@@ -787,25 +803,13 @@ export default function App() {
                   await change((s) => importContent(s, raw));
                 }}
               />
-              {install ? (
-                <button
-                  className="outline-button"
-                  onClick={() => {
-                    void (
-                      install as Event & { prompt: () => Promise<void> }
-                    ).prompt();
-                    setInstall(null);
-                  }}
-                >
-                  <Download size={16} />
-                  安裝到主畫面
-                </button>
-              ) : (
-                <p className="micro">
-                  iPhone：Safari 分享選單 →
-                  加入主畫面。首次線上開啟並完成快取後才可離線使用。
-                </p>
-              )}
+              <button
+                className="outline-button"
+                onClick={() => setModal("install")}
+              >
+                <Download size={16} />
+                加入手機主畫面
+              </button>
             </>
           ) : (
             <>
