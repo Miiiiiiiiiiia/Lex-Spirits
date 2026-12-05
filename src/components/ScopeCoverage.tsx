@@ -18,7 +18,8 @@ export function ScopeCoverage({ content }: { content: ContentPack }) {
       </div>
       <h3 id="scope-title">本批擴充的法則範圍</h3>
       <p className="micro">
-        本批將逐步補齊§184～§198、§213～§218之1，共22條。下面是內容上架狀態，不代表你的熟練度，也不會直接增加精靈經驗。
+        本批將逐步補齊§184～§198、§213～§218之1，共{rows.length}
+        條。下面是內容上架狀態，不代表你的熟練度，也不會直接增加精靈經驗。
       </p>
       <dl className="coverage-counts">
         <div>

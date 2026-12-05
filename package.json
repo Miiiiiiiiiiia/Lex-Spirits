@@ -12,7 +12,8 @@
     "test:e2e": "playwright test",
     "assets:import": "node scripts/import-asset.mjs",
     "format": "prettier --write src scripts tests *.ts *.json *.md public/sw.js",
-    "sources:collect": "node --import tsx scripts/collect-official-sources.ts"
+    "sources:collect": "node --import tsx scripts/collect-official-sources.ts",
+    "validate:review": "node --import tsx scripts/validate-review-source.ts"
   },
   "dependencies": {
     "idb": "^8.0.0",

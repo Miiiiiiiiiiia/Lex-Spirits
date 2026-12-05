@@ -361,7 +361,7 @@ test("PWA update notice activates a new scoped cache without losing saved answer
     writeFileSync(path, original);
   }
 });
-test("Phase 2 scope separates 22 content targets from playable and reviewed articles", async ({
+test("Phase 2 scope separates 26 content targets from playable and reviewed articles", async ({
   page,
 }) => {
   await page.goto("./");
@@ -374,13 +374,13 @@ test("Phase 2 scope separates 22 content targets from playable and reviewed arti
     page.getByRole("heading", { name: "本批擴充的法則範圍" }),
   ).toBeVisible();
   await expect(page.locator(".coverage-counts dd")).toHaveText([
-    /22/,
+    /26/,
     /1/,
     /0/,
   ]);
   for (const summary of await page.locator(".scope-chapter summary").all())
     await summary.click();
-  await expect(page.locator(".scope-chapter li")).toHaveCount(22);
+  await expect(page.locator(".scope-chapter li")).toHaveCount(26);
   await expect(
     page.getByRole("link", { name: "開啟民法第218條之1官方來源（尚未查核）" }),
   ).toHaveAttribute(

@@ -11,13 +11,17 @@ describe("approved Phase 2 content scope", () => {
   it("covers exactly 184–198 and 213–218 plus 218-1 without gaps or unintended articles", () => {
     const keys = contentScope.articles.map((a) => a.officialArticleKey);
     expect(keys).toEqual([
-      ...Array.from({ length: 15 }, (_, i) => String(184 + i)),
-      ...Array.from({ length: 6 }, (_, i) => String(213 + i)),
+      ...Array.from({ length: 15 }, (_, i) => String(184 + i)).flatMap((key) =>
+        key === "191" ? [key, "191-1", "191-2", "191-3"] : [key],
+      ),
+      ...Array.from({ length: 6 }, (_, i) => String(213 + i)).flatMap((key) =>
+        key === "216" ? [key, "216-1"] : [key],
+      ),
       "218-1",
     ]);
-    expect(keys).toHaveLength(22);
+    expect(keys).toHaveLength(26);
     expect(new Set(contentScope.articles.map((a) => a.statuteId)).size).toBe(
-      22,
+      26,
     );
   });
   it("does not treat an approved product scope as a player memory record", () => {
