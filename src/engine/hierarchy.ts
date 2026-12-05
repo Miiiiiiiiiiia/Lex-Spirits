@@ -1,6 +1,16 @@
 import raw from "../data/civil-hierarchy.json";
-import type { ContentPack } from "./schema";
+import type { ContentPack, Statute } from "./schema";
 export const civilHierarchy = raw.nodes;
+function inNode(s: Statute, node: (typeof civilHierarchy)[number]) {
+  const suffix = Number(s.suffix ?? 0);
+  return (
+    s.number >= node.start &&
+    s.number <= node.end &&
+    (s.number !== node.start || suffix >= (node.startSuffix ?? 0)) &&
+    (s.number !== node.end ||
+      suffix <= (node.endSuffix ?? Number.POSITIVE_INFINITY))
+  );
+}
 export function playableStatutes(pack: ContentPack) {
   const points = new Set(
     pack.questions
@@ -23,10 +33,7 @@ export function hierarchyStatutes(pack: ContentPack, nodeId: string) {
   const node = civilHierarchy.find((n) => n.id === nodeId);
   return node
     ? playableStatutes(pack).filter(
-        (s) =>
-          s.lawId === "tw.civil.code" &&
-          s.number >= node.start &&
-          s.number <= node.end,
+        (s) => s.lawId === "tw.civil.code" && inNode(s, node),
       )
     : [];
 }
@@ -34,10 +41,7 @@ export function statutePath(pack: ContentPack, id: string) {
   const statute = pack.statutes.find((s) => s.id === id);
   if (!statute) return "";
   const branches = civilHierarchy.filter(
-    (n) =>
-      n.id !== "subject.civil" &&
-      statute.number >= n.start &&
-      statute.number <= n.end,
+    (n) => n.id !== "subject.civil" && inNode(statute, n),
   );
   const leaf = branches.at(-1);
   const path: string[] = [];

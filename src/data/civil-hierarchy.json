@@ -99,6 +99,176 @@
       "label": "第一節 自然人",
       "start": 6,
       "end": 24
+    },
+    {
+      "id": "general.juridical",
+      "parentId": "general.persons",
+      "label": "第二節 法人",
+      "start": 25,
+      "end": 65
+    },
+    {
+      "id": "general.juridical.common",
+      "parentId": "general.juridical",
+      "label": "第一款 通則",
+      "start": 25,
+      "end": 44
+    },
+    {
+      "id": "general.associations",
+      "parentId": "general.juridical",
+      "label": "第二款 社團",
+      "start": 45,
+      "end": 58
+    },
+    {
+      "id": "general.foundations",
+      "parentId": "general.juridical",
+      "label": "第三款 財團",
+      "start": 59,
+      "end": 65
+    },
+    {
+      "id": "general.things",
+      "parentId": "book.general",
+      "label": "第三章 物",
+      "start": 66,
+      "end": 70
+    },
+    {
+      "id": "general.acts",
+      "parentId": "book.general",
+      "label": "第四章 法律行為",
+      "start": 71,
+      "end": 118
+    },
+    {
+      "id": "general.acts.common",
+      "parentId": "general.acts",
+      "label": "第一節 通則",
+      "start": 71,
+      "end": 74
+    },
+    {
+      "id": "general.capacity",
+      "parentId": "general.acts",
+      "label": "第二節 行為能力",
+      "start": 75,
+      "end": 85
+    },
+    {
+      "id": "general.intent",
+      "parentId": "general.acts",
+      "label": "第三節 意思表示",
+      "start": 86,
+      "end": 98
+    },
+    {
+      "id": "general.conditions",
+      "parentId": "general.acts",
+      "label": "第四節 條件及期限",
+      "start": 99,
+      "end": 102
+    },
+    {
+      "id": "general.agency",
+      "parentId": "general.acts",
+      "label": "第五節 代理",
+      "start": 103,
+      "end": 110
+    },
+    {
+      "id": "general.invalidity",
+      "parentId": "general.acts",
+      "label": "第六節 無效及撤銷",
+      "start": 111,
+      "end": 118
+    },
+    {
+      "id": "general.periods",
+      "parentId": "book.general",
+      "label": "第五章 期日及期間",
+      "start": 119,
+      "end": 124
+    },
+    {
+      "id": "general.limitation",
+      "parentId": "book.general",
+      "label": "第六章 消滅時效",
+      "start": 125,
+      "end": 147
+    },
+    {
+      "id": "general.exercise",
+      "parentId": "book.general",
+      "label": "第七章 權利之行使",
+      "start": 148,
+      "end": 152
+    },
+    {
+      "id": "obligations.contracts",
+      "parentId": "obligations.sources",
+      "label": "第一款 契約",
+      "start": 153,
+      "end": 166
+    },
+    {
+      "id": "obligations.authority",
+      "parentId": "obligations.sources",
+      "label": "第二款 代理權之授與",
+      "start": 167,
+      "end": 171
+    },
+    {
+      "id": "obligations.management",
+      "parentId": "obligations.sources",
+      "label": "第三款 無因管理",
+      "start": 172,
+      "end": 178
+    },
+    {
+      "id": "obligations.restitution",
+      "parentId": "obligations.sources",
+      "label": "第四款 不當得利",
+      "start": 179,
+      "end": 183
+    },
+    {
+      "id": "obligations.effects",
+      "parentId": "obligations.general",
+      "label": "第三節 債之效力",
+      "start": 219,
+      "end": 270
+    },
+    {
+      "id": "obligations.performance",
+      "parentId": "obligations.effects",
+      "label": "第一款 給付",
+      "start": 219,
+      "end": 228
+    },
+    {
+      "id": "obligations.delay",
+      "parentId": "obligations.effects",
+      "label": "第二款 遲延",
+      "start": 229,
+      "end": 241
+    },
+    {
+      "id": "obligations.preservation",
+      "parentId": "obligations.effects",
+      "label": "第三款 保全",
+      "start": 242,
+      "end": 245,
+      "endSuffix": 0
+    },
+    {
+      "id": "obligations.contract-effects",
+      "parentId": "obligations.effects",
+      "label": "第四款 契約",
+      "start": 245,
+      "end": 270,
+      "startSuffix": 1
     }
   ]
 }

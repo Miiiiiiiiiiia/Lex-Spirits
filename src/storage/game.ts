@@ -196,8 +196,16 @@ export async function loadGame() {
   const d = await db();
   const raw = await d.get("state", "game");
   const state = raw ? migrate(raw) : initialState();
-  if (!state.session && ["0.1.0", "0.2.0"].includes(state.content.version)) {
-    const updated = importContent(state, bundledPack);
+  const outdated = ["0.1.0", "0.2.0", "0.3.0"].includes(state.content.version);
+  const compatibleSession = state.session?.queue.every((id) => {
+    const old = state.content.questions.find((q) => q.id === id);
+    const incoming = bundledPack.questions.find((q) => q.id === id);
+    return old && incoming && JSON.stringify(old) === JSON.stringify(incoming);
+  });
+  if (outdated && (!state.session || compatibleSession)) {
+    const active = state.session;
+    const updated = importContent({ ...state, session: null }, bundledPack);
+    updated.session = active;
     await d.put("state", updated, "game");
     return updated;
   }
@@ -412,7 +420,7 @@ export function finishSession(state: GameState): GameState {
   const next = structuredClone(state);
   next.lastSession = next.session;
   next.session = null;
-  return ["0.1.0", "0.2.0"].includes(next.content.version)
+  return ["0.1.0", "0.2.0", "0.3.0"].includes(next.content.version)
     ? importContent(next, bundledPack)
     : next;
 }

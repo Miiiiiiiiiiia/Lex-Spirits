@@ -27,6 +27,11 @@ const ReleaseApproval = z.union([
     instruction: z.literal("開始逐條建立題目"),
     sourceId: z.literal("source.user-provided.civil.general.1-13.v1"),
   }),
+  z.object({
+    basis: z.literal("explicit-user-instruction"),
+    instruction: z.literal("繼續 直接出完題目到250條"),
+    sourceId: z.literal("source.user-provided.civil.through250.v1"),
+  }),
 ]);
 export const StatuteSchema = z.object({
   id: Id,

@@ -19,9 +19,9 @@ describe("Civil Code hierarchy and article selection", () => {
     ).toHaveLength(5);
     expect(hierarchyStatutes(bundledPack, "obligations.tort")).toHaveLength(18);
     expect(hierarchyStatutes(bundledPack, "obligations.object")).toHaveLength(
-      8,
+      22,
     );
-    expect(hierarchyStatutes(bundledPack, "book.general")).toHaveLength(13);
+    expect(hierarchyStatutes(bundledPack, "book.general")).toHaveLength(154);
     expect(statutePath(bundledPack, "tw.civil.code.art217")).toContain(
       "第二節 債之標的 → 第217條",
     );

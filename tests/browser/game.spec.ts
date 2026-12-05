@@ -24,6 +24,14 @@ const bundledPack = {
           "utf8",
         ),
       ).questions,
+    )
+    .concat(
+      JSON.parse(
+        readFileSync(
+          new URL("../../src/data/through-250-content.json", import.meta.url),
+          "utf8",
+        ),
+      ).questions,
     ) as Question[],
 };
 async function saved(page: Page) {
@@ -464,10 +472,10 @@ test("existing Phase 1 save automatically receives formal content without conver
     page.getByRole("button", { name: /開始正式試煉/ }),
   ).toBeVisible();
   const upgraded = await saved(page);
-  expect(upgraded.content.version).toBe("0.3.0");
+  expect(upgraded.content.version).toBe("0.4.0");
   expect(
     upgraded.content.questions.filter((q: Question) => q.mode === "formal"),
-  ).toHaveLength(100);
+  ).toHaveLength(550);
   expect(upgraded.progress.demo).toEqual(state.progress.demo);
   expect(upgraded.progress.formal).toEqual({});
 });
@@ -596,7 +604,7 @@ test("new general provisions batch is selectable, answers correctly, and works o
   await expect
     .poll(async () => (await saved(page)).settings.enabledChapters)
     .toEqual(["tw.civil.general"]);
-  await expect(page.locator(".practice-selection")).toContainText("13條");
+  await expect(page.locator(".practice-selection")).toContainText("154條");
   await page.getByRole("button", { name: /30 秒/ }).click();
   const state = await saved(page);
   expect(
@@ -616,4 +624,91 @@ test("new general provisions batch is selectable, answers correctly, and works o
     path: "docs/screenshots/general-provisions-trial-iphone.png",
   });
   await context.setOffline(false);
+});
+
+test("expanded hierarchy reaches article 250, preserves scope, and answers a new late-range question offline", async ({
+  page,
+  context,
+}) => {
+  await page.goto("./");
+  await page.getByRole("button", { name: "試煉", exact: true }).click();
+  const picker = page.getByRole("region", { name: "練習章節" });
+  await expect(picker).toContainText("第219、228條");
+  await expect(picker).toContainText("第166條之1");
+  for (const label of [
+    "民法（科目）",
+    "民法（法規）",
+    "第二編 債",
+    "第一章 通則",
+    "第三節 債之效力",
+    "第四款 契約",
+  ])
+    await picker.locator("summary").filter({ hasText: label }).click();
+  await picker
+    .getByRole("button", { name: "第250條 · 2題", exact: true })
+    .click();
+  await expect
+    .poll(async () => (await saved(page)).settings.enabledStatuteIds)
+    .toEqual(["tw.civil.code.art250"]);
+  await expect(picker.locator(".practice-selection")).toContainText(
+    "第四款 契約 → 第250條",
+  );
+  await page.screenshot({
+    path: "docs/screenshots/article250-selection-iphone.png",
+  });
+  await page.reload();
+  await page.getByRole("button", { name: "試煉", exact: true }).click();
+  await page.getByRole("button", { name: /30 秒/ }).click();
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready;
+  });
+  await context.setOffline(true);
+  await answerCurrent(page);
+  await expect(page.locator(".answer-feedback")).toContainText("提供原文節錄");
+  await expect(page.locator(".answer-feedback")).toContainText("違約金");
+  await context.setOffline(false);
+});
+
+test("an ongoing unchanged 0.3 trial survives immediate addition of through-250 content", async ({
+  page,
+}) => {
+  await page.goto("./");
+  await page.getByRole("button", { name: /開始正式試煉/ }).click();
+  await answerCurrent(page);
+  await page.getByRole("button", { name: "暫停試煉並返回家園" }).click();
+  const state = await saved(page);
+  const keep = (n: number) =>
+    n <= 13 || (n >= 184 && n <= 198) || (n >= 213 && n <= 218);
+  state.content.statutes = state.content.statutes.filter((s: any) =>
+    keep(s.number),
+  );
+  const ids = new Set(state.content.statutes.map((s: any) => s.id));
+  state.content.knowledgePoints = state.content.knowledgePoints.filter(
+    (k: any) => ids.has(k.statuteId),
+  );
+  const points = new Set(state.content.knowledgePoints.map((k: any) => k.id));
+  state.content.questions = state.content.questions.filter((q: Question) =>
+    q.knowledgePointIds.every((id) => points.has(id)),
+  );
+  state.content.version = "0.3.0";
+  await page.evaluate(async (value) => {
+    const db = await new Promise<IDBDatabase>((resolve) => {
+      const r = indexedDB.open("lex-spirits", 2);
+      r.onsuccess = () => resolve(r.result);
+    });
+    await new Promise<void>((resolve) => {
+      const tx = db.transaction("state", "readwrite");
+      tx.objectStore("state").put(value, "game");
+      tx.oncomplete = () => resolve();
+    });
+    db.close();
+  }, state);
+  await page.reload();
+  await expect(page.getByRole("button", { name: /繼續未完成/ })).toBeVisible();
+  const upgraded = await saved(page);
+  expect(upgraded.content.version).toBe("0.4.0");
+  expect(upgraded.content.statutes).toHaveLength(264);
+  expect(upgraded.session).toEqual(state.session);
+  expect(upgraded.progress).toEqual(state.progress);
+  expect(upgraded.xp).toBe(state.xp);
 });

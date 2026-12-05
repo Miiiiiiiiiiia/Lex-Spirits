@@ -208,11 +208,16 @@ export function makeQueue(
     );
   const exposure = (q: Question) =>
     Math.min(...articleIds(q).map((id) => articleAttempts.get(id) ?? 0));
+  const knownFormat = (q: Question) =>
+    q.knowledgePointIds.every((id) => progress[id]?.types.includes(q.type))
+      ? 1
+      : 0;
   const priority = { single: 4, error: 3, multi: 2, match: 1 };
   const remaining = [...pool].sort(
     (a, b) =>
       score(b) - score(a) ||
       exposure(a) - exposure(b) ||
+      knownFormat(a) - knownFormat(b) ||
       priority[b.type] - priority[a.type] ||
       a.id.localeCompare(b.id),
   );

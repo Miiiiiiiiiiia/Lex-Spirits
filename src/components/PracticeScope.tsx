@@ -1,3 +1,4 @@
+import coverage from "../data/through-250-coverage.json";
 import {
   civilHierarchy,
   hierarchyStatutes,
@@ -20,9 +21,23 @@ export function PracticeScope({
   disabled?: boolean;
   name: string;
 }) {
+  const pointStatutes = new Map(
+    content.knowledgePoints.map((k) => [k.id, k.statuteId]),
+  );
+  const questionCounts = new Map<string, number>();
+  for (const q of content.questions.filter((q) => q.mode === "formal"))
+    for (const id of new Set(
+      q.knowledgePointIds.map((k) => pointStatutes.get(k)!),
+    ))
+      questionCounts.set(id, (questionCounts.get(id) ?? 0) + 1);
   const playable = playableStatutes(content);
   const options = content.catalog.chapters
-    .filter((c) => playable.some((s) => s.chapterId === c.id))
+    .filter(
+      (c) =>
+        ["tw.civil.general", "tw.civil.tort", "tw.civil.damages"].includes(
+          c.id,
+        ) && playable.some((s) => s.chapterId === c.id),
+    )
     .map((c) => {
       const rows = playable.filter((s) => s.chapterId === c.id);
       return {
@@ -34,7 +49,7 @@ export function PracticeScope({
   options.push({
     id: "all",
     label: "全部已建立範圍",
-    chapters: options.map((o) => o.id),
+    chapters: [...new Set(playable.map((s) => s.chapterId))],
   });
   const selected = playable.filter(
     (s) =>
@@ -84,19 +99,7 @@ export function PracticeScope({
                 aria-pressed={selected.length === 1 && selected[0].id === s.id}
                 onClick={() => choose([s.id])}
               >
-                {s.articleLabel} ·{" "}
-                {
-                  content.questions.filter(
-                    (q) =>
-                      q.mode === "formal" &&
-                      q.knowledgePointIds.some(
-                        (id) =>
-                          content.knowledgePoints.find((k) => k.id === id)
-                            ?.statuteId === s.id,
-                      ),
-                  ).length
-                }
-                題
+                {s.articleLabel} · {questionCounts.get(s.id) ?? 0}題
               </button>
             ))}
         </div>
@@ -139,6 +142,10 @@ export function PracticeScope({
         科目 → 法規 → 編 → 章 → 節／款 →
         法條。整部民法五編已列入擴充範圍；目前可練{playable.length}
         條，其餘題庫逐步建立。
+      </p>
+      <p className="micro">
+        第1～{coverage.requestedThrough}
+        條逐條基礎題已建立（含增訂條文），不代表所有項款已測驗。第219、228條依提供文字標示刪除；第166條之1依提供標頭尚未生效，不列入現行練習。
       </p>
       {civilHierarchy
         .filter((n) => n.parentId === null)

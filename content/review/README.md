@@ -9,3 +9,5 @@ civil-phase2-user-excerpts.v1.json 保存使用者貼上民法中的本批26條�
 待完成：官方版本逐項對照、效力及相關法律審查、摘要與題目編製、人工教材審查。186條應審查與國家賠償等特別法之關係；195條名譽回復處分應另查相關憲法裁判與適用限制，不由本摘錄推導具體救濟方式。218之1準用264條亦須保留跨條文脈絡。未完成前不得標記reviewed。使用者最新明確指定本批可加入正式題庫，另以user-authorized區分發布授權。
 
 civil-general-1-13-user-excerpts.v1.json 保存使用者先前提供的民法第1至13條、19個項次摘錄。依最新逐條建立題目的指示產出37題；來源標示與獨立查核狀態保持分離。每題的挖空還原必須等於對應項次的完整原文，相關驗證見tests/general-batch.test.ts。
+
+第14～250條的新增部分保存於civil-through250-user-selected-excerpts.v1.json與同名sha256。上游檔civil-14-250-selected-excerpts.txt使用[[正確用語|干擾用語]]表示出題標記，標記不屬於法規原文；產生器保存去除標記後的節錄。每條選擇一個項次或款作基礎題，並非逐項款窮盡。219、228、166之1的處理見src/data/through-250-coverage.json。
