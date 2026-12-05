@@ -329,7 +329,7 @@ test("content update preserves learning and archives old law, invalid packs stay
   expect(updated.progress.formal[pointId].attempts).toBe(attempts);
   expect(updated.progress.formal[pointId].needsRecheck).toBe(true);
   expect(updated.contentHistory).toHaveLength(1);
-  await expect(page.locator(".chapter-settings input").first()).toBeDisabled();
+  await expect(page.getByRole("radio", { name: /侵權行為/ })).toBeChecked();
   await page.getByRole("button", { name: "關閉視窗" }).click();
   await page.getByRole("button", { name: /開始正式試煉/ }).click();
   await expect(page.locator(".trial-body")).toBeVisible();
@@ -470,20 +470,20 @@ test("visible Chinese chapter picker persists and limits the next trial to damag
   await expect(
     picker.getByRole("heading", { name: "選擇練習章節" }),
   ).toBeVisible();
-  const tort = picker.getByRole("checkbox", { name: /侵權行為/ });
-  const damages = picker.getByRole("checkbox", { name: /損害賠償/ });
-  await expect(tort).toBeDisabled();
+  const tort = picker.getByRole("radio", { name: /侵權行為/ });
+  const damages = picker.getByRole("radio", { name: /損害賠償/ });
+  await expect(tort).toBeChecked();
   await damages.check();
-  await expect(tort).toBeEnabled();
-  await tort.uncheck();
-  await expect(damages).toBeDisabled();
-  await expect.poll(async () => (await saved(page)).settings.enabledChapters).toEqual(["tw.civil.damages"]);
+  await expect(tort).not.toBeChecked();
+  await expect
+    .poll(async () => (await saved(page)).settings.enabledChapters)
+    .toEqual(["tw.civil.damages"]);
   await page.reload();
   await page.getByRole("button", { name: "試煉", exact: true }).click();
   await expect(
     page
       .getByRole("region", { name: "練習章節" })
-      .getByRole("checkbox", { name: /損害賠償/ }),
+      .getByRole("radio", { name: /損害賠償/ }),
   ).toBeChecked();
   await page.screenshot({
     path: "docs/screenshots/chapter-picker-trial-iphone.png",
@@ -498,4 +498,31 @@ test("visible Chinese chapter picker persists and limits the next trial to damag
           .chapterId === "tw.civil.damages",
     ),
   ).toBe(true);
+});
+
+test("changing scope in settings replaces a paused 184 trial and retains answered evidence", async ({
+  page,
+}) => {
+  await page.goto("./");
+  await page.getByRole("button", { name: /開始正式試煉/ }).click();
+  await answerCurrent(page);
+  const before = await saved(page);
+  await page.getByRole("button", { name: "暫停試煉並返回家園" }).click();
+  await page.getByRole("button", { name: "開啟設定與備份" }).click();
+  await page.getByRole("radio", { name: /損害賠償/ }).check();
+  await expect.poll(async () => (await saved(page)).session).toBeNull();
+  await page.getByRole("button", { name: "關閉視窗" }).click();
+  await page.getByRole("button", { name: /開始正式試煉/ }).click();
+  const after = await saved(page);
+  expect(after.session.id).not.toBe(before.session.id);
+  expect(after.progress).toEqual(before.progress);
+  expect(after.xp).toBe(before.xp);
+  expect(
+    after.session.queue.every(
+      (id: string) =>
+        after.content.questions.find((q: Question) => q.id === id).chapterId ===
+        "tw.civil.damages",
+    ),
+  ).toBe(true);
+  await expect(page.locator(".trial-body")).toContainText("第213條");
 });

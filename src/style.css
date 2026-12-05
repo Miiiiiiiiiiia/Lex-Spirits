@@ -2231,3 +2231,12 @@ input[type="file"] {
 .chapter-picker .setting-row span {
   min-width: 0;
 }
+.practice-scope {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.practice-scope legend {
+  font-weight: 600;
+}

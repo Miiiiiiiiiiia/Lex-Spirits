@@ -1,3 +1,4 @@
+import { PracticeScope } from "./PracticeScope";
 import { useState, useEffect } from "react";
 import {
   Download,
@@ -181,36 +182,13 @@ export function Settings({
           }}
         />
       </label>
-      <h3>練習章節</h3>
-      <p className="micro">選擇下一輪的出題範圍；至少保留一個章節。</p>
-      <div className="chapter-settings">
-        {[...new Set(state.content.questions.map((q) => q.chapterId))].map(
-          (id) => (
-            <label className="setting-row" key={id}>
-              <span>
-                {state.content.catalog.chapters.find((c) => c.id === id)
-                  ?.name ?? "其他章節"}
-              </span>
-              <input
-                type="checkbox"
-                checked={draftSettings.enabledChapters.includes(id)}
-                disabled={
-                  draftSettings.enabledChapters.includes(id) &&
-                  draftSettings.enabledChapters.length === 1
-                }
-                onChange={(e) =>
-                  void updateSettings({
-                    ...draftSettings,
-                    enabledChapters: e.target.checked
-                      ? [...draftSettings.enabledChapters, id]
-                      : draftSettings.enabledChapters.filter((k) => k !== id),
-                  })
-                }
-              />
-            </label>
-          ),
-        )}
-      </div>
+      <PracticeScope
+        name="settings-scope"
+        chapters={draftSettings.enabledChapters}
+        onChange={(chapters) =>
+          void updateSettings({ ...draftSettings, enabledChapters: chapters })
+        }
+      />
       <h3>離線素材包</h3>
       <p className="micro">
         核心試煉與家園會自動快取；遠方群島圖僅在開啟群島頁或按下下載時載入。選用素材：
