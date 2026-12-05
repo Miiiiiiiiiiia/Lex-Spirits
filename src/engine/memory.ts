@@ -191,16 +191,28 @@ export function makeQueue(
         if (!p) return 35;
         if (p.dueAt <= now) return 100 + (p.needsRecheck ? 30 : 0);
         if (p.lastAttempt && p.lastCorrect !== p.lastAttempt) return 85;
-        if (p.tier < 2) return 65;
+        if (p.tier < 2) return 25;
         if (pack.knowledgePoints.find((k) => k.id === id)?.confusableIds.length)
-          return 50;
+          return 20;
         return 5;
       }),
     );
+  const pointById = new Map(pack.knowledgePoints.map((k) => [k.id, k]));
+  const articleIds = (q: Question) =>
+    q.knowledgePointIds.map((id) => pointById.get(id)!.statuteId);
+  const articleAttempts = new Map<string, number>();
+  for (const k of pack.knowledgePoints)
+    articleAttempts.set(
+      k.statuteId,
+      (articleAttempts.get(k.statuteId) ?? 0) + (progress[k.id]?.attempts ?? 0),
+    );
+  const exposure = (q: Question) =>
+    Math.min(...articleIds(q).map((id) => articleAttempts.get(id) ?? 0));
   const priority = { single: 4, error: 3, multi: 2, match: 1 };
   const remaining = [...pool].sort(
     (a, b) =>
       score(b) - score(a) ||
+      exposure(a) - exposure(b) ||
       priority[b.type] - priority[a.type] ||
       a.id.localeCompare(b.id),
   );
@@ -227,6 +239,46 @@ export function makeQueue(
         score(q) >= score(remaining[index]) - 5,
     );
     if (varied >= 0) index = varied;
+    const seenArticles = new Set(chosen.flatMap(articleIds));
+    const isFresh = (q: Question) =>
+      q.knowledgePointIds.every((id) => !progress[id] && !recent.has(id));
+    let reservedNew = false;
+    if (
+      chosen.length % 2 === 1 &&
+      remaining[index].knowledgePointIds.some((id) => !!progress[id])
+    ) {
+      let fresh = remaining.findIndex(
+        (q) => isFresh(q) && articleIds(q).every((id) => !seenArticles.has(id)),
+      );
+      if (fresh < 0) fresh = remaining.findIndex(isFresh);
+      if (fresh >= 0) {
+        index = fresh;
+        reservedNew = true;
+      }
+    }
+    const lastArticles = new Set(
+      chosen.at(-1) ? articleIds(chosen.at(-1)!) : [],
+    );
+    const alternative = remaining.findIndex(
+      (q) =>
+        articleIds(q).every((id) => !seenArticles.has(id)) &&
+        q.knowledgePointIds.every((id) => !recent.has(id)) &&
+        (!reservedNew || isFresh(q)) &&
+        score(q) >= score(remaining[index]),
+    );
+    if (alternative >= 0) index = alternative;
+    else {
+      const different = remaining.findIndex(
+        (q) =>
+          articleIds(q).every((id) => !lastArticles.has(id)) &&
+          q.knowledgePointIds.every((id) => !recent.has(id)) &&
+          (!reservedNew || isFresh(q)) &&
+          score(q) >= score(remaining[index]),
+      );
+      if (different >= 0) index = different;
+    }
+    if (!reservedNew && target >= 4 && chosen.length % 2 === 1 && varied >= 0)
+      index = varied;
     chosen.push(remaining.splice(index, 1)[0]);
   }
   return chosen.map((q) => q.id);

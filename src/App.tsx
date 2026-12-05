@@ -441,6 +441,77 @@ export default function App() {
               title="記憶試煉"
               text="不是考驗你有沒有努力，而是幫記憶找到回家的路。"
             />
+            <section className="chapter-picker" aria-label="練習章節">
+              <h2>選擇練習章節</h2>
+              <p className="micro">
+                勾選下一輪的範圍。每輪會混合複習與新法條。
+              </p>
+              {state.content.catalog.chapters
+                .filter((c) =>
+                  state.content.questions.some(
+                    (q) => q.mode === "formal" && q.chapterId === c.id,
+                  ),
+                )
+                .map((c) => (
+                  <label className="setting-row" key={c.id}>
+                    <span>
+                      {c.name}
+                      <small className="micro">
+                        {c.id === "tw.civil.tort"
+                          ? " · §184～§198（含增訂條文）"
+                          : c.id === "tw.civil.damages"
+                            ? " · §213～§218之1（含增訂條文）"
+                            : ""}
+                      </small>
+                    </span>
+                    <input
+                      type="checkbox"
+                      checked={state.settings.enabledChapters.includes(c.id)}
+                      disabled={
+                        busy ||
+                        (state.settings.enabledChapters.includes(c.id) &&
+                          state.settings.enabledChapters.length === 1)
+                      }
+                      onChange={(e) => {
+                        const checked = e.target.checked;
+                        const previous = state;
+                        setState({
+                          ...state,
+                          settings: {
+                            ...state.settings,
+                            enabledChapters: checked
+                              ? [
+                                  ...new Set([
+                                    ...state.settings.enabledChapters,
+                                    c.id,
+                                  ]),
+                                ]
+                              : state.settings.enabledChapters.filter(
+                                  (id) => id !== c.id,
+                                ),
+                          },
+                        });
+                        void change((s) => ({
+                          ...s,
+                          settings: {
+                            ...s.settings,
+                            enabledChapters: checked
+                              ? [
+                                  ...new Set([
+                                    ...s.settings.enabledChapters,
+                                    c.id,
+                                  ]),
+                                ]
+                              : s.settings.enabledChapters.filter(
+                                  (id) => id !== c.id,
+                                ),
+                          },
+                        })).catch(() => setState(previous));
+                      }}
+                    />
+                  </label>
+                ))}
+            </section>
             <div className="trial-invite">
               <img src={asset("crystal")} alt="記憶結晶" />
               <span className="eyebrow">ONE SMALL ADVENTURE</span>
