@@ -17,3 +17,7 @@ questions共用：id、version、type、knowledgePointIds、chapterId、mode（d
 驗證：ID與節點重複、內容重複、來源、答案、挖空數、錯誤位置、配對唯一性、跨表關聯、法規科目章節關聯與正式審查門檻。匯入包須自含引用的資料；採ID合併。新版條文原樣進contentHistory，知識點紀錄保留並標記重新確認。匯入不要求改動核心UI。
 
 目前管理工具處理固定schema JSON，不會自動解析私人PDF、逐字稿或生成法律結論；那些轉換器留待後續獨立審查管線。
+
+## 擴充範圍與題庫分離
+
+content-scope.json是產品內容工作清單，不是statutes.json的替代，也不代表玩家熟練度。來源未取得的條文不以假正文或空nodes塞入可用題庫。來源擷取結果只能是候選證據，不能自動切換reviewed或official-verified。個人學習紀錄不放進公開內容範圍清單。

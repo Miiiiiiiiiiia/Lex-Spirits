@@ -1,9 +1,10 @@
+import released from "./released-content.json";
 import catalog from "./catalog.json";
 import statutes from "./statutes.json";
 import knowledgePoints from "./knowledge-points.json";
 import questions from "./questions.json";
 import { validatePack, type ContentPack } from "../engine/schema";
-export const bundledPack = validatePack({
+export const demoPack = validatePack({
   schemaVersion: 1,
   id: "pack.tw.civil.tort.demo",
   version: "0.1.0",
@@ -11,6 +12,42 @@ export const bundledPack = validatePack({
   statutes,
   knowledgePoints,
   questions,
+});
+export const bundledPack = validatePack({
+  ...demoPack,
+  id: "pack.tw.civil.release",
+  version: "0.2.0",
+  catalog: {
+    ...catalog,
+    chapters: catalog.chapters.map((c) => ({
+      ...c,
+      enabled: c.enabled || c.id === "tw.civil.damages",
+    })),
+  },
+  statutes: released.statutes.map((s) => ({
+    ...s,
+    nodes: [
+      ...s.nodes,
+      ...(demoPack.statutes.find((d) => d.id === s.id)?.nodes ?? []),
+    ],
+  })),
+  knowledgePoints: [
+    ...demoPack.knowledgePoints.map((k) => ({
+      ...k,
+      reviewStatus: "user-authorized",
+    })),
+    ...released.knowledgePoints,
+  ],
+  questions: [
+    ...demoPack.questions.map((q) => ({
+      ...q,
+      mode: "formal",
+      reviewStatus: "user-authorized",
+      source: released.statutes[0].source,
+      releaseApproval: released.statutes[0].releaseApproval,
+    })),
+    ...released.questions,
+  ],
 });
 export function mergePack(
   current: ContentPack,

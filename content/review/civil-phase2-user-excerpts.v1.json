@@ -1,0 +1,588 @@
+{
+  "schemaVersion": 1,
+  "id": "source.user-provided.civil.phase2.v1",
+  "provenance": "user-provided",
+  "archiveScope": "selected-target-excerpts-only",
+  "normalization": "移除排版換行；以paragraph欄位保存項次；非完整貼文存檔。",
+  "officialVerified": false,
+  "legalReviewed": false,
+  "reportedHeader": {
+    "lawName": "民法",
+    "revisionDateROC": "115年08月17日",
+    "revisionDate": "2026-08-17",
+    "status": "部分或全部條文尚未生效",
+    "notes": [
+      "八十八年四月二十一日增訂之第166-1條條文施行日期，由行政院會同司法院另定之。",
+      "一百十五年八月十七日修正公布第1223條條文，自公布六個月後施行。"
+    ],
+    "interpretation": "整部法規之所報修正日期，不作為各條修正日期；所列未生效條文不在本批範圍。"
+  },
+  "articles": [
+    {
+      "statuteId": "tw.civil.code.art184",
+      "articleKey": "184",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art184.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "因故意或過失，不法侵害他人之權利者，負損害賠償責任。故意以背於善良風俗之方法，加損害於他人者亦同。"
+        },
+        {
+          "id": "tw.civil.code.art184.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "違反保護他人之法律，致生損害於他人者，負賠償責任。但能證明其行為無過失者，不在此限。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art185",
+      "articleKey": "185",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art185.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "數人共同不法侵害他人之權利者，連帶負損害賠償責任。不能知其中孰為加害人者亦同。"
+        },
+        {
+          "id": "tw.civil.code.art185.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "造意人及幫助人，視為共同行為人。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art186",
+      "articleKey": "186",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art186.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "公務員因故意違背對於第三人應執行之職務，致第三人受損害者，負賠償責任。其因過失者，以被害人不能依他項方法受賠償時為限，負其責任。"
+        },
+        {
+          "id": "tw.civil.code.art186.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "前項情形，如被害人得依法律上之救濟方法，除去其損害，而因故意或過失不為之者，公務員不負賠償責任。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art187",
+      "articleKey": "187",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art187.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "無行為能力人或限制行為能力人，不法侵害他人之權利者，以行為時有識別能力為限，與其法定代理人連帶負損害賠償責任。行為時無識別能力者，由其法定代理人負損害賠償責任。"
+        },
+        {
+          "id": "tw.civil.code.art187.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "前項情形，法定代理人如其監督並未疏懈，或縱加以相當之監督，而仍不免發生損害者，不負賠償責任。"
+        },
+        {
+          "id": "tw.civil.code.art187.p3",
+          "paragraph": 3,
+          "kind": "statute-transcription",
+          "text": "如不能依前二項規定受損害賠償時，法院因被害人之聲請，得斟酌行為人及其法定代理人與被害人之經濟狀況，令行為人或其法定代理人為全部或一部之損害賠償。"
+        },
+        {
+          "id": "tw.civil.code.art187.p4",
+          "paragraph": 4,
+          "kind": "statute-transcription",
+          "text": "前項規定，於其他之人，在無意識或精神錯亂中所為之行為致第三人受損害時，準用之。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art188",
+      "articleKey": "188",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art188.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "受僱人因執行職務，不法侵害他人之權利者，由僱用人與行為人連帶負損害賠償責任。但選任受僱人及監督其職務之執行，已盡相當之注意或縱加以相當之注意而仍不免發生損害者，僱用人不負賠償責任。"
+        },
+        {
+          "id": "tw.civil.code.art188.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "如被害人依前項但書之規定，不能受損害賠償時，法院因其聲請，得斟酌僱用人與被害人之經濟狀況，令僱用人為全部或一部之損害賠償。"
+        },
+        {
+          "id": "tw.civil.code.art188.p3",
+          "paragraph": 3,
+          "kind": "statute-transcription",
+          "text": "僱用人賠償損害時，對於為侵權行為之受僱人，有求償權。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art189",
+      "articleKey": "189",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art189.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "承攬人因執行承攬事項，不法侵害他人之權利者，定作人不負損害賠償責任。但定作人於定作或指示有過失者，不在此限。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art190",
+      "articleKey": "190",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art190.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "動物加損害於他人者，由其占有人負損害賠償責任。但依動物之種類及性質已為相當注意之管束，或縱為相當注意之管束而仍不免發生損害者，不在此限。"
+        },
+        {
+          "id": "tw.civil.code.art190.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "動物係由第三人或他動物之挑動，致加損害於他人者，其占有人對於該第三人或該他動物之占有人，有求償權。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art191",
+      "articleKey": "191",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art191.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "土地上之建築物或其他工作物所致他人權利之損害，由工作物之所有人負賠償責任。但其對於設置或保管並無欠缺，或損害非因設置或保管有欠缺，或於防止損害之發生，已盡相當之注意者，不在此限。"
+        },
+        {
+          "id": "tw.civil.code.art191.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "前項損害之發生，如別有應負責任之人時，賠償損害之所有人，對於該應負責者，有求償權。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art191-1",
+      "articleKey": "191-1",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art191-1.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "商品製造人因其商品之通常使用或消費所致他人之損害，負賠償責任。但其對於商品之生產、製造或加工、設計並無欠缺或其損害非因該項欠缺所致或於防止損害之發生，已盡相當之注意者，不在此限。"
+        },
+        {
+          "id": "tw.civil.code.art191-1.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "前項所稱商品製造人，謂商品之生產、製造、加工業者。其在商品上附加標章或其他文字、符號，足以表彰係其自己所生產、製造、加工者，視為商品製造人。"
+        },
+        {
+          "id": "tw.civil.code.art191-1.p3",
+          "paragraph": 3,
+          "kind": "statute-transcription",
+          "text": "商品之生產、製造或加工、設計，與其說明書或廣告內容不符者，視為有欠缺。"
+        },
+        {
+          "id": "tw.civil.code.art191-1.p4",
+          "paragraph": 4,
+          "kind": "statute-transcription",
+          "text": "商品輸入業者，應與商品製造人負同一之責任。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art191-2",
+      "articleKey": "191-2",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art191-2.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "汽車、機車或其他非依軌道行駛之動力車輛，在使用中加損害於他人者，駕駛人應賠償因此所生之損害。但於防止損害之發生，已盡相當之注意者，不在此限。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art191-3",
+      "articleKey": "191-3",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art191-3.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "經營一定事業或從事其他工作或活動之人，其工作或活動之性質或其使用之工具或方法有生損害於他人之危險者，對他人之損害應負賠償責任。但損害非由於其工作或活動或其使用之工具或方法所致，或於防止損害之發生已盡相當之注意者，不在此限。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art192",
+      "articleKey": "192",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art192.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "不法侵害他人致死者，對於支出醫療及增加生活上需要之費用或殯葬費之人，亦應負損害賠償責任。"
+        },
+        {
+          "id": "tw.civil.code.art192.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "被害人對於第三人負有法定扶養義務者，加害人對於該第三人亦應負損害賠償責任。"
+        },
+        {
+          "id": "tw.civil.code.art192.p3",
+          "paragraph": 3,
+          "kind": "statute-transcription",
+          "text": "第一百九十三條第二項之規定，於前項損害賠償適用之。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art193",
+      "articleKey": "193",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art193.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "不法侵害他人之身體或健康者，對於被害人因此喪失或減少勞動能力或增加生活上之需要時，應負損害賠償責任。"
+        },
+        {
+          "id": "tw.civil.code.art193.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "前項損害賠償，法院得因當事人之聲請，定為支付定期金。但須命加害人提出擔保。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art194",
+      "articleKey": "194",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art194.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "不法侵害他人致死者，被害人之父、母、子、女及配偶，雖非財產上之損害，亦得請求賠償相當之金額。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art195",
+      "articleKey": "195",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art195.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "不法侵害他人之身體、健康、名譽、自由、信用、隱私、貞操，或不法侵害其他人格法益而情節重大者，被害人雖非財產上之損害，亦得請求賠償相當之金額。其名譽被侵害者，並得請求回復名譽之適當處分。"
+        },
+        {
+          "id": "tw.civil.code.art195.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "前項請求權，不得讓與或繼承。但以金額賠償之請求權已依契約承諾，或已起訴者，不在此限。"
+        },
+        {
+          "id": "tw.civil.code.art195.p3",
+          "paragraph": 3,
+          "kind": "statute-transcription",
+          "text": "前二項規定，於不法侵害他人基於父、母、子、女或配偶關係之身分法益而情節重大者，準用之。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art196",
+      "articleKey": "196",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art196.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "不法毀損他人之物者，被害人得請求賠償其物因毀損所減少之價額。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art197",
+      "articleKey": "197",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art197.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "因侵權行為所生之損害賠償請求權，自請求權人知有損害及賠償義務人時起，二年間不行使而消滅，自有侵權行為時起，逾十年者亦同。"
+        },
+        {
+          "id": "tw.civil.code.art197.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "損害賠償之義務人，因侵權行為受利益，致被害人受損害者，於前項時效完成後，仍應依關於不當得利之規定，返還其所受之利益於被害人。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art198",
+      "articleKey": "198",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art198.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "因侵權行為對於被害人取得債權者，被害人對該債權之廢止請求權，雖因時效而消滅，仍得拒絕履行。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art213",
+      "articleKey": "213",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art213.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "負損害賠償責任者，除法律另有規定或契約另有訂定外，應回復他方損害發生前之原狀。"
+        },
+        {
+          "id": "tw.civil.code.art213.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "因回復原狀而應給付金錢者，自損害發生時起，加給利息。"
+        },
+        {
+          "id": "tw.civil.code.art213.p3",
+          "paragraph": 3,
+          "kind": "statute-transcription",
+          "text": "第一項情形，債權人得請求支付回復原狀所必要之費用，以代回復原狀。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art214",
+      "articleKey": "214",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art214.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "應回復原狀者，如經債權人定相當期限催告後，逾期不為回復時，債權人得請求以金錢賠償其損害。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art215",
+      "articleKey": "215",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art215.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "不能回復原狀或回復顯有重大困難者，應以金錢賠償其損害。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art216",
+      "articleKey": "216",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art216.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "損害賠償，除法律另有規定或契約另有訂定外，應以填補債權人所受損害及所失利益為限。"
+        },
+        {
+          "id": "tw.civil.code.art216.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "依通常情形，或依已定之計劃、設備或其他特別情事，可得預期之利益，視為所失利益。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art216-1",
+      "articleKey": "216-1",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art216-1.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "基於同一原因事實受有損害並受有利益者，其請求之賠償金額，應扣除所受之利益。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art217",
+      "articleKey": "217",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art217.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "損害之發生或擴大，被害人與有過失者，法院得減輕賠償金額，或免除之。"
+        },
+        {
+          "id": "tw.civil.code.art217.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "重大之損害原因，為債務人所不及知，而被害人不預促其注意或怠於避免或減少損害者，為與有過失。"
+        },
+        {
+          "id": "tw.civil.code.art217.p3",
+          "paragraph": 3,
+          "kind": "statute-transcription",
+          "text": "前二項之規定，於被害人之代理人或使用人與有過失者，準用之。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art218",
+      "articleKey": "218",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art218.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "損害非因故意或重大過失所致者，如其賠償致賠償義務人之生計有重大影響時，法院得減輕其賠償金額。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art218-1",
+      "articleKey": "218-1",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "effectiveStatus": "not-independently-verified",
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art218-1.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "關於物或權利之喪失或損害，負賠償責任之人，得向損害賠償請求權人，請求讓與基於其物之所有權或基於其權利對於第三人之請求權。"
+        },
+        {
+          "id": "tw.civil.code.art218-1.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "第二百六十四條之規定，於前項情形準用之。"
+        }
+      ]
+    }
+  ]
+}

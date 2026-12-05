@@ -1,0 +1,3847 @@
+{
+  "statutes": [
+    {
+      "id": "tw.civil.code.art184",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.tort",
+      "articleLabel": "第184條",
+      "number": 184,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=184",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art184.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "因故意或過失，不法侵害他人之權利者，負損害賠償責任。故意以背於善良風俗之方法，加損害於他人者亦同。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art184.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "違反保護他人之法律，致生損害於他人者，負賠償責任。但能證明其行為無過失者，不在此限。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art185",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.tort",
+      "articleLabel": "第185條",
+      "number": 185,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=185",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art185.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "數人共同不法侵害他人之權利者，連帶負損害賠償責任。不能知其中孰為加害人者亦同。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art185.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "造意人及幫助人，視為共同行為人。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art186",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.tort",
+      "articleLabel": "第186條",
+      "number": 186,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=186",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art186.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "公務員因故意違背對於第三人應執行之職務，致第三人受損害者，負賠償責任。其因過失者，以被害人不能依他項方法受賠償時為限，負其責任。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art186.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "前項情形，如被害人得依法律上之救濟方法，除去其損害，而因故意或過失不為之者，公務員不負賠償責任。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art187",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.tort",
+      "articleLabel": "第187條",
+      "number": 187,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=187",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art187.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "無行為能力人或限制行為能力人，不法侵害他人之權利者，以行為時有識別能力為限，與其法定代理人連帶負損害賠償責任。行為時無識別能力者，由其法定代理人負損害賠償責任。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art187.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "前項情形，法定代理人如其監督並未疏懈，或縱加以相當之監督，而仍不免發生損害者，不負賠償責任。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art187.p3",
+          "paragraph": 3,
+          "kind": "statute-transcription",
+          "text": "如不能依前二項規定受損害賠償時，法院因被害人之聲請，得斟酌行為人及其法定代理人與被害人之經濟狀況，令行為人或其法定代理人為全部或一部之損害賠償。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art187.p4",
+          "paragraph": 4,
+          "kind": "statute-transcription",
+          "text": "前項規定，於其他之人，在無意識或精神錯亂中所為之行為致第三人受損害時，準用之。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art188",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.tort",
+      "articleLabel": "第188條",
+      "number": 188,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=188",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art188.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "受僱人因執行職務，不法侵害他人之權利者，由僱用人與行為人連帶負損害賠償責任。但選任受僱人及監督其職務之執行，已盡相當之注意或縱加以相當之注意而仍不免發生損害者，僱用人不負賠償責任。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art188.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "如被害人依前項但書之規定，不能受損害賠償時，法院因其聲請，得斟酌僱用人與被害人之經濟狀況，令僱用人為全部或一部之損害賠償。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art188.p3",
+          "paragraph": 3,
+          "kind": "statute-transcription",
+          "text": "僱用人賠償損害時，對於為侵權行為之受僱人，有求償權。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art189",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.tort",
+      "articleLabel": "第189條",
+      "number": 189,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=189",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art189.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "承攬人因執行承攬事項，不法侵害他人之權利者，定作人不負損害賠償責任。但定作人於定作或指示有過失者，不在此限。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art190",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.tort",
+      "articleLabel": "第190條",
+      "number": 190,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=190",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art190.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "動物加損害於他人者，由其占有人負損害賠償責任。但依動物之種類及性質已為相當注意之管束，或縱為相當注意之管束而仍不免發生損害者，不在此限。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art190.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "動物係由第三人或他動物之挑動，致加損害於他人者，其占有人對於該第三人或該他動物之占有人，有求償權。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art191",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.tort",
+      "articleLabel": "第191條",
+      "number": 191,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=191",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art191.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "土地上之建築物或其他工作物所致他人權利之損害，由工作物之所有人負賠償責任。但其對於設置或保管並無欠缺，或損害非因設置或保管有欠缺，或於防止損害之發生，已盡相當之注意者，不在此限。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art191.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "前項損害之發生，如別有應負責任之人時，賠償損害之所有人，對於該應負責者，有求償權。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art191-1",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.tort",
+      "articleLabel": "第191條之1",
+      "number": 191,
+      "suffix": "1",
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=191-1",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art191-1.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "商品製造人因其商品之通常使用或消費所致他人之損害，負賠償責任。但其對於商品之生產、製造或加工、設計並無欠缺或其損害非因該項欠缺所致或於防止損害之發生，已盡相當之注意者，不在此限。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art191-1.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "前項所稱商品製造人，謂商品之生產、製造、加工業者。其在商品上附加標章或其他文字、符號，足以表彰係其自己所生產、製造、加工者，視為商品製造人。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art191-1.p3",
+          "paragraph": 3,
+          "kind": "statute-transcription",
+          "text": "商品之生產、製造或加工、設計，與其說明書或廣告內容不符者，視為有欠缺。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art191-1.p4",
+          "paragraph": 4,
+          "kind": "statute-transcription",
+          "text": "商品輸入業者，應與商品製造人負同一之責任。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art191-2",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.tort",
+      "articleLabel": "第191條之2",
+      "number": 191,
+      "suffix": "2",
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=191-2",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art191-2.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "汽車、機車或其他非依軌道行駛之動力車輛，在使用中加損害於他人者，駕駛人應賠償因此所生之損害。但於防止損害之發生，已盡相當之注意者，不在此限。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art191-3",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.tort",
+      "articleLabel": "第191條之3",
+      "number": 191,
+      "suffix": "3",
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=191-3",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art191-3.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "經營一定事業或從事其他工作或活動之人，其工作或活動之性質或其使用之工具或方法有生損害於他人之危險者，對他人之損害應負賠償責任。但損害非由於其工作或活動或其使用之工具或方法所致，或於防止損害之發生已盡相當之注意者，不在此限。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art192",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.tort",
+      "articleLabel": "第192條",
+      "number": 192,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=192",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art192.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "不法侵害他人致死者，對於支出醫療及增加生活上需要之費用或殯葬費之人，亦應負損害賠償責任。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art192.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "被害人對於第三人負有法定扶養義務者，加害人對於該第三人亦應負損害賠償責任。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art192.p3",
+          "paragraph": 3,
+          "kind": "statute-transcription",
+          "text": "第一百九十三條第二項之規定，於前項損害賠償適用之。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art193",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.tort",
+      "articleLabel": "第193條",
+      "number": 193,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=193",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art193.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "不法侵害他人之身體或健康者，對於被害人因此喪失或減少勞動能力或增加生活上之需要時，應負損害賠償責任。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art193.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "前項損害賠償，法院得因當事人之聲請，定為支付定期金。但須命加害人提出擔保。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art194",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.tort",
+      "articleLabel": "第194條",
+      "number": 194,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=194",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art194.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "不法侵害他人致死者，被害人之父、母、子、女及配偶，雖非財產上之損害，亦得請求賠償相當之金額。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art195",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.tort",
+      "articleLabel": "第195條",
+      "number": 195,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=195",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art195.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "不法侵害他人之身體、健康、名譽、自由、信用、隱私、貞操，或不法侵害其他人格法益而情節重大者，被害人雖非財產上之損害，亦得請求賠償相當之金額。其名譽被侵害者，並得請求回復名譽之適當處分。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art195.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "前項請求權，不得讓與或繼承。但以金額賠償之請求權已依契約承諾，或已起訴者，不在此限。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art195.p3",
+          "paragraph": 3,
+          "kind": "statute-transcription",
+          "text": "前二項規定，於不法侵害他人基於父、母、子、女或配偶關係之身分法益而情節重大者，準用之。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art196",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.tort",
+      "articleLabel": "第196條",
+      "number": 196,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=196",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art196.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "不法毀損他人之物者，被害人得請求賠償其物因毀損所減少之價額。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art197",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.tort",
+      "articleLabel": "第197條",
+      "number": 197,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=197",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art197.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "因侵權行為所生之損害賠償請求權，自請求權人知有損害及賠償義務人時起，二年間不行使而消滅，自有侵權行為時起，逾十年者亦同。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art197.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "損害賠償之義務人，因侵權行為受利益，致被害人受損害者，於前項時效完成後，仍應依關於不當得利之規定，返還其所受之利益於被害人。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art198",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.tort",
+      "articleLabel": "第198條",
+      "number": 198,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=198",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art198.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "因侵權行為對於被害人取得債權者，被害人對該債權之廢止請求權，雖因時效而消滅，仍得拒絕履行。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art213",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.damages",
+      "articleLabel": "第213條",
+      "number": 213,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=213",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art213.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "負損害賠償責任者，除法律另有規定或契約另有訂定外，應回復他方損害發生前之原狀。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art213.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "因回復原狀而應給付金錢者，自損害發生時起，加給利息。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art213.p3",
+          "paragraph": 3,
+          "kind": "statute-transcription",
+          "text": "第一項情形，債權人得請求支付回復原狀所必要之費用，以代回復原狀。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art214",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.damages",
+      "articleLabel": "第214條",
+      "number": 214,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=214",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art214.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "應回復原狀者，如經債權人定相當期限催告後，逾期不為回復時，債權人得請求以金錢賠償其損害。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art215",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.damages",
+      "articleLabel": "第215條",
+      "number": 215,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=215",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art215.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "不能回復原狀或回復顯有重大困難者，應以金錢賠償其損害。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art216",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.damages",
+      "articleLabel": "第216條",
+      "number": 216,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=216",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art216.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "損害賠償，除法律另有規定或契約另有訂定外，應以填補債權人所受損害及所失利益為限。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art216.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "依通常情形，或依已定之計劃、設備或其他特別情事，可得預期之利益，視為所失利益。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art216-1",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.damages",
+      "articleLabel": "第216條之1",
+      "number": 216,
+      "suffix": "1",
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=216-1",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art216-1.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "基於同一原因事實受有損害並受有利益者，其請求之賠償金額，應扣除所受之利益。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art217",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.damages",
+      "articleLabel": "第217條",
+      "number": 217,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=217",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art217.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "損害之發生或擴大，被害人與有過失者，法院得減輕賠償金額，或免除之。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art217.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "重大之損害原因，為債務人所不及知，而被害人不預促其注意或怠於避免或減少損害者，為與有過失。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art217.p3",
+          "paragraph": 3,
+          "kind": "statute-transcription",
+          "text": "前二項之規定，於被害人之代理人或使用人與有過失者，準用之。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art218",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.damages",
+      "articleLabel": "第218條",
+      "number": 218,
+      "suffix": null,
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=218",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art218.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "損害非因故意或重大過失所致者，如其賠償致賠償義務人之生計有重大影響時，法院得減輕其賠償金額。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art218-1",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.damages",
+      "articleLabel": "第218條之1",
+      "number": 218,
+      "suffix": "1",
+      "title": "條文文字記憶",
+      "version": "user-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=218-1",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art218-1.p1",
+          "paragraph": 1,
+          "kind": "statute-transcription",
+          "text": "關於物或權利之喪失或損害，負賠償責任之人，得向損害賠償請求權人，請求讓與基於其物之所有權或基於其權利對於第三人之請求權。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        },
+        {
+          "id": "tw.civil.code.art218-1.p2",
+          "paragraph": 2,
+          "kind": "statute-transcription",
+          "text": "第二百六十四條之規定，於前項情形準用之。",
+          "item": null,
+          "subitem": null,
+          "segment": "whole"
+        }
+      ],
+      "references": []
+    }
+  ],
+  "knowledgePoints": [
+    {
+      "id": "kp.civil.184.p1.text",
+      "statuteId": "tw.civil.code.art184",
+      "nodeId": "tw.civil.code.art184.p1",
+      "chapterId": "tw.civil.tort",
+      "title": "第184條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「過失」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.184.p2.text",
+      "statuteId": "tw.civil.code.art184",
+      "nodeId": "tw.civil.code.art184.p2",
+      "chapterId": "tw.civil.tort",
+      "title": "第184條第2項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「無過失」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.185.p1.text",
+      "statuteId": "tw.civil.code.art185",
+      "nodeId": "tw.civil.code.art185.p1",
+      "chapterId": "tw.civil.tort",
+      "title": "第185條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「連帶」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.185.p2.text",
+      "statuteId": "tw.civil.code.art185",
+      "nodeId": "tw.civil.code.art185.p2",
+      "chapterId": "tw.civil.tort",
+      "title": "第185條第2項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「幫助人」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.186.p1.text",
+      "statuteId": "tw.civil.code.art186",
+      "nodeId": "tw.civil.code.art186.p1",
+      "chapterId": "tw.civil.tort",
+      "title": "第186條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「故意」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.186.p2.text",
+      "statuteId": "tw.civil.code.art186",
+      "nodeId": "tw.civil.code.art186.p2",
+      "chapterId": "tw.civil.tort",
+      "title": "第186條第2項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「救濟方法」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.187.p1.text",
+      "statuteId": "tw.civil.code.art187",
+      "nodeId": "tw.civil.code.art187.p1",
+      "chapterId": "tw.civil.tort",
+      "title": "第187條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「識別能力」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.187.p2.text",
+      "statuteId": "tw.civil.code.art187",
+      "nodeId": "tw.civil.code.art187.p2",
+      "chapterId": "tw.civil.tort",
+      "title": "第187條第2項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「監督」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.187.p3.text",
+      "statuteId": "tw.civil.code.art187",
+      "nodeId": "tw.civil.code.art187.p3",
+      "chapterId": "tw.civil.tort",
+      "title": "第187條第3項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「經濟狀況」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.187.p4.text",
+      "statuteId": "tw.civil.code.art187",
+      "nodeId": "tw.civil.code.art187.p4",
+      "chapterId": "tw.civil.tort",
+      "title": "第187條第4項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「精神錯亂」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.188.p1.text",
+      "statuteId": "tw.civil.code.art188",
+      "nodeId": "tw.civil.code.art188.p1",
+      "chapterId": "tw.civil.tort",
+      "title": "第188條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「執行職務」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.188.p2.text",
+      "statuteId": "tw.civil.code.art188",
+      "nodeId": "tw.civil.code.art188.p2",
+      "chapterId": "tw.civil.tort",
+      "title": "第188條第2項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「經濟狀況」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.188.p3.text",
+      "statuteId": "tw.civil.code.art188",
+      "nodeId": "tw.civil.code.art188.p3",
+      "chapterId": "tw.civil.tort",
+      "title": "第188條第3項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「求償權」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.189.p1.text",
+      "statuteId": "tw.civil.code.art189",
+      "nodeId": "tw.civil.code.art189.p1",
+      "chapterId": "tw.civil.tort",
+      "title": "第189條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「指示」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.190.p1.text",
+      "statuteId": "tw.civil.code.art190",
+      "nodeId": "tw.civil.code.art190.p1",
+      "chapterId": "tw.civil.tort",
+      "title": "第190條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「占有人」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.190.p2.text",
+      "statuteId": "tw.civil.code.art190",
+      "nodeId": "tw.civil.code.art190.p2",
+      "chapterId": "tw.civil.tort",
+      "title": "第190條第2項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「求償權」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.191.p1.text",
+      "statuteId": "tw.civil.code.art191",
+      "nodeId": "tw.civil.code.art191.p1",
+      "chapterId": "tw.civil.tort",
+      "title": "第191條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「所有人」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.191.p2.text",
+      "statuteId": "tw.civil.code.art191",
+      "nodeId": "tw.civil.code.art191.p2",
+      "chapterId": "tw.civil.tort",
+      "title": "第191條第2項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「求償權」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.191-1.p1.text",
+      "statuteId": "tw.civil.code.art191-1",
+      "nodeId": "tw.civil.code.art191-1.p1",
+      "chapterId": "tw.civil.tort",
+      "title": "第191條之1第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「通常使用或消費」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.191-1.p2.text",
+      "statuteId": "tw.civil.code.art191-1",
+      "nodeId": "tw.civil.code.art191-1.p2",
+      "chapterId": "tw.civil.tort",
+      "title": "第191條之1第2項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「商品製造人」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.191-1.p3.text",
+      "statuteId": "tw.civil.code.art191-1",
+      "nodeId": "tw.civil.code.art191-1.p3",
+      "chapterId": "tw.civil.tort",
+      "title": "第191條之1第3項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「說明書或廣告」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.191-1.p4.text",
+      "statuteId": "tw.civil.code.art191-1",
+      "nodeId": "tw.civil.code.art191-1.p4",
+      "chapterId": "tw.civil.tort",
+      "title": "第191條之1第4項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「商品輸入業者」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.191-2.p1.text",
+      "statuteId": "tw.civil.code.art191-2",
+      "nodeId": "tw.civil.code.art191-2.p1",
+      "chapterId": "tw.civil.tort",
+      "title": "第191條之2第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「駕駛人」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.191-3.p1.text",
+      "statuteId": "tw.civil.code.art191-3",
+      "nodeId": "tw.civil.code.art191-3.p1",
+      "chapterId": "tw.civil.tort",
+      "title": "第191條之3第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「危險」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.192.p1.text",
+      "statuteId": "tw.civil.code.art192",
+      "nodeId": "tw.civil.code.art192.p1",
+      "chapterId": "tw.civil.tort",
+      "title": "第192條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「殯葬費」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.192.p2.text",
+      "statuteId": "tw.civil.code.art192",
+      "nodeId": "tw.civil.code.art192.p2",
+      "chapterId": "tw.civil.tort",
+      "title": "第192條第2項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「法定扶養義務」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.192.p3.text",
+      "statuteId": "tw.civil.code.art192",
+      "nodeId": "tw.civil.code.art192.p3",
+      "chapterId": "tw.civil.tort",
+      "title": "第192條第3項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「第一百九十三條第二項」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.193.p1.text",
+      "statuteId": "tw.civil.code.art193",
+      "nodeId": "tw.civil.code.art193.p1",
+      "chapterId": "tw.civil.tort",
+      "title": "第193條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「勞動能力」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.193.p2.text",
+      "statuteId": "tw.civil.code.art193",
+      "nodeId": "tw.civil.code.art193.p2",
+      "chapterId": "tw.civil.tort",
+      "title": "第193條第2項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「擔保」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.194.p1.text",
+      "statuteId": "tw.civil.code.art194",
+      "nodeId": "tw.civil.code.art194.p1",
+      "chapterId": "tw.civil.tort",
+      "title": "第194條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「配偶」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.195.p1.text",
+      "statuteId": "tw.civil.code.art195",
+      "nodeId": "tw.civil.code.art195.p1",
+      "chapterId": "tw.civil.tort",
+      "title": "第195條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「情節重大」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.195.p2.text",
+      "statuteId": "tw.civil.code.art195",
+      "nodeId": "tw.civil.code.art195.p2",
+      "chapterId": "tw.civil.tort",
+      "title": "第195條第2項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「已起訴」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.195.p3.text",
+      "statuteId": "tw.civil.code.art195",
+      "nodeId": "tw.civil.code.art195.p3",
+      "chapterId": "tw.civil.tort",
+      "title": "第195條第3項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「身分法益」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.196.p1.text",
+      "statuteId": "tw.civil.code.art196",
+      "nodeId": "tw.civil.code.art196.p1",
+      "chapterId": "tw.civil.tort",
+      "title": "第196條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「價額」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.197.p1.text",
+      "statuteId": "tw.civil.code.art197",
+      "nodeId": "tw.civil.code.art197.p1",
+      "chapterId": "tw.civil.tort",
+      "title": "第197條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「二年」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.197.p2.text",
+      "statuteId": "tw.civil.code.art197",
+      "nodeId": "tw.civil.code.art197.p2",
+      "chapterId": "tw.civil.tort",
+      "title": "第197條第2項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「不當得利」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.198.p1.text",
+      "statuteId": "tw.civil.code.art198",
+      "nodeId": "tw.civil.code.art198.p1",
+      "chapterId": "tw.civil.tort",
+      "title": "第198條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「拒絕履行」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.213.p1.text",
+      "statuteId": "tw.civil.code.art213",
+      "nodeId": "tw.civil.code.art213.p1",
+      "chapterId": "tw.civil.damages",
+      "title": "第213條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「原狀」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.213.p2.text",
+      "statuteId": "tw.civil.code.art213",
+      "nodeId": "tw.civil.code.art213.p2",
+      "chapterId": "tw.civil.damages",
+      "title": "第213條第2項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「利息」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.213.p3.text",
+      "statuteId": "tw.civil.code.art213",
+      "nodeId": "tw.civil.code.art213.p3",
+      "chapterId": "tw.civil.damages",
+      "title": "第213條第3項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「必要之費用」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.214.p1.text",
+      "statuteId": "tw.civil.code.art214",
+      "nodeId": "tw.civil.code.art214.p1",
+      "chapterId": "tw.civil.damages",
+      "title": "第214條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「催告」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.215.p1.text",
+      "statuteId": "tw.civil.code.art215",
+      "nodeId": "tw.civil.code.art215.p1",
+      "chapterId": "tw.civil.damages",
+      "title": "第215條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「重大困難」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.216.p1.text",
+      "statuteId": "tw.civil.code.art216",
+      "nodeId": "tw.civil.code.art216.p1",
+      "chapterId": "tw.civil.damages",
+      "title": "第216條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「所失利益」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.216.p2.text",
+      "statuteId": "tw.civil.code.art216",
+      "nodeId": "tw.civil.code.art216.p2",
+      "chapterId": "tw.civil.damages",
+      "title": "第216條第2項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「可得預期」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.216-1.p1.text",
+      "statuteId": "tw.civil.code.art216-1",
+      "nodeId": "tw.civil.code.art216-1.p1",
+      "chapterId": "tw.civil.damages",
+      "title": "第216條之1第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「扣除」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.217.p1.text",
+      "statuteId": "tw.civil.code.art217",
+      "nodeId": "tw.civil.code.art217.p1",
+      "chapterId": "tw.civil.damages",
+      "title": "第217條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「與有過失」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.217.p2.text",
+      "statuteId": "tw.civil.code.art217",
+      "nodeId": "tw.civil.code.art217.p2",
+      "chapterId": "tw.civil.damages",
+      "title": "第217條第2項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「預促其注意」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.217.p3.text",
+      "statuteId": "tw.civil.code.art217",
+      "nodeId": "tw.civil.code.art217.p3",
+      "chapterId": "tw.civil.damages",
+      "title": "第217條第3項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「使用人」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.218.p1.text",
+      "statuteId": "tw.civil.code.art218",
+      "nodeId": "tw.civil.code.art218.p1",
+      "chapterId": "tw.civil.damages",
+      "title": "第218條第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「生計」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.218-1.p1.text",
+      "statuteId": "tw.civil.code.art218-1",
+      "nodeId": "tw.civil.code.art218-1.p1",
+      "chapterId": "tw.civil.damages",
+      "title": "第218條之1第1項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「讓與」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.218-1.p2.text",
+      "statuteId": "tw.civil.code.art218-1",
+      "nodeId": "tw.civil.code.art218-1.p2",
+      "chapterId": "tw.civil.damages",
+      "title": "第218條之1第2項文字",
+      "kind": "teaching-summary",
+      "summary": "依提供正文提取「第二百六十四條」；僅測條文文字，不推論個案責任。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    }
+  ],
+  "questions": [
+    {
+      "id": "q.civil.184.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.184.p1.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=184",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第184條第1項，補齊原文。",
+      "explanation": "提供正文：因故意或過失，不法侵害他人之權利者，負損害賠償責任。故意以背於善良風俗之方法，加損害於他人者亦同。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "因故意或",
+        "，不法侵害他人之權利者，負損害賠償責任。故意以背於善良風俗之方法，加損害於他人者亦同。"
+      ],
+      "choices": [
+        "過失",
+        "連帶",
+        "故意"
+      ],
+      "acceptedAnswers": [
+        [
+          "過失"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.184.p2.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.184.p2.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=184",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第184條第2項，補齊原文。",
+      "explanation": "提供正文：違反保護他人之法律，致生損害於他人者，負賠償責任。但能證明其行為無過失者，不在此限。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "違反保護他人之法律，致生損害於他人者，負賠償責任。但能證明其行為",
+        "者，不在此限。"
+      ],
+      "choices": [
+        "幫助人",
+        "求償權",
+        "無過失"
+      ],
+      "acceptedAnswers": [
+        [
+          "無過失"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.185.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.185.p1.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=185",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第185條第1項，補齊原文。",
+      "explanation": "提供正文：數人共同不法侵害他人之權利者，連帶負損害賠償責任。不能知其中孰為加害人者亦同。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "數人共同不法侵害他人之權利者，",
+        "負損害賠償責任。不能知其中孰為加害人者亦同。"
+      ],
+      "choices": [
+        "故意",
+        "連帶",
+        "過失"
+      ],
+      "acceptedAnswers": [
+        [
+          "連帶"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.185.p2.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.185.p2.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=185",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第185條第2項，補齊原文。",
+      "explanation": "提供正文：造意人及幫助人，視為共同行為人。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "造意人及",
+        "，視為共同行為人。"
+      ],
+      "choices": [
+        "幫助人",
+        "無過失",
+        "求償權"
+      ],
+      "acceptedAnswers": [
+        [
+          "幫助人"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.186.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.186.p1.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=186",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第186條第1項，補齊原文。",
+      "explanation": "提供正文：公務員因故意違背對於第三人應執行之職務，致第三人受損害者，負賠償責任。其因過失者，以被害人不能依他項方法受賠償時為限，負其責任。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "公務員因",
+        "違背對於第三人應執行之職務，致第三人受損害者，負賠償責任。其因過失者，以被害人不能依他項方法受賠償時為限，負其責任。"
+      ],
+      "choices": [
+        "過失",
+        "連帶",
+        "故意"
+      ],
+      "acceptedAnswers": [
+        [
+          "故意"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.186.p2.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.186.p2.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=186",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第186條第2項，補齊原文。",
+      "explanation": "提供正文：前項情形，如被害人得依法律上之救濟方法，除去其損害，而因故意或過失不為之者，公務員不負賠償責任。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "前項情形，如被害人得依法律上之",
+        "，除去其損害，而因故意或過失不為之者，公務員不負賠償責任。"
+      ],
+      "choices": [
+        "經濟狀況",
+        "救濟方法",
+        "識別能力"
+      ],
+      "acceptedAnswers": [
+        [
+          "救濟方法"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.187.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.187.p1.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=187",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第187條第1項，補齊原文。",
+      "explanation": "提供正文：無行為能力人或限制行為能力人，不法侵害他人之權利者，以行為時有識別能力為限，與其法定代理人連帶負損害賠償責任。行為時無識別能力者，由其法定代理人負損害賠償責任。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "無行為能力人或限制行為能力人，不法侵害他人之權利者，以行為時有",
+        "為限，與其法定代理人連帶負損害賠償責任。行為時無識別能力者，由其法定代理人負損害賠償責任。"
+      ],
+      "choices": [
+        "識別能力",
+        "救濟方法",
+        "經濟狀況"
+      ],
+      "acceptedAnswers": [
+        [
+          "識別能力"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.187.p2.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.187.p2.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=187",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第187條第2項，補齊原文。",
+      "explanation": "提供正文：前項情形，法定代理人如其監督並未疏懈，或縱加以相當之監督，而仍不免發生損害者，不負賠償責任。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "前項情形，法定代理人如其",
+        "並未疏懈，或縱加以相當之監督，而仍不免發生損害者，不負賠償責任。"
+      ],
+      "choices": [
+        "過失",
+        "連帶",
+        "監督"
+      ],
+      "acceptedAnswers": [
+        [
+          "監督"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.187.p3.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.187.p3.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=187",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第187條第3項，補齊原文。",
+      "explanation": "提供正文：如不能依前二項規定受損害賠償時，法院因被害人之聲請，得斟酌行為人及其法定代理人與被害人之經濟狀況，令行為人或其法定代理人為全部或一部之損害賠償。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "如不能依前二項規定受損害賠償時，法院因被害人之聲請，得斟酌行為人及其法定代理人與被害人之",
+        "，令行為人或其法定代理人為全部或一部之損害賠償。"
+      ],
+      "choices": [
+        "識別能力",
+        "經濟狀況",
+        "救濟方法"
+      ],
+      "acceptedAnswers": [
+        [
+          "經濟狀況"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.187.p4.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.187.p4.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=187",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第187條第4項，補齊原文。",
+      "explanation": "提供正文：前項規定，於其他之人，在無意識或精神錯亂中所為之行為致第三人受損害時，準用之。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "前項規定，於其他之人，在無意識或",
+        "中所為之行為致第三人受損害時，準用之。"
+      ],
+      "choices": [
+        "精神錯亂",
+        "救濟方法",
+        "識別能力"
+      ],
+      "acceptedAnswers": [
+        [
+          "精神錯亂"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.188.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.188.p1.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=188",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第188條第1項，補齊原文。",
+      "explanation": "提供正文：受僱人因執行職務，不法侵害他人之權利者，由僱用人與行為人連帶負損害賠償責任。但選任受僱人及監督其職務之執行，已盡相當之注意或縱加以相當之注意而仍不免發生損害者，僱用人不負賠償責任。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "受僱人因",
+        "，不法侵害他人之權利者，由僱用人與行為人連帶負損害賠償責任。但選任受僱人及監督其職務之執行，已盡相當之注意或縱加以相當之注意而仍不免發生損害者，僱用人不負賠償責任。"
+      ],
+      "choices": [
+        "救濟方法",
+        "識別能力",
+        "執行職務"
+      ],
+      "acceptedAnswers": [
+        [
+          "執行職務"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.188.p2.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.188.p2.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=188",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第188條第2項，補齊原文。",
+      "explanation": "提供正文：如被害人依前項但書之規定，不能受損害賠償時，法院因其聲請，得斟酌僱用人與被害人之經濟狀況，令僱用人為全部或一部之損害賠償。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "如被害人依前項但書之規定，不能受損害賠償時，法院因其聲請，得斟酌僱用人與被害人之",
+        "，令僱用人為全部或一部之損害賠償。"
+      ],
+      "choices": [
+        "識別能力",
+        "經濟狀況",
+        "救濟方法"
+      ],
+      "acceptedAnswers": [
+        [
+          "經濟狀況"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.188.p3.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.188.p3.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=188",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第188條第3項，補齊原文。",
+      "explanation": "提供正文：僱用人賠償損害時，對於為侵權行為之受僱人，有求償權。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "僱用人賠償損害時，對於為侵權行為之受僱人，有",
+        "。"
+      ],
+      "choices": [
+        "求償權",
+        "無過失",
+        "幫助人"
+      ],
+      "acceptedAnswers": [
+        [
+          "求償權"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.189.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.189.p1.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=189",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第189條第1項，補齊原文。",
+      "explanation": "提供正文：承攬人因執行承攬事項，不法侵害他人之權利者，定作人不負損害賠償責任。但定作人於定作或指示有過失者，不在此限。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "承攬人因執行承攬事項，不法侵害他人之權利者，定作人不負損害賠償責任。但定作人於定作或",
+        "有過失者，不在此限。"
+      ],
+      "choices": [
+        "過失",
+        "連帶",
+        "指示"
+      ],
+      "acceptedAnswers": [
+        [
+          "指示"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.190.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.190.p1.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=190",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第190條第1項，補齊原文。",
+      "explanation": "提供正文：動物加損害於他人者，由其占有人負損害賠償責任。但依動物之種類及性質已為相當注意之管束，或縱為相當注意之管束而仍不免發生損害者，不在此限。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "動物加損害於他人者，由其",
+        "負損害賠償責任。但依動物之種類及性質已為相當注意之管束，或縱為相當注意之管束而仍不免發生損害者，不在此限。"
+      ],
+      "choices": [
+        "幫助人",
+        "占有人",
+        "無過失"
+      ],
+      "acceptedAnswers": [
+        [
+          "占有人"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.190.p2.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.190.p2.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=190",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第190條第2項，補齊原文。",
+      "explanation": "提供正文：動物係由第三人或他動物之挑動，致加損害於他人者，其占有人對於該第三人或該他動物之占有人，有求償權。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "動物係由第三人或他動物之挑動，致加損害於他人者，其占有人對於該第三人或該他動物之占有人，有",
+        "。"
+      ],
+      "choices": [
+        "求償權",
+        "無過失",
+        "幫助人"
+      ],
+      "acceptedAnswers": [
+        [
+          "求償權"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.191.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.191.p1.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=191",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第191條第1項，補齊原文。",
+      "explanation": "提供正文：土地上之建築物或其他工作物所致他人權利之損害，由工作物之所有人負賠償責任。但其對於設置或保管並無欠缺，或損害非因設置或保管有欠缺，或於防止損害之發生，已盡相當之注意者，不在此限。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "土地上之建築物或其他工作物所致他人權利之損害，由工作物之",
+        "負賠償責任。但其對於設置或保管並無欠缺，或損害非因設置或保管有欠缺，或於防止損害之發生，已盡相當之注意者，不在此限。"
+      ],
+      "choices": [
+        "無過失",
+        "幫助人",
+        "所有人"
+      ],
+      "acceptedAnswers": [
+        [
+          "所有人"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.191.p2.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.191.p2.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=191",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第191條第2項，補齊原文。",
+      "explanation": "提供正文：前項損害之發生，如別有應負責任之人時，賠償損害之所有人，對於該應負責者，有求償權。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "前項損害之發生，如別有應負責任之人時，賠償損害之所有人，對於該應負責者，有",
+        "。"
+      ],
+      "choices": [
+        "幫助人",
+        "求償權",
+        "無過失"
+      ],
+      "acceptedAnswers": [
+        [
+          "求償權"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.191-1.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.191-1.p1.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=191-1",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第191條之1第1項，補齊原文。",
+      "explanation": "提供正文：商品製造人因其商品之通常使用或消費所致他人之損害，負賠償責任。但其對於商品之生產、製造或加工、設計並無欠缺或其損害非因該項欠缺所致或於防止損害之發生，已盡相當之注意者，不在此限。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "商品製造人因其商品之",
+        "所致他人之損害，負賠償責任。但其對於商品之生產、製造或加工、設計並無欠缺或其損害非因該項欠缺所致或於防止損害之發生，已盡相當之注意者，不在此限。"
+      ],
+      "choices": [
+        "通常使用或消費",
+        "第二百六十四條",
+        "說明書或廣告"
+      ],
+      "acceptedAnswers": [
+        [
+          "通常使用或消費"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.191-1.p2.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.191-1.p2.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=191-1",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第191條之1第2項，補齊原文。",
+      "explanation": "提供正文：前項所稱商品製造人，謂商品之生產、製造、加工業者。其在商品上附加標章或其他文字、符號，足以表彰係其自己所生產、製造、加工者，視為商品製造人。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "前項所稱",
+        "，謂商品之生產、製造、加工業者。其在商品上附加標章或其他文字、符號，足以表彰係其自己所生產、製造、加工者，視為商品製造人。"
+      ],
+      "choices": [
+        "必要之費用",
+        "預促其注意",
+        "商品製造人"
+      ],
+      "acceptedAnswers": [
+        [
+          "商品製造人"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.191-1.p3.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.191-1.p3.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=191-1",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第191條之1第3項，補齊原文。",
+      "explanation": "提供正文：商品之生產、製造或加工、設計，與其說明書或廣告內容不符者，視為有欠缺。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "商品之生產、製造或加工、設計，與其",
+        "內容不符者，視為有欠缺。"
+      ],
+      "choices": [
+        "法定扶養義務",
+        "說明書或廣告",
+        "商品輸入業者"
+      ],
+      "acceptedAnswers": [
+        [
+          "說明書或廣告"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.191-1.p4.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.191-1.p4.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=191-1",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第191條之1第4項，補齊原文。",
+      "explanation": "提供正文：商品輸入業者，應與商品製造人負同一之責任。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "",
+        "，應與商品製造人負同一之責任。"
+      ],
+      "choices": [
+        "商品輸入業者",
+        "說明書或廣告",
+        "法定扶養義務"
+      ],
+      "acceptedAnswers": [
+        [
+          "商品輸入業者"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.191-2.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.191-2.p1.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=191-2",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第191條之2第1項，補齊原文。",
+      "explanation": "提供正文：汽車、機車或其他非依軌道行駛之動力車輛，在使用中加損害於他人者，駕駛人應賠償因此所生之損害。但於防止損害之發生，已盡相當之注意者，不在此限。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "汽車、機車或其他非依軌道行駛之動力車輛，在使用中加損害於他人者，",
+        "應賠償因此所生之損害。但於防止損害之發生，已盡相當之注意者，不在此限。"
+      ],
+      "choices": [
+        "無過失",
+        "幫助人",
+        "駕駛人"
+      ],
+      "acceptedAnswers": [
+        [
+          "駕駛人"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.191-3.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.191-3.p1.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=191-3",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第191條之3第1項，補齊原文。",
+      "explanation": "提供正文：經營一定事業或從事其他工作或活動之人，其工作或活動之性質或其使用之工具或方法有生損害於他人之危險者，對他人之損害應負賠償責任。但損害非由於其工作或活動或其使用之工具或方法所致，或於防止損害之發生已盡相當之注意者，不在此限。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "經營一定事業或從事其他工作或活動之人，其工作或活動之性質或其使用之工具或方法有生損害於他人之",
+        "者，對他人之損害應負賠償責任。但損害非由於其工作或活動或其使用之工具或方法所致，或於防止損害之發生已盡相當之注意者，不在此限。"
+      ],
+      "choices": [
+        "連帶",
+        "危險",
+        "過失"
+      ],
+      "acceptedAnswers": [
+        [
+          "危險"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.192.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.192.p1.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=192",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第192條第1項，補齊原文。",
+      "explanation": "提供正文：不法侵害他人致死者，對於支出醫療及增加生活上需要之費用或殯葬費之人，亦應負損害賠償責任。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "不法侵害他人致死者，對於支出醫療及增加生活上需要之費用或",
+        "之人，亦應負損害賠償責任。"
+      ],
+      "choices": [
+        "殯葬費",
+        "無過失",
+        "幫助人"
+      ],
+      "acceptedAnswers": [
+        [
+          "殯葬費"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.192.p2.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.192.p2.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=192",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第192條第2項，補齊原文。",
+      "explanation": "提供正文：被害人對於第三人負有法定扶養義務者，加害人對於該第三人亦應負損害賠償責任。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "被害人對於第三人負有",
+        "者，加害人對於該第三人亦應負損害賠償責任。"
+      ],
+      "choices": [
+        "說明書或廣告",
+        "商品輸入業者",
+        "法定扶養義務"
+      ],
+      "acceptedAnswers": [
+        [
+          "法定扶養義務"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.192.p3.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.192.p3.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=192",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第192條第3項，補齊原文。",
+      "explanation": "提供正文：第一百九十三條第二項之規定，於前項損害賠償適用之。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "",
+        "之規定，於前項損害賠償適用之。"
+      ],
+      "choices": [
+        "第二百六十四條",
+        "第一百九十三條第二項",
+        "通常使用或消費"
+      ],
+      "acceptedAnswers": [
+        [
+          "第一百九十三條第二項"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.193.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.193.p1.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=193",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第193條第1項，補齊原文。",
+      "explanation": "提供正文：不法侵害他人之身體或健康者，對於被害人因此喪失或減少勞動能力或增加生活上之需要時，應負損害賠償責任。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "不法侵害他人之身體或健康者，對於被害人因此喪失或減少",
+        "或增加生活上之需要時，應負損害賠償責任。"
+      ],
+      "choices": [
+        "勞動能力",
+        "救濟方法",
+        "識別能力"
+      ],
+      "acceptedAnswers": [
+        [
+          "勞動能力"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.193.p2.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.193.p2.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=193",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第193條第2項，補齊原文。",
+      "explanation": "提供正文：前項損害賠償，法院得因當事人之聲請，定為支付定期金。但須命加害人提出擔保。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "前項損害賠償，法院得因當事人之聲請，定為支付定期金。但須命加害人提出",
+        "。"
+      ],
+      "choices": [
+        "過失",
+        "連帶",
+        "擔保"
+      ],
+      "acceptedAnswers": [
+        [
+          "擔保"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.194.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.194.p1.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=194",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第194條第1項，補齊原文。",
+      "explanation": "提供正文：不法侵害他人致死者，被害人之父、母、子、女及配偶，雖非財產上之損害，亦得請求賠償相當之金額。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "不法侵害他人致死者，被害人之父、母、子、女及",
+        "，雖非財產上之損害，亦得請求賠償相當之金額。"
+      ],
+      "choices": [
+        "連帶",
+        "配偶",
+        "過失"
+      ],
+      "acceptedAnswers": [
+        [
+          "配偶"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.195.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.195.p1.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=195",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第195條第1項，補齊原文。",
+      "explanation": "提供正文：不法侵害他人之身體、健康、名譽、自由、信用、隱私、貞操，或不法侵害其他人格法益而情節重大者，被害人雖非財產上之損害，亦得請求賠償相當之金額。其名譽被侵害者，並得請求回復名譽之適當處分。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "不法侵害他人之身體、健康、名譽、自由、信用、隱私、貞操，或不法侵害其他人格法益而",
+        "者，被害人雖非財產上之損害，亦得請求賠償相當之金額。其名譽被侵害者，並得請求回復名譽之適當處分。"
+      ],
+      "choices": [
+        "情節重大",
+        "救濟方法",
+        "識別能力"
+      ],
+      "acceptedAnswers": [
+        [
+          "情節重大"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.195.p2.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.195.p2.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=195",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第195條第2項，補齊原文。",
+      "explanation": "提供正文：前項請求權，不得讓與或繼承。但以金額賠償之請求權已依契約承諾，或已起訴者，不在此限。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "前項請求權，不得讓與或繼承。但以金額賠償之請求權已依契約承諾，或",
+        "者，不在此限。"
+      ],
+      "choices": [
+        "無過失",
+        "幫助人",
+        "已起訴"
+      ],
+      "acceptedAnswers": [
+        [
+          "已起訴"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.195.p3.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.195.p3.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=195",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第195條第3項，補齊原文。",
+      "explanation": "提供正文：前二項規定，於不法侵害他人基於父、母、子、女或配偶關係之身分法益而情節重大者，準用之。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "前二項規定，於不法侵害他人基於父、母、子、女或配偶關係之",
+        "而情節重大者，準用之。"
+      ],
+      "choices": [
+        "識別能力",
+        "身分法益",
+        "救濟方法"
+      ],
+      "acceptedAnswers": [
+        [
+          "身分法益"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.196.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.196.p1.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=196",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第196條第1項，補齊原文。",
+      "explanation": "提供正文：不法毀損他人之物者，被害人得請求賠償其物因毀損所減少之價額。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "不法毀損他人之物者，被害人得請求賠償其物因毀損所減少之",
+        "。"
+      ],
+      "choices": [
+        "價額",
+        "過失",
+        "連帶"
+      ],
+      "acceptedAnswers": [
+        [
+          "價額"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.197.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.197.p1.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=197",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第197條第1項，補齊原文。",
+      "explanation": "提供正文：因侵權行為所生之損害賠償請求權，自請求權人知有損害及賠償義務人時起，二年間不行使而消滅，自有侵權行為時起，逾十年者亦同。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "因侵權行為所生之損害賠償請求權，自請求權人知有損害及賠償義務人時起，",
+        "間不行使而消滅，自有侵權行為時起，逾十年者亦同。"
+      ],
+      "choices": [
+        "過失",
+        "連帶",
+        "二年"
+      ],
+      "acceptedAnswers": [
+        [
+          "二年"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.197.p2.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.197.p2.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=197",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第197條第2項，補齊原文。",
+      "explanation": "提供正文：損害賠償之義務人，因侵權行為受利益，致被害人受損害者，於前項時效完成後，仍應依關於不當得利之規定，返還其所受之利益於被害人。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "損害賠償之義務人，因侵權行為受利益，致被害人受損害者，於前項時效完成後，仍應依關於",
+        "之規定，返還其所受之利益於被害人。"
+      ],
+      "choices": [
+        "識別能力",
+        "不當得利",
+        "救濟方法"
+      ],
+      "acceptedAnswers": [
+        [
+          "不當得利"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.198.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.198.p1.text"
+      ],
+      "chapterId": "tw.civil.tort",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=198",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第198條第1項，補齊原文。",
+      "explanation": "提供正文：因侵權行為對於被害人取得債權者，被害人對該債權之廢止請求權，雖因時效而消滅，仍得拒絕履行。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "因侵權行為對於被害人取得債權者，被害人對該債權之廢止請求權，雖因時效而消滅，仍得",
+        "。"
+      ],
+      "choices": [
+        "拒絕履行",
+        "救濟方法",
+        "識別能力"
+      ],
+      "acceptedAnswers": [
+        [
+          "拒絕履行"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.213.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.213.p1.text"
+      ],
+      "chapterId": "tw.civil.damages",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=213",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第213條第1項，補齊原文。",
+      "explanation": "提供正文：負損害賠償責任者，除法律另有規定或契約另有訂定外，應回復他方損害發生前之原狀。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "負損害賠償責任者，除法律另有規定或契約另有訂定外，應回復他方損害發生前之",
+        "。"
+      ],
+      "choices": [
+        "過失",
+        "連帶",
+        "原狀"
+      ],
+      "acceptedAnswers": [
+        [
+          "原狀"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.213.p2.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.213.p2.text"
+      ],
+      "chapterId": "tw.civil.damages",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=213",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第213條第2項，補齊原文。",
+      "explanation": "提供正文：因回復原狀而應給付金錢者，自損害發生時起，加給利息。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "因回復原狀而應給付金錢者，自損害發生時起，加給",
+        "。"
+      ],
+      "choices": [
+        "連帶",
+        "利息",
+        "過失"
+      ],
+      "acceptedAnswers": [
+        [
+          "利息"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.213.p3.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.213.p3.text"
+      ],
+      "chapterId": "tw.civil.damages",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=213",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第213條第3項，補齊原文。",
+      "explanation": "提供正文：第一項情形，債權人得請求支付回復原狀所必要之費用，以代回復原狀。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "第一項情形，債權人得請求支付回復原狀所",
+        "，以代回復原狀。"
+      ],
+      "choices": [
+        "必要之費用",
+        "商品製造人",
+        "預促其注意"
+      ],
+      "acceptedAnswers": [
+        [
+          "必要之費用"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.214.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.214.p1.text"
+      ],
+      "chapterId": "tw.civil.damages",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=214",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第214條第1項，補齊原文。",
+      "explanation": "提供正文：應回復原狀者，如經債權人定相當期限催告後，逾期不為回復時，債權人得請求以金錢賠償其損害。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "應回復原狀者，如經債權人定相當期限",
+        "後，逾期不為回復時，債權人得請求以金錢賠償其損害。"
+      ],
+      "choices": [
+        "過失",
+        "連帶",
+        "催告"
+      ],
+      "acceptedAnswers": [
+        [
+          "催告"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.215.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.215.p1.text"
+      ],
+      "chapterId": "tw.civil.damages",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=215",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第215條第1項，補齊原文。",
+      "explanation": "提供正文：不能回復原狀或回復顯有重大困難者，應以金錢賠償其損害。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "不能回復原狀或回復顯有",
+        "者，應以金錢賠償其損害。"
+      ],
+      "choices": [
+        "識別能力",
+        "重大困難",
+        "救濟方法"
+      ],
+      "acceptedAnswers": [
+        [
+          "重大困難"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.216.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.216.p1.text"
+      ],
+      "chapterId": "tw.civil.damages",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=216",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第216條第1項，補齊原文。",
+      "explanation": "提供正文：損害賠償，除法律另有規定或契約另有訂定外，應以填補債權人所受損害及所失利益為限。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "損害賠償，除法律另有規定或契約另有訂定外，應以填補債權人所受損害及",
+        "為限。"
+      ],
+      "choices": [
+        "所失利益",
+        "救濟方法",
+        "識別能力"
+      ],
+      "acceptedAnswers": [
+        [
+          "所失利益"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.216.p2.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.216.p2.text"
+      ],
+      "chapterId": "tw.civil.damages",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=216",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第216條第2項，補齊原文。",
+      "explanation": "提供正文：依通常情形，或依已定之計劃、設備或其他特別情事，可得預期之利益，視為所失利益。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "依通常情形，或依已定之計劃、設備或其他特別情事，",
+        "之利益，視為所失利益。"
+      ],
+      "choices": [
+        "救濟方法",
+        "識別能力",
+        "可得預期"
+      ],
+      "acceptedAnswers": [
+        [
+          "可得預期"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.216-1.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.216-1.p1.text"
+      ],
+      "chapterId": "tw.civil.damages",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=216-1",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第216條之1第1項，補齊原文。",
+      "explanation": "提供正文：基於同一原因事實受有損害並受有利益者，其請求之賠償金額，應扣除所受之利益。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "基於同一原因事實受有損害並受有利益者，其請求之賠償金額，應",
+        "所受之利益。"
+      ],
+      "choices": [
+        "連帶",
+        "扣除",
+        "過失"
+      ],
+      "acceptedAnswers": [
+        [
+          "扣除"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.217.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.217.p1.text"
+      ],
+      "chapterId": "tw.civil.damages",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=217",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第217條第1項，補齊原文。",
+      "explanation": "提供正文：損害之發生或擴大，被害人與有過失者，法院得減輕賠償金額，或免除之。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "損害之發生或擴大，被害人",
+        "者，法院得減輕賠償金額，或免除之。"
+      ],
+      "choices": [
+        "與有過失",
+        "救濟方法",
+        "識別能力"
+      ],
+      "acceptedAnswers": [
+        [
+          "與有過失"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.217.p2.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.217.p2.text"
+      ],
+      "chapterId": "tw.civil.damages",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=217",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第217條第2項，補齊原文。",
+      "explanation": "提供正文：重大之損害原因，為債務人所不及知，而被害人不預促其注意或怠於避免或減少損害者，為與有過失。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "重大之損害原因，為債務人所不及知，而被害人不",
+        "或怠於避免或減少損害者，為與有過失。"
+      ],
+      "choices": [
+        "商品製造人",
+        "必要之費用",
+        "預促其注意"
+      ],
+      "acceptedAnswers": [
+        [
+          "預促其注意"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.217.p3.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.217.p3.text"
+      ],
+      "chapterId": "tw.civil.damages",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=217",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第217條第3項，補齊原文。",
+      "explanation": "提供正文：前二項之規定，於被害人之代理人或使用人與有過失者，準用之。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "前二項之規定，於被害人之代理人或",
+        "與有過失者，準用之。"
+      ],
+      "choices": [
+        "幫助人",
+        "使用人",
+        "無過失"
+      ],
+      "acceptedAnswers": [
+        [
+          "使用人"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.218.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.218.p1.text"
+      ],
+      "chapterId": "tw.civil.damages",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=218",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第218條第1項，補齊原文。",
+      "explanation": "提供正文：損害非因故意或重大過失所致者，如其賠償致賠償義務人之生計有重大影響時，法院得減輕其賠償金額。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "損害非因故意或重大過失所致者，如其賠償致賠償義務人之",
+        "有重大影響時，法院得減輕其賠償金額。"
+      ],
+      "choices": [
+        "生計",
+        "過失",
+        "連帶"
+      ],
+      "acceptedAnswers": [
+        [
+          "生計"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.218-1.p1.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.218-1.p1.text"
+      ],
+      "chapterId": "tw.civil.damages",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=218-1",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第218條之1第1項，補齊原文。",
+      "explanation": "提供正文：關於物或權利之喪失或損害，負賠償責任之人，得向損害賠償請求權人，請求讓與基於其物之所有權或基於其權利對於第三人之請求權。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "關於物或權利之喪失或損害，負賠償責任之人，得向損害賠償請求權人，請求",
+        "基於其物之所有權或基於其權利對於第三人之請求權。"
+      ],
+      "choices": [
+        "過失",
+        "連帶",
+        "讓與"
+      ],
+      "acceptedAnswers": [
+        [
+          "讓與"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    },
+    {
+      "id": "q.civil.218-1.p2.released.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.218-1.p2.text"
+      ],
+      "chapterId": "tw.civil.damages",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=218-1",
+        "version": "使用者提供之民法摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "使用者明確指定加入正式題庫；此為發布授權，不代表官方查核或專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "直接加入正式題庫",
+        "sourceId": "source.user-provided.civil.phase2.v1"
+      },
+      "prompt": "依所提供民法第218條之1第2項，補齊原文。",
+      "explanation": "提供正文：第二百六十四條之規定，於前項情形準用之。 本題僅核對文字；適用與相關裁判仍須另行查核。",
+      "version": "user-excerpt-v1",
+      "segments": [
+        "",
+        "之規定，於前項情形準用之。"
+      ],
+      "choices": [
+        "說明書或廣告",
+        "第二百六十四條",
+        "通常使用或消費"
+      ],
+      "acceptedAnswers": [
+        [
+          "第二百六十四條"
+        ]
+      ],
+      "hint": "回想本項的原文用語。"
+    }
+  ]
+}
