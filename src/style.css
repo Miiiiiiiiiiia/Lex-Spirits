@@ -2454,3 +2454,51 @@ input[type="file"] {
   display: block;
   margin: 12px auto;
 }
+
+.pair-instructions {
+  margin-bottom: 16px;
+  font-size: 13px;
+  line-height: 1.8;
+  color: #d0dfdc;
+}
+.pair-instructions p {
+  margin: 8px 0;
+}
+.pair-grid button.pair-assigned {
+  border-color: #b6a478;
+  background: #c7ad7814;
+}
+.trial-screen .answer-wrong,
+.trial-screen .answer-wrong:disabled {
+  color: #ffb4b4;
+  border-color: #ff8585;
+  background: #682c36;
+  opacity: 1;
+  -webkit-text-fill-color: #ffb4b4;
+}
+.trial-screen .answer-right,
+.trial-screen .answer-right:disabled {
+  color: #d0f0cf;
+  border-color: #91cba3;
+  background: #284c40;
+  opacity: 1;
+  -webkit-text-fill-color: #d0f0cf;
+}
+.pair-grid .answer-wrong small {
+  color: #ffb4b4;
+}
+.pair-grid .answer-right small {
+  color: #d0f0cf;
+}
+.answer-feedback.repair {
+  border-color: #ff8585;
+  background: #682c363d;
+}
+.answer-feedback.repair strong,
+.answer-feedback .your-answer-wrong {
+  color: #ffb4b4;
+}
+.answer-feedback .correct-answer,
+.answer-feedback .your-answer-right {
+  color: #d0f0cf;
+}
