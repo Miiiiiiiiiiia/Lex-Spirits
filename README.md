@@ -66,14 +66,14 @@ npm run test:e2e
 
 ## GitHub Pages準備
 
-本資料夾是獨立專案，尚未連接新的GitHub儲存庫，也未部署。建立新的 `Lex-Spirits` 儲存庫後，僅推送本資料夾內容；不要合併回舊法律或水溶液專案。
+本資料夾是獨立專案。正式網站：https://miiiiiiiiiiia.github.io/Lex-Spirits/ 。程式庫：https://github.com/Miiiiiiiiiiia/Lex-Spirits 。建立新的 `Lex-Spirits` 儲存庫後，僅推送本資料夾內容；不要合併回舊法律或水溶液專案。
 
 1. GitHub → 新儲存庫，名稱可用Lex-Spirits；先確認可見性與內容授權。
 2. 推送本專案後，在Settings → Pages選GitHub Actions。
 3. 第一次推送至main會自動觸發Build and deploy Lex Spirits；也可在Actions手動Run workflow。
 4. 工作流程會驗證、測試、以儲存庫名稱設定子路徑、建置並部署。部署後仍需驗證公開網址、安裝與離線。
 
-使用者已授權部署；目前程式碼已在本機提交，但GitHub整合缺少建立新儲存庫的權限，尚未推送或完成公開部署。私人儲存庫Pages可用性與網站公開範圍取決於帳號方案及設定，私人儲存庫不等於私人網站。若部署使用者／組織根站，改將 `LEX_BASE_PATH` 設為 `/`；一般專案站用 `/儲存庫名稱/`。
+使用者已完成GitHub儲存庫授權與Pages首次啟用，程式碼已推送，Pages部署已成功。每次部署後由GitHub工作流程檢查正式網站的HTML、JS、CSS、manifest、Service Worker與場景／角色圖片。私人儲存庫Pages可用性與網站公開範圍取決於帳號方案及設定，私人儲存庫不等於私人網站。若部署使用者／組織根站，改將 `LEX_BASE_PATH` 設為 `/`；一般專案站用 `/儲存庫名稱/`。
 
 ## 尚未完成
 
