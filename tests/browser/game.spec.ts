@@ -753,3 +753,158 @@ test("result continue starts a new trial with the same scope and duration, offli
   expect(continued.lastSession.answers).toEqual(completed.lastSession.answers);
   await context.setOffline(false);
 });
+
+async function replaceSaved(page: Page, state: any) {
+  await page.evaluate(async (value) => {
+    const db = await new Promise<IDBDatabase>((resolve) => {
+      const r = indexedDB.open("lex-spirits", 2);
+      r.onsuccess = () => resolve(r.result);
+    });
+    await new Promise<void>((resolve, reject) => {
+      const tx = db.transaction("state", "readwrite");
+      tx.objectStore("state").put(value, "game");
+      tx.oncomplete = () => resolve();
+      tx.onerror = () => reject(tx.error);
+    });
+    db.close();
+  }, state);
+}
+
+test("all-law level gain and evolution show on the result panel", async ({
+  page,
+}) => {
+  await page.goto("./");
+  await expect(
+    page.getByRole("button", { name: /開始正式試煉/ }),
+  ).toBeVisible();
+  const state = await saved(page);
+  state.xp = 112;
+  state.settings.enabledChapters = ["tw.civil.damages"];
+  await replaceSaved(page, state);
+  await page.reload();
+  await expect(
+    page.getByRole("region", { name: "精靈等級與成長進度" }),
+  ).toContainText("Lv.3");
+  await page.getByRole("button", { name: /開始正式試煉/ }).click();
+  while ((await saved(page)).session) {
+    await answerCurrent(page);
+    const next = page.getByRole("button", { name: "下一道法則" });
+    if (await next.count()) await next.click();
+    else await page.getByRole("button", { name: "收下這次的星光" }).click();
+  }
+  await expect(page.getByRole("dialog")).toContainText("升級！Lv.3 → Lv.4");
+  await expect(page.getByRole("dialog")).toContainText("成長精靈");
+  expect((await saved(page)).stage).toBe(2);
+  await page.screenshot({
+    path: "docs/screenshots/companion-level-result-iphone.png",
+  });
+});
+
+test("old experience unlocks advanced form and crystals exchange for persistent offline home art", async ({
+  page,
+  context,
+}) => {
+  await page.goto("./");
+  await expect(
+    page.getByRole("button", { name: /開始正式試煉/ }),
+  ).toBeVisible();
+  const old = await saved(page);
+  old.xp = 320;
+  old.crystals = 80;
+  old.stage = 0;
+  delete old.ownedDecorations;
+  delete old.equippedDecoration;
+  await replaceSaved(page, old);
+  await page.reload();
+  await expect(page.locator(".companion img")).toHaveAttribute(
+    "src",
+    /shuro-awakened.webp$/,
+  );
+  await expect(
+    page.getByRole("region", { name: "精靈等級與成長進度" }),
+  ).toContainText("Lv.9");
+  await page.getByRole("button", { name: "獎勵", exact: true }).click();
+  await expect(page.getByRole("heading", { name: "星光小舖" })).toBeVisible();
+  await page
+    .getByRole("button", { name: "兌換並擺放 · 32結晶", exact: true })
+    .click();
+  await expect.poll(async () => (await saved(page)).crystals).toBe(48);
+  await expect(page.getByRole("button", { name: "家園擺放中" })).toBeDisabled();
+  await expect(
+    page.getByRole("button", { name: "兌換並擺放 · 80結晶", exact: true }),
+  ).toBeDisabled();
+  await page.screenshot({
+    path: "docs/screenshots/crystal-decoration-shop-iphone.png",
+  });
+  await page.getByRole("button", { name: "家園", exact: true }).click();
+  await expect(page.getByAltText("家園裝飾：月晶燈盞")).toBeVisible();
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready;
+  });
+  await context.setOffline(true);
+  await page.reload();
+  await expect(page.getByAltText("家園裝飾：月晶燈盞")).toBeVisible();
+  await expect(page.locator(".companion img")).toHaveAttribute(
+    "src",
+    /shuro-awakened.webp$/,
+  );
+  const updated = await saved(page);
+  expect(updated.crystals).toBe(48);
+  expect(updated.xp).toBe(320);
+  expect(updated.progress).toEqual(old.progress);
+  expect(
+    await page
+      .locator(".home-decoration")
+      .evaluate(
+        (img: HTMLImageElement) => img.complete && img.naturalWidth > 0,
+      ),
+  ).toBe(true);
+  await page.screenshot({
+    path: "docs/screenshots/awakened-decorated-home-iphone.png",
+  });
+  await context.setOffline(false);
+});
+
+test("complete form art and decoration shop remain readable on small phone and tablet", async ({
+  page,
+}) => {
+  await page.goto("./");
+  await expect(
+    page.getByRole("button", { name: /開始正式試煉/ }),
+  ).toBeVisible();
+  const state = await saved(page);
+  state.xp = 640;
+  state.crystals = 120;
+  await replaceSaved(page, state);
+  await page.reload();
+  await expect(page.locator(".companion img")).toHaveAttribute(
+    "src",
+    /shuro-complete.webp$/,
+  );
+  for (const [width, height] of [
+    [320, 568],
+    [768, 1024],
+  ]) {
+    await page.setViewportSize({ width, height });
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth + 1,
+      ),
+    ).toBe(true);
+    await page.getByRole("button", { name: "獎勵", exact: true }).click();
+    await expect(page.getByRole("heading", { name: "星光小舖" })).toBeVisible();
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth + 1,
+      ),
+    ).toBe(true);
+    for (const img of await page.locator(".decoration-card img").all())
+      expect(
+        await img.evaluate(
+          (el: HTMLImageElement) => el.complete && el.naturalWidth > 0,
+        ),
+      ).toBe(true);
+    await page.getByRole("button", { name: "家園", exact: true }).click();
+  }
+  await page.screenshot({ path: "docs/screenshots/complete-home-ipad.png" });
+});

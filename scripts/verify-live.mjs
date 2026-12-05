@@ -53,6 +53,11 @@ for (const image of [
   "egg",
   "shuro-born",
   "shuro-growth",
+  "shuro-awakened",
+  "shuro-complete",
+  "decor-moon-lantern",
+  "decor-fern-planter",
+  "decor-star-globe",
   "crystal",
   "world",
 ])

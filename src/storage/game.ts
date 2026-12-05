@@ -1,3 +1,4 @@
+import { companionStage, companionRules } from "../engine/companion";
 import { openDB } from "idb";
 import { z } from "zod";
 import { bundledPack, mergePack } from "../data/content";
@@ -11,7 +12,6 @@ import {
 import {
   freshPoint,
   updatePoint,
-  evolution,
   makeQueue,
   type PointProgress,
   type AnswerInput,
@@ -31,6 +31,7 @@ export interface SessionAnswer {
 }
 export interface Session {
   startStage: number;
+  startXp?: number;
   id: string;
   duration: 30 | 60 | 180;
   queue: string[];
@@ -50,6 +51,8 @@ export interface GameState {
   };
   xp: number;
   crystals: number;
+  ownedDecorations: string[];
+  equippedDecoration: string | null;
   stage: number;
   session: Session | null;
   lastSession: Session | null;
@@ -66,13 +69,15 @@ export interface GameState {
 export function initialState(): GameState {
   return {
     companionId: spirits.find((s) => s.available)!.id,
-    spiritStages: {},
+    spiritStages: { [spirits.find((s) => s.available)!.id]: 0 },
     contentHistory: [],
     schemaVersion: 2,
     revision: 0,
     progress: { demo: {}, formal: {} },
     xp: 0,
     crystals: 0,
+    ownedDecorations: [],
+    equippedDecoration: null,
     stage: 0,
     session: null,
     lastSession: null,
@@ -120,6 +125,7 @@ const Input = z.object({
 });
 const SessionSchema = z.object({
   startStage: z.number().default(0),
+  startXp: z.number().nonnegative().optional(),
   id: z.string(),
   duration: z.union([z.literal(30), z.literal(60), z.literal(180)]),
   queue: z.array(z.string()).max(20),
@@ -147,6 +153,8 @@ const StateSchema = z.object({
   progress: z.object({ demo: z.record(Point), formal: z.record(Point) }),
   xp: z.number().nonnegative(),
   crystals: z.number().nonnegative(),
+  ownedDecorations: z.array(z.string()).default([]),
+  equippedDecoration: z.string().nullable().default(null),
   stage: z.number().int().min(0).max(4),
   session: SessionSchema.nullable(),
   lastSession: SessionSchema.nullable(),
@@ -183,7 +191,47 @@ export function migrate(raw: unknown): GameState {
         ))
     )
       throw Error("存檔試煉指向不存在的題目");
+  if (
+    new Set(state.ownedDecorations).size !== state.ownedDecorations.length ||
+    (state.equippedDecoration &&
+      !state.ownedDecorations.includes(state.equippedDecoration))
+  )
+    throw Error("裝飾收藏紀錄不完整");
+  refreshCompanion(state);
   return state;
+}
+function refreshCompanion(state: GameState) {
+  state.stage = Math.max(
+    state.stage,
+    state.spiritStages[state.companionId] ?? 0,
+    companionStage(state.xp),
+  );
+  state.spiritStages[state.companionId] = state.stage;
+}
+export function equipDecoration(
+  state: GameState,
+  id: string | null,
+): GameState {
+  if (
+    id &&
+    (!companionRules.decorations.some((d) => d.id === id) ||
+      !state.ownedDecorations.includes(id))
+  )
+    throw Error("請先兌換這款裝飾");
+  return { ...state, equippedDecoration: id };
+}
+export function purchaseDecoration(state: GameState, id: string): GameState {
+  const item = companionRules.decorations.find((d) => d.id === id);
+  if (!item) throw Error("找不到這款裝飾");
+  if (state.ownedDecorations.includes(id)) return equipDecoration(state, id);
+  if (state.crystals < item.price)
+    throw Error(`結晶不足，還差${item.price - state.crystals}顆`);
+  return {
+    ...state,
+    crystals: state.crystals - item.price,
+    ownedDecorations: [...state.ownedDecorations, id],
+    equippedDecoration: id,
+  };
 }
 const db = () =>
   openDB("lex-spirits", 2, {
@@ -209,7 +257,13 @@ export async function loadGame() {
     await d.put("state", updated, "game");
     return updated;
   }
-  if (!raw) await d.put("state", state, "game");
+  if (
+    !raw ||
+    raw.stage !== state.stage ||
+    !Array.isArray(raw.ownedDecorations) ||
+    !("equippedDecoration" in raw)
+  )
+    await d.put("state", state, "game");
   return state;
 }
 export async function saveGame(state: GameState) {
@@ -326,6 +380,7 @@ export function startSession(
   if (!queue.length) throw Error("啟用章節中沒有可用的正式題目");
   next.session = {
     startStage: next.stage,
+    startXp: next.xp,
     id: crypto.randomUUID(),
     duration,
     queue,
@@ -387,22 +442,7 @@ export function submitAnswer(
     crystals,
     input,
   });
-  // All companions use stable data IDs. Adding a spirit does not change this loop.
-  for (const spirit of spirits.filter((s) => s.available)) {
-    const spiritPoints = next.content.knowledgePoints
-      .filter((k) => spirit.knowledgePointIds.some((id) => id === k.id))
-      .map(
-        (k) =>
-          next.progress.formal[k.id] ??
-          next.progress.demo[k.id] ??
-          freshPoint(),
-      );
-    next.spiritStages[spirit.id] = Math.max(
-      next.spiritStages[spirit.id] ?? 0,
-      Math.min(2, evolution(spiritPoints)),
-    );
-  }
-  next.stage = next.spiritStages[next.companionId] ?? next.stage;
+  refreshCompanion(next);
   return next;
 }
 export function advanceSession(state: GameState): GameState {

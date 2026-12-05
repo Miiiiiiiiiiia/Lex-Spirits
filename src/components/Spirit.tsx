@@ -21,7 +21,7 @@ export function Spirit({
 }) {
   const definition = spirits.find((s) => s.id === spiritId)!;
   const assets = definition.assets as Record<string, string | undefined>;
-  const id = assets[stage === 0 ? "egg" : stage === 1 ? "born" : "growth"];
+  const id = assets[["egg", "born", "growth", "awakened", "complete"][stage]];
   if (!id) return <span className="micro">原畫尚待製作</span>;
   return (
     <img

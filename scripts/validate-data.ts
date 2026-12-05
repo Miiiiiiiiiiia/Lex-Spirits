@@ -1,3 +1,4 @@
+import companionRules from "../src/data/companion-rewards.json";
 import rangeCoverage from "../src/data/through-250-coverage.json";
 import { contentScope, getScopeCoverage } from "../src/engine/scope";
 import { readFileSync, existsSync } from "node:fs";
@@ -69,4 +70,34 @@ for (const key of rangeCoverage.expectedKeys)
     throw Error(`到250條覆蓋清單不一致：${key}`);
 console.log(
   `PASS through-250: ${actualKeys.size} playable articles; ${excludedKeys.size} separately reported exclusions; selected excerpts, not exhaustive paragraph coverage.`,
+);
+
+if (
+  new Set(companionRules.decorations.map((d) => d.id)).size !==
+    companionRules.decorations.length ||
+  companionRules.decorations.some((d) => d.price <= 0)
+)
+  throw Error("裝飾兌換資料不完整");
+for (const d of companionRules.decorations)
+  if (!existsSync(new URL(`../public/assets/${d.asset}.webp`, import.meta.url)))
+    throw Error("裝飾原圖尚未匯入");
+for (const spirit of spiritRows.filter(
+  (s: { available: boolean }) => s.available,
+)) {
+  if (!evolutions.some((e: { id: string }) => e.id === spirit.evolutionId))
+    throw Error("精靈成長規則失聯");
+  for (const stage of ["egg", "born", "growth", "awakened", "complete"])
+    if (
+      !spirit.assets[stage] ||
+      !existsSync(
+        new URL(
+          `../public/assets/${spirit.assets[stage]}.webp`,
+          import.meta.url,
+        ),
+      )
+    )
+      throw Error("五階形態素材不完整");
+}
+console.log(
+  "PASS five real companion forms and fixed-price decoration exchanges; legal evidence remains separate.",
 );
