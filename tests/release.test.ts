@@ -11,8 +11,8 @@ import {
 import { freshPoint } from "../src/engine/memory";
 describe("explicit user-authorized release", () => {
   it("releases every scoped article while retaining unverified provenance", () => {
-    expect(bundledPack.statutes).toHaveLength(39);
-    expect(bundledPack.questions).toHaveLength(100);
+    expect(bundledPack.statutes).toHaveLength(264);
+    expect(bundledPack.questions).toHaveLength(550);
     expect(
       bundledPack.questions.every(
         (q) =>

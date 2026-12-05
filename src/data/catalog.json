@@ -64,12 +64,58 @@
       "lawId": "tw.civil.code",
       "name": "損害賠償",
       "enabled": false
+    },
+    {
+      "id": "tw.civil.contracts",
+      "lawId": "tw.civil.code",
+      "name": "契約",
+      "enabled": true
+    },
+    {
+      "id": "tw.civil.authority",
+      "lawId": "tw.civil.code",
+      "name": "代理權之授與",
+      "enabled": true
+    },
+    {
+      "id": "tw.civil.management",
+      "lawId": "tw.civil.code",
+      "name": "無因管理",
+      "enabled": true
+    },
+    {
+      "id": "tw.civil.object",
+      "lawId": "tw.civil.code",
+      "name": "債之標的",
+      "enabled": true
+    },
+    {
+      "id": "tw.civil.performance",
+      "lawId": "tw.civil.code",
+      "name": "債之效力／給付",
+      "enabled": true
+    },
+    {
+      "id": "tw.civil.delay",
+      "lawId": "tw.civil.code",
+      "name": "債之效力／遲延",
+      "enabled": true
+    },
+    {
+      "id": "tw.civil.preservation",
+      "lawId": "tw.civil.code",
+      "name": "債權保全",
+      "enabled": true
+    },
+    {
+      "id": "tw.civil.contract-effects",
+      "lawId": "tw.civil.code",
+      "name": "契約效力",
+      "enabled": true
     }
   ],
   "pendingScope": [
-    "民法1–31：後續補齊範圍待確認",
-    "民法179–183：後續補齊範圍待確認",
-    "無因管理：學習範圍待確認"
+    "民法第251條以後，待後續建立。"
   ],
   "expansionScope": [
     "民法184–198：本批擴充目標，來源與題庫審查待完成",

@@ -1,3 +1,4 @@
+import rangeCoverage from "../src/data/through-250-coverage.json";
 import { contentScope, getScopeCoverage } from "../src/engine/scope";
 import { readFileSync, existsSync } from "node:fs";
 import { bundledPack } from "../src/data/content";
@@ -55,4 +56,17 @@ console.log(
 const coverage = getScopeCoverage(p);
 console.log(
   `PASS ${contentScope.articles.length} approved expansion targets; ${coverage.filter((a) => a.demoQuestionCount + a.formalQuestionCount > 0).length} currently playable articles; scope does not grant mastery.`,
+);
+
+const actualKeys = new Set(
+  p.statutes
+    .filter((s) => s.lawId === "tw.civil.code" && s.number <= 250)
+    .map((s) => String(s.number) + (s.suffix ? "-" + s.suffix : "")),
+);
+const excludedKeys = new Set(rangeCoverage.excluded.map((e) => e.articleKey));
+for (const key of rangeCoverage.expectedKeys)
+  if (actualKeys.has(key) === excludedKeys.has(key))
+    throw Error(`到250條覆蓋清單不一致：${key}`);
+console.log(
+  `PASS through-250: ${actualKeys.size} playable articles; ${excludedKeys.size} separately reported exclusions; selected excerpts, not exhaustive paragraph coverage.`,
 );

@@ -72,8 +72,10 @@ describe("Civil Code sequential batch 1–13", () => {
       180,
     );
     expect(
-      session.session!.queue.every((id) =>
-        batch.questions.some((q) => q.id === id),
+      session.session!.queue.every(
+        (id) =>
+          bundledPack.questions.find((q) => q.id === id)?.chapterId ===
+          "tw.civil.general",
       ),
     ).toBe(true);
   });

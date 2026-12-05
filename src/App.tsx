@@ -828,9 +828,14 @@ export default function App() {
                       民法{s.articleLabel} · {s.title}
                     </strong>
                     {s.nodes
-                      .filter((n) => n.segment === "whole")
+                      .filter((n) => ["whole", "excerpt"].includes(n.segment))
                       .map((n) => (
-                        <p key={n.id}>{n.text}</p>
+                        <p key={n.id}>
+                          {n.segment === "excerpt"
+                            ? `第${n.paragraph}項${n.item ? `第${n.item}款` : ""}節錄：`
+                            : ""}
+                          {n.text}
+                        </p>
                       ))}
                     <a href={s.source.url} target="_blank" rel="noreferrer">
                       前往全國法規資料庫 ↗
