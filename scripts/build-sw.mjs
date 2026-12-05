@@ -20,8 +20,8 @@ const coreArt = new Set([
   "decor-moon-lantern.webp",
   "decor-fern-planter.webp",
   "decor-star-globe.webp",
-  "icon-cat-v2-192.png",
-  "icon-cat-v2-512.png",
+  "icon-cat-app-v3-192.png",
+  "icon-cat-app-v3-512.png",
 ]);
 const list = (await files(output))
   .filter((file) => {

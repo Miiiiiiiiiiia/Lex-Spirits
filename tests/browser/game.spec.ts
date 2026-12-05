@@ -995,3 +995,51 @@ test("cat skin uses new versioned art while keeping all saved progression and ow
   });
   await context.setOffline(false);
 });
+
+test("home screen installation guide offers real prompt and backup without resetting progress", async ({
+  page,
+}) => {
+  await page.goto("./");
+  await expect(
+    page.getByRole("button", { name: "加入手機主畫面", exact: true }),
+  ).toBeVisible();
+  await page.evaluate(() => {
+    const event = new Event("beforeinstallprompt", { cancelable: true });
+    Object.assign(event, {
+      prompt: async () => {
+        (window as unknown as { installPrompted: boolean }).installPrompted =
+          true;
+      },
+      userChoice: Promise.resolve({ outcome: "dismissed" }),
+    });
+    window.dispatchEvent(event);
+  });
+  await page
+    .getByRole("button", { name: "加入手機主畫面", exact: true })
+    .click();
+  const dialog = page.getByRole("dialog", { name: "把拾珞加入手機主畫面" });
+  await expect(
+    dialog.getByRole("heading", { name: "iPhone／iPad" }),
+  ).toBeVisible();
+  await expect(dialog.getByRole("heading", { name: "Android" })).toBeVisible();
+  await dialog
+    .getByRole("button", { name: "加入手機主畫面", exact: true })
+    .click();
+  await expect(dialog.getByRole("status")).toContainText("隨時回來");
+  expect(
+    await page.evaluate(
+      () => (window as unknown as { installPrompted: boolean }).installPrompted,
+    ),
+  ).toBe(true);
+  const download = page.waitForEvent("download");
+  await dialog.getByRole("button", { name: "備份目前進度" }).click();
+  expect((await download).suggestedFilename()).toMatch(/^lex-spirits-backup-/);
+  await page.evaluate(() => window.dispatchEvent(new Event("appinstalled")));
+  await expect(dialog).toContainText("桌面 App 已就緒");
+  const manifest = await page.evaluate(async () =>
+    (await fetch("./manifest.webmanifest")).json(),
+  );
+  expect(manifest.display).toBe("standalone");
+  expect(manifest.scope).toBe("./");
+  expect(manifest.icons[0].src).toContain("icon-cat-app-v3");
+});
