@@ -4,7 +4,7 @@ import { createHash } from "node:crypto";
 const style =
   "原創成人向日系幻想RPG，柔和水彩與細膩筆觸；午夜藍、森林墨綠、青瓷綠、柔紫、月白、黃銅金，低至中飽和度；精緻浪漫、具微縮立體感；禁止商業IP、文字、條號、數字與UI。";
 const character =
-  "拾珞：奶白毛、灰青長耳、青瓷眼、眉心單顆黃銅菱形、森林綠披肩、三葉黃銅別針，右手金繼圓盾、左手無字法典，非人類森林守護獸，維持參考圖比例和配件位置。";
+  "拾珞v2：奶油色毛、短腿圓臉、三角小貓耳、青瓷綠大眼睛、蓬鬆尾巴，四足小貓比例；短綠披風與葉形別針、小金繼圓盾與無字法典放在前掌旁。成長後仍是可愛圓滾滾的動物，不變成人形、不長兔耳。";
 const specs = [
   [
     "ref.shuro",
@@ -130,13 +130,13 @@ const queue = [
   ],
   [
     "spirit.shuro.happy",
-    "拾珞開心動作：輕抱盾牌、閉眼微笑，全身。",
+    "拾珞小貓開心動作：前掌搭著小盾牌、閉眼微笑，全身。",
     true,
     "1024×1024",
   ],
   [
     "spirit.shuro.think",
-    "拾珞思考動作：以手托下巴，盾與法典仍清楚可辨。",
+    "拾珞小貓思考動作：歪頭、前掌搭著小法典，仍保持短腿四足小貓比例。",
     true,
     "1024×1024",
   ],
@@ -218,7 +218,7 @@ for (const [id, description, transparent, targetSize] of queue)
       description +
       " 構圖置中、四周保留至少8%留白，禁止裁切主體、無字無數字無UI。",
     references: id.startsWith("spirit.shuro")
-      ? ["art/originals/reference.png"]
+      ? ["art/originals/shuro-cat-reference-v2.png"]
       : [],
     gameLocation: "future-phase",
     rights: "尚未生成",
@@ -226,7 +226,10 @@ for (const [id, description, transparent, targetSize] of queue)
 const companionSpecs = JSON.parse(
   await readFile("art/companion-reward-asset-specs.json", "utf8"),
 );
-for (const spec of companionSpecs) {
+const catSpecs = JSON.parse(
+  await readFile("art/cat-asset-specs-v2.json", "utf8"),
+);
+for (const spec of [...companionSpecs, ...catSpecs]) {
   const meta = await sharp(spec.file).metadata();
   const data = await readFile(spec.file);
   const stats = await sharp(spec.file).stats();
@@ -234,7 +237,7 @@ for (const spec of companionSpecs) {
     ...spec,
     actualSize: [meta.width, meta.height],
     hasAlpha: meta.hasAlpha,
-    alphaRange: [stats.channels[3]?.min, stats.channels[3]?.max],
+    alphaRange: meta.hasAlpha ? [stats.channels[3]?.min, stats.channels[3]?.max] : null,
     sha256: createHash("sha256").update(data).digest("hex"),
     bytes: data.length,
   };
@@ -244,13 +247,13 @@ for (const spec of companionSpecs) {
 }
 await writeFile(
   "ASSET_MANIFEST.json",
-  JSON.stringify({ schemaVersion: 1, styleVersion: "1.2", assets }, null, 2) +
+  JSON.stringify({ schemaVersion: 1, styleVersion: "2.0", assets }, null, 2) +
     "\n",
 );
 console.log(
   "Asset manifest written:",
   assets.length,
   "entries;",
-  specs.length + companionSpecs.length,
+  assets.filter((a) => a.file).length,
   "actual asset records.",
 );

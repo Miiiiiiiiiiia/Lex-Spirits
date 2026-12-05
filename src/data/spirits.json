@@ -2,17 +2,17 @@
   {
     "islandId": "island.tort",
     "element": "金繼",
-    "race": "林間守護族",
+    "race": "月葉貓族",
     "reviewStatus": "pending",
     "evolutionId": "evo.companion-xp-v2",
     "masteryFrom": "knowledge-points",
     "collectionFrom": "learning",
-    "assetVersion": 1,
+    "assetVersion": 2,
     "id": "spirit.shuro",
     "name": "拾珞",
     "statuteId": "tw.civil.code.art184",
-    "personality": "謹慎而溫柔",
-    "story": "拾起散落的法則，讓破碎的盾重新守護世界。每一道金紋，都記著一次真實的回憶。",
+    "personality": "溫柔、愛打盹，會努力陪你讀書",
+    "story": "短腿圓臉的奶油小貓拾珞，帶著小法典與金繼盾牌，陪你拾起每一片記憶。長大後仍是毛茸茸、會撒嬌的小貓。",
     "knowledgePointIds": [
       "kp.civil.184.fault",
       "kp.civil.184.rights",
@@ -21,11 +21,11 @@
       "kp.civil.184.proviso"
     ],
     "assets": {
-      "egg": "egg",
-      "born": "shuro-born",
-      "growth": "shuro-growth",
-      "awakened": "shuro-awakened",
-      "complete": "shuro-complete"
+      "egg": "shuro-cat-egg-v2",
+      "born": "shuro-cat-born-v2",
+      "growth": "shuro-cat-growth-v2",
+      "awakened": "shuro-cat-awakened-v2",
+      "complete": "shuro-cat-complete-v2"
     },
     "available": true
   },

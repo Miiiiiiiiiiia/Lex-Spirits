@@ -818,7 +818,7 @@ test("old experience unlocks advanced form and crystals exchange for persistent 
   await page.reload();
   await expect(page.locator(".companion img")).toHaveAttribute(
     "src",
-    /shuro-awakened.webp$/,
+    /shuro-cat-awakened-v2.webp$/,
   );
   await expect(
     page.getByRole("region", { name: "精靈等級與成長進度" }),
@@ -846,7 +846,7 @@ test("old experience unlocks advanced form and crystals exchange for persistent 
   await expect(page.getByAltText("家園裝飾：月晶燈盞")).toBeVisible();
   await expect(page.locator(".companion img")).toHaveAttribute(
     "src",
-    /shuro-awakened.webp$/,
+    /shuro-cat-awakened-v2.webp$/,
   );
   const updated = await saved(page);
   expect(updated.crystals).toBe(48);
@@ -879,7 +879,7 @@ test("complete form art and decoration shop remain readable on small phone and t
   await page.reload();
   await expect(page.locator(".companion img")).toHaveAttribute(
     "src",
-    /shuro-complete.webp$/,
+    /shuro-cat-complete-v2.webp$/,
   );
   for (const [width, height] of [
     [320, 568],
@@ -907,4 +907,91 @@ test("complete form art and decoration shop remain readable on small phone and t
     await page.getByRole("button", { name: "家園", exact: true }).click();
   }
   await page.screenshot({ path: "docs/screenshots/complete-home-ipad.png" });
+});
+
+test("cat skin uses new versioned art while keeping all saved progression and owned decorations", async ({
+  page,
+  context,
+}) => {
+  await page.goto("./");
+  await expect(
+    page.getByRole("button", { name: /開始正式試煉/ }),
+  ).toBeVisible();
+  const state = await saved(page);
+  state.xp = 640;
+  state.stage = 4;
+  state.spiritStages["spirit.shuro"] = 4;
+  state.crystals = 59;
+  state.ownedDecorations = ["decor.moon-lantern", "decor.fern-planter"];
+  state.equippedDecoration = "decor.fern-planter";
+  state.settings.enabledChapters = ["tw.civil.contract-effects"];
+  state.settings.enabledStatuteIds = ["tw.civil.code.art250"];
+  await replaceSaved(page, state);
+  await page.reload();
+  await expect(page.locator(".companion img")).toHaveAttribute(
+    "src",
+    /shuro-cat-complete-v2.webp$/,
+  );
+  await expect(page.locator(".companion img")).toHaveAttribute(
+    "alt",
+    /短腿圓臉/,
+  );
+  await expect
+    .poll(
+      async () =>
+        await page
+          .locator(".companion img")
+          .evaluate(
+            (el: HTMLImageElement) => el.complete && el.naturalWidth > 0,
+          ),
+    )
+    .toBe(true);
+  await expect(page.getByAltText("家園裝飾：青瓷蕨盆")).toBeVisible();
+  const after = await saved(page);
+  expect(after).toEqual(state);
+  await page.getByRole("button", { name: "查看拾珞與進化條件" }).click();
+  await expect
+    .poll(
+      async () =>
+        await page
+          .locator(".stage-previews img")
+          .evaluateAll(
+            (imgs) =>
+              imgs.length === 5 &&
+              imgs.every(
+                (img) =>
+                  (img as HTMLImageElement).complete &&
+                  (img as HTMLImageElement).naturalWidth > 0 &&
+                  (img as HTMLImageElement).src.includes("shuro-cat-"),
+              ),
+          ),
+    )
+    .toBe(true);
+  await page.locator(".stage-previews").scrollIntoViewIfNeeded();
+  await page.screenshot({ path: "docs/screenshots/cat-five-forms-iphone.png" });
+  await page.getByRole("button", { name: "關閉視窗" }).click();
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready;
+  });
+  await context.setOffline(true);
+  await page.reload();
+  await expect(page.locator(".companion img")).toHaveAttribute(
+    "src",
+    /shuro-cat-complete-v2.webp$/,
+  );
+  await expect
+    .poll(
+      async () =>
+        await page
+          .locator(".companion img")
+          .evaluate(
+            (el: HTMLImageElement) => el.complete && el.naturalWidth > 0,
+          ),
+    )
+    .toBe(true);
+  expect(await saved(page)).toEqual(state);
+  await page.screenshot({
+    path: "docs/screenshots/cat-decorated-home-iphone.png",
+  });
+  await context.setOffline(false);
 });
