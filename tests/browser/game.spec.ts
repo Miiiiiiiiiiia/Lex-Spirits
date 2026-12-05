@@ -146,7 +146,9 @@ test("phone loop: objective answers, pause/resume, hatch and backup restore", as
   await other.getByRole("button", { name: "開啟設定與備份" }).click();
   await other.locator("input[type=file]").first().setInputFiles(file!);
   await other.getByRole("button", { name: "確認還原這份備份" }).click();
-  await expect(other.getByRole("status")).toContainText("已還原本機備份");
+  await expect(other.locator(".settings-message")).toContainText(
+    "已還原本機備份",
+  );
   expect((await saved(other)).xp).toBe((await saved(page)).xp);
   expect((await saved(other)).session).toBeNull();
   await context.close();
@@ -525,4 +527,52 @@ test("changing scope in settings replaces a paused 184 trial and retains answere
     ),
   ).toBe(true);
   await expect(page.locator(".trial-body")).toContainText("第213條");
+});
+
+test("legal hierarchy selects only article 217 and shows a persistent scope summary", async ({
+  page,
+}) => {
+  await page.goto("./");
+  await page.getByRole("button", { name: "試煉", exact: true }).click();
+  const picker = page.getByRole("region", { name: "練習章節" });
+  for (const label of [
+    "民法（科目）",
+    "民法（法規）",
+    "第二編 債",
+    "第一章 通則",
+    "第二節 債之標的",
+  ]) {
+    await picker.locator("summary").filter({ hasText: label }).click();
+  }
+  await picker
+    .getByRole("button", { name: "第217條 · 3題", exact: true })
+    .click();
+  await expect
+    .poll(async () => (await saved(page)).settings.enabledStatuteIds)
+    .toEqual(["tw.civil.code.art217"]);
+  await expect(picker.locator(".practice-selection")).toContainText(
+    "本次練習範圍 · 1條",
+  );
+  await expect(picker.locator(".practice-selection")).toContainText(
+    "第二節 債之標的 → 第217條",
+  );
+  await page.screenshot({
+    path: "docs/screenshots/hierarchy-article-iphone.png",
+  });
+  await page.reload();
+  await page.getByRole("button", { name: "試煉", exact: true }).click();
+  await expect(page.locator(".practice-selection")).toContainText("第217條");
+  await page.getByRole("button", { name: /30 秒/ }).click();
+  const state = await saved(page);
+  expect(
+    state.session.queue.every((id: string) =>
+      state.content.questions
+        .find((q: Question) => q.id === id)
+        .knowledgePointIds.every(
+          (id: string) =>
+            state.content.knowledgePoints.find((k: any) => k.id === id)
+              .statuteId === "tw.civil.code.art217",
+        ),
+    ),
+  ).toBe(true);
 });

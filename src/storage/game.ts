@@ -60,6 +60,7 @@ export interface GameState {
     vibration: boolean;
     reducedMotion: boolean;
     enabledChapters: string[];
+    enabledStatuteIds?: string[];
   };
 }
 export function initialState(): GameState {
@@ -156,6 +157,7 @@ const StateSchema = z.object({
     vibration: z.boolean(),
     reducedMotion: z.boolean(),
     enabledChapters: z.array(z.string()),
+    enabledStatuteIds: z.array(z.string()).min(1).optional(),
   }),
 });
 export function migrate(raw: unknown): GameState {
@@ -221,6 +223,7 @@ export async function transactGame(
 export function setPracticeChapters(
   state: GameState,
   chapters: string[],
+  statuteIds?: string[],
 ): GameState {
   if (
     !chapters.length ||
@@ -232,14 +235,40 @@ export function setPracticeChapters(
     )
   )
     throw Error("請選擇有題目的練習範圍");
+  if (
+    statuteIds &&
+    (!statuteIds.length ||
+      statuteIds.some(
+        (id) =>
+          !state.content.knowledgePoints.some(
+            (k) =>
+              k.statuteId === id &&
+              chapters.includes(k.chapterId) &&
+              state.content.questions.some(
+                (q) =>
+                  q.mode === "formal" && q.knowledgePointIds.includes(k.id),
+              ),
+          ),
+      ))
+  )
+    throw Error("請選擇有題目的法條");
   const selected = [...new Set(chapters)];
   if (
     selected.length === state.settings.enabledChapters.length &&
-    selected.every((id) => state.settings.enabledChapters.includes(id))
+    selected.every((id) => state.settings.enabledChapters.includes(id)) &&
+    JSON.stringify(statuteIds ? [...new Set(statuteIds)].sort() : null) ===
+      JSON.stringify(
+        state.settings.enabledStatuteIds
+          ? [...state.settings.enabledStatuteIds].sort()
+          : null,
+      )
   )
     return state;
   const next = state.session ? finishSession(state) : structuredClone(state);
   next.settings.enabledChapters = selected;
+  next.settings.enabledStatuteIds = statuteIds
+    ? [...new Set(statuteIds)]
+    : undefined;
   return next;
 }
 export function startSession(
@@ -250,14 +279,34 @@ export function startSession(
   if (state.session) {
     const valid = state.session.queue.slice(state.session.index).every((id) => {
       const q = state.content.questions.find((q) => q.id === id);
-      return q && state.settings.enabledChapters.includes(q.chapterId);
+      return (
+        q &&
+        state.settings.enabledChapters.includes(q.chapterId) &&
+        (!state.settings.enabledStatuteIds ||
+          q.knowledgePointIds.every((id) =>
+            state.settings.enabledStatuteIds!.includes(
+              state.content.knowledgePoints.find((k) => k.id === id)!.statuteId,
+            ),
+          ))
+      );
     });
     if (valid) return state;
     state = finishSession(state);
   }
   const next = structuredClone(state);
   const queue = makeQueue(
-    next.content,
+    {
+      ...next.content,
+      questions: next.content.questions.filter(
+        (q) =>
+          !next.settings.enabledStatuteIds ||
+          q.knowledgePointIds.every((id) =>
+            next.settings.enabledStatuteIds!.includes(
+              next.content.knowledgePoints.find((k) => k.id === id)!.statuteId,
+            ),
+          ),
+      ),
+    },
     next.progress.formal,
     "formal",
     next.settings.enabledChapters,

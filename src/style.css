@@ -2240,3 +2240,54 @@ input[type="file"] {
 .practice-scope legend {
   font-weight: 600;
 }
+.scope-tree-node {
+  margin: 0.6rem 0;
+  border-left: 1px solid #b8cfbf55;
+  padding-left: 0.65rem;
+}
+.scope-tree-node summary {
+  cursor: pointer;
+  padding: 0.6rem 0;
+  line-height: 1.6;
+}
+.scope-tree-node summary span {
+  font-size: 0.75rem;
+  opacity: 0.7;
+}
+.scope-tree-body {
+  padding: 0.25rem 0;
+}
+.scope-tree-body .outline-button {
+  width: 100%;
+  padding: 0.6rem;
+  white-space: normal;
+}
+.scope-article-button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 0.8rem;
+  margin: 0.35rem 0;
+  color: inherit;
+  background: #173c38;
+  border: 1px solid #b8cfbf44;
+  border-radius: 8px;
+}
+.scope-article-button[aria-pressed="true"],
+.scope-tree-body button[aria-pressed="true"] {
+  border-color: #d5b977;
+  background: #355447;
+}
+.practice-selection {
+  padding: 0.85rem;
+  background: #173c38;
+  border-radius: 10px;
+  line-height: 1.7;
+}
+.practice-selection p {
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
+  max-height: 7rem;
+  overflow: auto;
+  margin-bottom: 0;
+}
