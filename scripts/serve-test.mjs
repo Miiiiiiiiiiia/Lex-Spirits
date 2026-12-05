@@ -2,7 +2,7 @@ import http from "node:http";
 import { readFile, stat } from "node:fs/promises";
 import { resolve, extname } from "node:path";
 const prefix = "/Lex-Spirits/";
-const root = resolve("dist");
+const root = resolve(process.env.LEX_PREVIEW_ROOT || "dist");
 const mime = {
   ".html": "text/html; charset=utf-8",
   ".js": "text/javascript",

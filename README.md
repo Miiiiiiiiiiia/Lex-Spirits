@@ -70,10 +70,10 @@ npm run test:e2e
 
 1. GitHub → 新儲存庫，名稱可用Lex-Spirits；先確認可見性與內容授權。
 2. 推送本專案後，在Settings → Pages選GitHub Actions。
-3. Actions → Build and deploy Lex Spirits → Run workflow。
+3. 第一次推送至main會自動觸發Build and deploy Lex Spirits；也可在Actions手動Run workflow。
 4. 工作流程會驗證、測試、以儲存庫名稱設定子路徑、建置並部署。部署後仍需驗證公開網址、安裝與離線。
 
-本次不會替你建立遠端、推送或發布。私人儲存庫Pages可用性與網站公開範圍取決於帳號方案及設定，私人儲存庫不等於私人網站。若部署使用者／組織根站，改將 `LEX_BASE_PATH` 設為 `/`；一般專案站用 `/儲存庫名稱/`。
+使用者已授權部署；目前程式碼已在本機提交，但GitHub整合缺少建立新儲存庫的權限，尚未推送或完成公開部署。私人儲存庫Pages可用性與網站公開範圍取決於帳號方案及設定，私人儲存庫不等於私人網站。若部署使用者／組織根站，改將 `LEX_BASE_PATH` 設為 `/`；一般專案站用 `/儲存庫名稱/`。
 
 ## 尚未完成
 

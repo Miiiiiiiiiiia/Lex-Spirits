@@ -1,5 +1,6 @@
 import { test, expect, type Page } from "@playwright/test";
 import { readFileSync, writeFileSync } from "node:fs";
+import { resolve } from "node:path";
 import type { Question } from "../../src/engine/schema";
 const bundledPack = {
   questions: JSON.parse(
@@ -324,7 +325,7 @@ test("content update preserves learning and archives old law, invalid packs stay
 test("PWA update notice activates a new scoped cache without losing saved answers", async ({
   page,
 }) => {
-  const path = new URL("../../dist/sw.js", import.meta.url);
+  const path = resolve(process.env.LEX_PREVIEW_ROOT || "dist", "sw.js");
   const original = readFileSync(path, "utf8");
   try {
     await page.goto("./");
