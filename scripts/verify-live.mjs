@@ -43,8 +43,15 @@ if (!script || !style) throw Error("Built JavaScript or CSS reference missing");
 await get(script[1], /javascript/);
 await get(style[1], /text\/css/);
 const manifest = JSON.parse(await get("manifest.webmanifest", /json|manifest/));
-if (manifest.short_name !== "Lex Spirits" || manifest.start_url !== "./")
+if (
+  manifest.short_name !== "法則精靈" ||
+  manifest.start_url !== "./" ||
+  manifest.scope !== "./" ||
+  manifest.display !== "standalone"
+)
   throw Error("Incorrect PWA manifest");
+for (const size of [192, 512])
+  await get(`assets/icon-cat-app-v3-${size}.png`, /image\/png/);
 const sw = await get("sw.js", /javascript/);
 if (sw.includes("__PRECACHE__") || sw.includes("__VERSION__"))
   throw Error("Unbuilt service worker template");
