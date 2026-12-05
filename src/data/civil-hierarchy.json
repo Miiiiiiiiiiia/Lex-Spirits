@@ -1,17 +1,104 @@
 {
- "id":"hierarchy.tw.civil.code",
- "sourceNote":"依使用者提供民法之編章節標題整理；目前未獨立核對官方版本。章節範圍包含增訂條文；刪除或未出題條文不計入可練條數。",
- "nodes":[
-  {"id":"subject.civil","parentId":null,"label":"民法（科目）","start":1,"end":1225},
-  {"id":"law.civil","parentId":"subject.civil","label":"民法（法規）","start":1,"end":1225},
-  {"id":"book.general","parentId":"law.civil","label":"第一編 總則","start":1,"end":152},
-  {"id":"book.obligations","parentId":"law.civil","label":"第二編 債","start":153,"end":756},
-  {"id":"book.property","parentId":"law.civil","label":"第三編 物權","start":757,"end":966},
-  {"id":"book.family","parentId":"law.civil","label":"第四編 親屬","start":967,"end":1137},
-  {"id":"book.succession","parentId":"law.civil","label":"第五編 繼承","start":1138,"end":1225},
-  {"id":"obligations.general","parentId":"book.obligations","label":"第一章 通則","start":153,"end":344},
-  {"id":"obligations.sources","parentId":"obligations.general","label":"第一節 債之發生","start":153,"end":198},
-  {"id":"obligations.tort","parentId":"obligations.sources","label":"第五款 侵權行為","start":184,"end":198},
-  {"id":"obligations.object","parentId":"obligations.general","label":"第二節 債之標的","start":199,"end":218}
- ]
+  "id": "hierarchy.tw.civil.code",
+  "sourceNote": "依使用者提供民法之編章節標題整理；目前未獨立核對官方版本。章節範圍包含增訂條文；刪除或未出題條文不計入可練條數。",
+  "nodes": [
+    {
+      "id": "subject.civil",
+      "parentId": null,
+      "label": "民法（科目）",
+      "start": 1,
+      "end": 1225
+    },
+    {
+      "id": "law.civil",
+      "parentId": "subject.civil",
+      "label": "民法（法規）",
+      "start": 1,
+      "end": 1225
+    },
+    {
+      "id": "book.general",
+      "parentId": "law.civil",
+      "label": "第一編 總則",
+      "start": 1,
+      "end": 152
+    },
+    {
+      "id": "book.obligations",
+      "parentId": "law.civil",
+      "label": "第二編 債",
+      "start": 153,
+      "end": 756
+    },
+    {
+      "id": "book.property",
+      "parentId": "law.civil",
+      "label": "第三編 物權",
+      "start": 757,
+      "end": 966
+    },
+    {
+      "id": "book.family",
+      "parentId": "law.civil",
+      "label": "第四編 親屬",
+      "start": 967,
+      "end": 1137
+    },
+    {
+      "id": "book.succession",
+      "parentId": "law.civil",
+      "label": "第五編 繼承",
+      "start": 1138,
+      "end": 1225
+    },
+    {
+      "id": "obligations.general",
+      "parentId": "book.obligations",
+      "label": "第一章 通則",
+      "start": 153,
+      "end": 344
+    },
+    {
+      "id": "obligations.sources",
+      "parentId": "obligations.general",
+      "label": "第一節 債之發生",
+      "start": 153,
+      "end": 198
+    },
+    {
+      "id": "obligations.tort",
+      "parentId": "obligations.sources",
+      "label": "第五款 侵權行為",
+      "start": 184,
+      "end": 198
+    },
+    {
+      "id": "obligations.object",
+      "parentId": "obligations.general",
+      "label": "第二節 債之標的",
+      "start": 199,
+      "end": 218
+    },
+    {
+      "id": "general.rules",
+      "parentId": "book.general",
+      "label": "第一章 法例",
+      "start": 1,
+      "end": 5
+    },
+    {
+      "id": "general.persons",
+      "parentId": "book.general",
+      "label": "第二章 人",
+      "start": 6,
+      "end": 65
+    },
+    {
+      "id": "general.natural-person",
+      "parentId": "general.persons",
+      "label": "第一節 自然人",
+      "start": 6,
+      "end": 24
+    }
+  ]
 }

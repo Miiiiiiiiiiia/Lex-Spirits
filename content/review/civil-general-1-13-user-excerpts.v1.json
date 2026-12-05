@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "id": "source.user-provided.civil.general.1-13.v1",
+  "provenance": "user-provided",
+  "archiveScope": "selected-target-excerpts-only",
+  "normalization": "取自使用者先前提供民法全文；僅保存第1至13條摘錄，合併排版換行，項次另存。",
+  "officialVerified": false,
+  "legalReviewed": false,
+  "reportedLawRevision": "2026-08-17",
+  "articles": [
+    {
+      "statuteId": "tw.civil.code.art1",
+      "articleKey": "1",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art1.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "民事，法律所未規定者，依習慣；無習慣者，依法理。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art2",
+      "articleKey": "2",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art2.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "民事所適用之習慣，以不背於公共秩序或善良風俗者為限。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art3",
+      "articleKey": "3",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art3.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "依法律之規定，有使用文字之必要者，得不由本人自寫，但必須親自簽名。"
+        },
+        {
+          "id": "tw.civil.code.art3.p2",
+          "paragraph": 2,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "如有用印章代簽名者，其蓋章與簽名生同等之效力。"
+        },
+        {
+          "id": "tw.civil.code.art3.p3",
+          "paragraph": 3,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "如以指印、十字或其他符號代簽名者，在文件上，經二人簽名證明，亦與簽名生同等之效力。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art4",
+      "articleKey": "4",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art4.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "關於一定之數量，同時以文字及號碼表示者，其文字與號碼有不符合時，如法院不能決定何者為當事人之原意，應以文字為準。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art5",
+      "articleKey": "5",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art5.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "關於一定之數量，以文字或號碼為數次之表示者，其表示有不符合時，如法院不能決定何者為當事人之原意，應以最低額為準。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art6",
+      "articleKey": "6",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art6.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "人之權利能力，始於出生，終於死亡。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art7",
+      "articleKey": "7",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art7.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "胎兒以將來非死產者為限，關於其個人利益之保護，視為既已出生。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art8",
+      "articleKey": "8",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art8.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "失蹤人失蹤滿七年後，法院得因利害關係人或檢察官之聲請，為死亡之宣告。"
+        },
+        {
+          "id": "tw.civil.code.art8.p2",
+          "paragraph": 2,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "失蹤人為八十歲以上者，得於失蹤滿三年後，為死亡之宣告。"
+        },
+        {
+          "id": "tw.civil.code.art8.p3",
+          "paragraph": 3,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "失蹤人為遭遇特別災難者，得於特別災難終了滿一年後，為死亡之宣告。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art9",
+      "articleKey": "9",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art9.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "受死亡宣告者，以判決內所確定死亡之時，推定其為死亡。"
+        },
+        {
+          "id": "tw.civil.code.art9.p2",
+          "paragraph": 2,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "前項死亡之時，應為前條各項所定期間最後日終止之時。但有反證者，不在此限。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art10",
+      "articleKey": "10",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art10.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "失蹤人失蹤後，未受死亡宣告前，其財產之管理，除其他法律另有規定者外，依家事事件法之規定。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art11",
+      "articleKey": "11",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art11.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "二人以上同時遇難，不能證明其死亡之先後時，推定其為同時死亡。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art12",
+      "articleKey": "12",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art12.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "滿十八歲為成年。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art13",
+      "articleKey": "13",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "paragraphs": [
+        {
+          "id": "tw.civil.code.art13.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "未滿七歲之未成年人，無行為能力。"
+        },
+        {
+          "id": "tw.civil.code.art13.p2",
+          "paragraph": 2,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "滿七歲以上之未成年人，有限制行為能力。"
+        }
+      ]
+    }
+  ]
+}

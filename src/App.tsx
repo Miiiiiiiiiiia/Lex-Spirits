@@ -509,7 +509,12 @@ export default function App() {
               ))}
             </div>
             <p className="notice">
-              正式題庫已開放26條、63題。來源為使用者提供並指定發布，尚未完成獨立官方查核與專業法律審查。
+              正式題庫已開放{state.content.statutes.length}條、
+              {
+                state.content.questions.filter((q) => q.mode === "formal")
+                  .length
+              }
+              題。來源為使用者提供並指定發布，尚未完成獨立官方查核與專業法律審查。
             </p>
           </section>
         )}

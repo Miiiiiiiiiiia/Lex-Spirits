@@ -1,0 +1,2366 @@
+{
+  "statutes": [
+    {
+      "id": "tw.civil.code.art1",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.general",
+      "articleLabel": "第1條",
+      "number": 1,
+      "suffix": null,
+      "title": "法律適用順序",
+      "version": "general-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=1",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art1.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "民事，法律所未規定者，依習慣；無習慣者，依法理。"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art2",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.general",
+      "articleLabel": "第2條",
+      "number": 2,
+      "suffix": null,
+      "title": "習慣的適用限制",
+      "version": "general-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=2",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art2.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "民事所適用之習慣，以不背於公共秩序或善良風俗者為限。"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art3",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.general",
+      "articleLabel": "第3條",
+      "number": 3,
+      "suffix": null,
+      "title": "文字與簽名",
+      "version": "general-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=3",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art3.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "依法律之規定，有使用文字之必要者，得不由本人自寫，但必須親自簽名。"
+        },
+        {
+          "id": "tw.civil.code.art3.p2",
+          "paragraph": 2,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "如有用印章代簽名者，其蓋章與簽名生同等之效力。"
+        },
+        {
+          "id": "tw.civil.code.art3.p3",
+          "paragraph": 3,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "如以指印、十字或其他符號代簽名者，在文件上，經二人簽名證明，亦與簽名生同等之效力。"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art4",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.general",
+      "articleLabel": "第4條",
+      "number": 4,
+      "suffix": null,
+      "title": "文字與號碼不符",
+      "version": "general-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=4",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art4.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "關於一定之數量，同時以文字及號碼表示者，其文字與號碼有不符合時，如法院不能決定何者為當事人之原意，應以文字為準。"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art5",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.general",
+      "articleLabel": "第5條",
+      "number": 5,
+      "suffix": null,
+      "title": "數次數量表示不符",
+      "version": "general-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=5",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art5.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "關於一定之數量，以文字或號碼為數次之表示者，其表示有不符合時，如法院不能決定何者為當事人之原意，應以最低額為準。"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art6",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.general",
+      "articleLabel": "第6條",
+      "number": 6,
+      "suffix": null,
+      "title": "權利能力的始終",
+      "version": "general-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=6",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art6.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "人之權利能力，始於出生，終於死亡。"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art7",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.general",
+      "articleLabel": "第7條",
+      "number": 7,
+      "suffix": null,
+      "title": "胎兒利益保護",
+      "version": "general-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=7",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art7.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "胎兒以將來非死產者為限，關於其個人利益之保護，視為既已出生。"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art8",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.general",
+      "articleLabel": "第8條",
+      "number": 8,
+      "suffix": null,
+      "title": "死亡宣告期間",
+      "version": "general-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=8",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art8.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "失蹤人失蹤滿七年後，法院得因利害關係人或檢察官之聲請，為死亡之宣告。"
+        },
+        {
+          "id": "tw.civil.code.art8.p2",
+          "paragraph": 2,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "失蹤人為八十歲以上者，得於失蹤滿三年後，為死亡之宣告。"
+        },
+        {
+          "id": "tw.civil.code.art8.p3",
+          "paragraph": 3,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "失蹤人為遭遇特別災難者，得於特別災難終了滿一年後，為死亡之宣告。"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art9",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.general",
+      "articleLabel": "第9條",
+      "number": 9,
+      "suffix": null,
+      "title": "死亡時點的推定",
+      "version": "general-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=9",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art9.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "受死亡宣告者，以判決內所確定死亡之時，推定其為死亡。"
+        },
+        {
+          "id": "tw.civil.code.art9.p2",
+          "paragraph": 2,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "前項死亡之時，應為前條各項所定期間最後日終止之時。但有反證者，不在此限。"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art10",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.general",
+      "articleLabel": "第10條",
+      "number": 10,
+      "suffix": null,
+      "title": "失蹤人財產管理",
+      "version": "general-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=10",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art10.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "失蹤人失蹤後，未受死亡宣告前，其財產之管理，除其他法律另有規定者外，依家事事件法之規定。"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art11",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.general",
+      "articleLabel": "第11條",
+      "number": 11,
+      "suffix": null,
+      "title": "同時死亡推定",
+      "version": "general-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=11",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art11.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "二人以上同時遇難，不能證明其死亡之先後時，推定其為同時死亡。"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art12",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.general",
+      "articleLabel": "第12條",
+      "number": 12,
+      "suffix": null,
+      "title": "成年年齡",
+      "version": "general-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=12",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art12.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "滿十八歲為成年。"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "tw.civil.code.art13",
+      "lawId": "tw.civil.code",
+      "chapterId": "tw.civil.general",
+      "articleLabel": "第13條",
+      "number": 13,
+      "suffix": null,
+      "title": "未成年人的行為能力",
+      "version": "general-excerpt-v1",
+      "legalStatus": "effective-unverified",
+      "reviewStatus": "user-authorized",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=13",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "nodes": [
+        {
+          "id": "tw.civil.code.art13.p1",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "未滿七歲之未成年人，無行為能力。"
+        },
+        {
+          "id": "tw.civil.code.art13.p2",
+          "paragraph": 2,
+          "item": null,
+          "subitem": null,
+          "segment": "whole",
+          "kind": "statute-transcription",
+          "text": "滿七歲以上之未成年人，有限制行為能力。"
+        }
+      ],
+      "references": []
+    }
+  ],
+  "knowledgePoints": [
+    {
+      "id": "kp.civil.1.p1.text",
+      "statuteId": "tw.civil.code.art1",
+      "nodeId": "tw.civil.code.art1.p1",
+      "chapterId": "tw.civil.general",
+      "title": "第1條第1項：法律適用順序",
+      "kind": "teaching-summary",
+      "summary": "依提供原文辨認「法律、習慣、法理」。本題僅測條文文字與條件，不替代個案適用判斷。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.2.p1.text",
+      "statuteId": "tw.civil.code.art2",
+      "nodeId": "tw.civil.code.art2.p1",
+      "chapterId": "tw.civil.general",
+      "title": "第2條第1項：習慣的適用限制",
+      "kind": "teaching-summary",
+      "summary": "依提供原文辨認「公共秩序、善良風俗」。本題僅測條文文字與條件，不替代個案適用判斷。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.3.p1.text",
+      "statuteId": "tw.civil.code.art3",
+      "nodeId": "tw.civil.code.art3.p1",
+      "chapterId": "tw.civil.general",
+      "title": "第3條第1項：文字與簽名",
+      "kind": "teaching-summary",
+      "summary": "依提供原文辨認「本人自寫、親自簽名」。本題僅測條文文字與條件，不替代個案適用判斷。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.3.p2.text",
+      "statuteId": "tw.civil.code.art3",
+      "nodeId": "tw.civil.code.art3.p2",
+      "chapterId": "tw.civil.general",
+      "title": "第3條第2項：文字與簽名",
+      "kind": "teaching-summary",
+      "summary": "依提供原文辨認「印章、同等」。本題僅測條文文字與條件，不替代個案適用判斷。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.3.p3.text",
+      "statuteId": "tw.civil.code.art3",
+      "nodeId": "tw.civil.code.art3.p3",
+      "chapterId": "tw.civil.general",
+      "title": "第3條第3項：文字與簽名",
+      "kind": "teaching-summary",
+      "summary": "依提供原文辨認「二人、簽名證明」。本題僅測條文文字與條件，不替代個案適用判斷。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.4.p1.text",
+      "statuteId": "tw.civil.code.art4",
+      "nodeId": "tw.civil.code.art4.p1",
+      "chapterId": "tw.civil.general",
+      "title": "第4條第1項：文字與號碼不符",
+      "kind": "teaching-summary",
+      "summary": "依提供原文辨認「當事人之原意、文字」。本題僅測條文文字與條件，不替代個案適用判斷。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.5.p1.text",
+      "statuteId": "tw.civil.code.art5",
+      "nodeId": "tw.civil.code.art5.p1",
+      "chapterId": "tw.civil.general",
+      "title": "第5條第1項：數次數量表示不符",
+      "kind": "teaching-summary",
+      "summary": "依提供原文辨認「當事人之原意、最低額」。本題僅測條文文字與條件，不替代個案適用判斷。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.6.p1.text",
+      "statuteId": "tw.civil.code.art6",
+      "nodeId": "tw.civil.code.art6.p1",
+      "chapterId": "tw.civil.general",
+      "title": "第6條第1項：權利能力的始終",
+      "kind": "teaching-summary",
+      "summary": "依提供原文辨認「出生、死亡」。本題僅測條文文字與條件，不替代個案適用判斷。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.7.p1.text",
+      "statuteId": "tw.civil.code.art7",
+      "nodeId": "tw.civil.code.art7.p1",
+      "chapterId": "tw.civil.general",
+      "title": "第7條第1項：胎兒利益保護",
+      "kind": "teaching-summary",
+      "summary": "依提供原文辨認「將來非死產者、個人利益」。本題僅測條文文字與條件，不替代個案適用判斷。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.8.p1.text",
+      "statuteId": "tw.civil.code.art8",
+      "nodeId": "tw.civil.code.art8.p1",
+      "chapterId": "tw.civil.general",
+      "title": "第8條第1項：死亡宣告期間",
+      "kind": "teaching-summary",
+      "summary": "依提供原文辨認「七年、聲請」。本題僅測條文文字與條件，不替代個案適用判斷。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.8.p2.text",
+      "statuteId": "tw.civil.code.art8",
+      "nodeId": "tw.civil.code.art8.p2",
+      "chapterId": "tw.civil.general",
+      "title": "第8條第2項：死亡宣告期間",
+      "kind": "teaching-summary",
+      "summary": "依提供原文辨認「八十歲、三年」。本題僅測條文文字與條件，不替代個案適用判斷。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.8.p3.text",
+      "statuteId": "tw.civil.code.art8",
+      "nodeId": "tw.civil.code.art8.p3",
+      "chapterId": "tw.civil.general",
+      "title": "第8條第3項：死亡宣告期間",
+      "kind": "teaching-summary",
+      "summary": "依提供原文辨認「特別災難終了、一年」。本題僅測條文文字與條件，不替代個案適用判斷。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.9.p1.text",
+      "statuteId": "tw.civil.code.art9",
+      "nodeId": "tw.civil.code.art9.p1",
+      "chapterId": "tw.civil.general",
+      "title": "第9條第1項：死亡時點的推定",
+      "kind": "teaching-summary",
+      "summary": "依提供原文辨認「判決內、推定」。本題僅測條文文字與條件，不替代個案適用判斷。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.9.p2.text",
+      "statuteId": "tw.civil.code.art9",
+      "nodeId": "tw.civil.code.art9.p2",
+      "chapterId": "tw.civil.general",
+      "title": "第9條第2項：死亡時點的推定",
+      "kind": "teaching-summary",
+      "summary": "依提供原文辨認「最後日終止、反證」。本題僅測條文文字與條件，不替代個案適用判斷。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.10.p1.text",
+      "statuteId": "tw.civil.code.art10",
+      "nodeId": "tw.civil.code.art10.p1",
+      "chapterId": "tw.civil.general",
+      "title": "第10條第1項：失蹤人財產管理",
+      "kind": "teaching-summary",
+      "summary": "依提供原文辨認「未受死亡宣告前、家事事件法」。本題僅測條文文字與條件，不替代個案適用判斷。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.11.p1.text",
+      "statuteId": "tw.civil.code.art11",
+      "nodeId": "tw.civil.code.art11.p1",
+      "chapterId": "tw.civil.general",
+      "title": "第11條第1項：同時死亡推定",
+      "kind": "teaching-summary",
+      "summary": "依提供原文辨認「不能證明、同時死亡」。本題僅測條文文字與條件，不替代個案適用判斷。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.12.p1.text",
+      "statuteId": "tw.civil.code.art12",
+      "nodeId": "tw.civil.code.art12.p1",
+      "chapterId": "tw.civil.general",
+      "title": "第12條第1項：成年年齡",
+      "kind": "teaching-summary",
+      "summary": "依提供原文辨認「十八歲」。本題僅測條文文字與條件，不替代個案適用判斷。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.13.p1.text",
+      "statuteId": "tw.civil.code.art13",
+      "nodeId": "tw.civil.code.art13.p1",
+      "chapterId": "tw.civil.general",
+      "title": "第13條第1項：未成年人的行為能力",
+      "kind": "teaching-summary",
+      "summary": "依提供原文辨認「未滿七歲、無行為能力」。本題僅測條文文字與條件，不替代個案適用判斷。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    },
+    {
+      "id": "kp.civil.13.p2.text",
+      "statuteId": "tw.civil.code.art13",
+      "nodeId": "tw.civil.code.art13.p2",
+      "chapterId": "tw.civil.general",
+      "title": "第13條第2項：未成年人的行為能力",
+      "kind": "teaching-summary",
+      "summary": "依提供原文辨認「滿七歲以上、限制行為能力」。本題僅測條文文字與條件，不替代個案適用判斷。",
+      "reviewStatus": "user-authorized",
+      "confusableIds": []
+    }
+  ],
+  "questions": [
+    {
+      "id": "q.civil.1.p1.text.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.1.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=1",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第1條第1項，補齊原文的關鍵用語。",
+      "explanation": "第1條第1項提供原文：民事，法律所未規定者，依習慣；無習慣者，依法理。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "民事，",
+        "所未規定者，依習慣；無習慣者，依法理。"
+      ],
+      "choices": [
+        "判決",
+        "學說",
+        "法律",
+        "命令"
+      ],
+      "acceptedAnswers": [
+        [
+          "法律"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.1.p1.text.multi",
+      "type": "multi",
+      "knowledgePointIds": [
+        "kp.civil.1.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=1",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第1條第1項，依序填回原文中的用語與條件。",
+      "explanation": "第1條第1項提供原文：民事，法律所未規定者，依習慣；無習慣者，依法理。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "民事，",
+        "所未規定者，依",
+        "；無習慣者，依",
+        "。"
+      ],
+      "choices": [
+        "法理",
+        "命令",
+        "判決",
+        "學說",
+        "法律",
+        "習慣"
+      ],
+      "acceptedAnswers": [
+        [
+          "法律"
+        ],
+        [
+          "習慣"
+        ],
+        [
+          "法理"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.2.p1.text.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.2.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=2",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第2條第1項，補齊原文的關鍵用語。",
+      "explanation": "第2條第1項提供原文：民事所適用之習慣，以不背於公共秩序或善良風俗者為限。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "民事所適用之習慣，以不背於",
+        "或善良風俗者為限。"
+      ],
+      "choices": [
+        "公共秩序",
+        "當事人偏好",
+        "交易價格"
+      ],
+      "acceptedAnswers": [
+        [
+          "公共秩序"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.2.p1.text.multi",
+      "type": "multi",
+      "knowledgePointIds": [
+        "kp.civil.2.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=2",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第2條第1項，依序填回原文中的用語與條件。",
+      "explanation": "第2條第1項提供原文：民事所適用之習慣，以不背於公共秩序或善良風俗者為限。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "民事所適用之習慣，以不背於",
+        "或",
+        "者為限。"
+      ],
+      "choices": [
+        "交易價格",
+        "公共秩序",
+        "善良風俗",
+        "當事人偏好"
+      ],
+      "acceptedAnswers": [
+        [
+          "公共秩序"
+        ],
+        [
+          "善良風俗"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.3.p1.text.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.3.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=3",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第3條第1項，補齊原文的關鍵用語。",
+      "explanation": "第3條第1項提供原文：依法律之規定，有使用文字之必要者，得不由本人自寫，但必須親自簽名。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "依法律之規定，有使用文字之必要者，得不由",
+        "，但必須親自簽名。"
+      ],
+      "choices": [
+        "本人朗讀",
+        "親自保管",
+        "本人自寫"
+      ],
+      "acceptedAnswers": [
+        [
+          "本人自寫"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.3.p1.text.multi",
+      "type": "multi",
+      "knowledgePointIds": [
+        "kp.civil.3.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=3",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第3條第1項，依序填回原文中的用語與條件。",
+      "explanation": "第3條第1項提供原文：依法律之規定，有使用文字之必要者，得不由本人自寫，但必須親自簽名。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "依法律之規定，有使用文字之必要者，得不由",
+        "，但必須",
+        "。"
+      ],
+      "choices": [
+        "本人自寫",
+        "親自簽名",
+        "本人朗讀",
+        "親自保管"
+      ],
+      "acceptedAnswers": [
+        [
+          "本人自寫"
+        ],
+        [
+          "親自簽名"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.3.p2.text.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.3.p2.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=3",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第3條第2項，補齊原文的關鍵用語。",
+      "explanation": "第3條第2項提供原文：如有用印章代簽名者，其蓋章與簽名生同等之效力。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "如有用",
+        "代簽名者，其蓋章與簽名生同等之效力。"
+      ],
+      "choices": [
+        "不同",
+        "印章",
+        "照片"
+      ],
+      "acceptedAnswers": [
+        [
+          "印章"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.3.p2.text.multi",
+      "type": "multi",
+      "knowledgePointIds": [
+        "kp.civil.3.p2.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=3",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第3條第2項，依序填回原文中的用語與條件。",
+      "explanation": "第3條第2項提供原文：如有用印章代簽名者，其蓋章與簽名生同等之效力。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "如有用",
+        "代簽名者，其蓋章與簽名生",
+        "之效力。"
+      ],
+      "choices": [
+        "同等",
+        "照片",
+        "不同",
+        "印章"
+      ],
+      "acceptedAnswers": [
+        [
+          "印章"
+        ],
+        [
+          "同等"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.3.p3.text.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.3.p3.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=3",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第3條第3項，補齊原文的關鍵用語。",
+      "explanation": "第3條第3項提供原文：如以指印、十字或其他符號代簽名者，在文件上，經二人簽名證明，亦與簽名生同等之效力。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "如以指印、十字或其他符號代簽名者，在文件上，經",
+        "簽名證明，亦與簽名生同等之效力。"
+      ],
+      "choices": [
+        "二人",
+        "一人",
+        "口頭同意"
+      ],
+      "acceptedAnswers": [
+        [
+          "二人"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.3.p3.text.multi",
+      "type": "multi",
+      "knowledgePointIds": [
+        "kp.civil.3.p3.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=3",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第3條第3項，依序填回原文中的用語與條件。",
+      "explanation": "第3條第3項提供原文：如以指印、十字或其他符號代簽名者，在文件上，經二人簽名證明，亦與簽名生同等之效力。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "如以指印、十字或其他符號代簽名者，在文件上，經",
+        "",
+        "，亦與簽名生同等之效力。"
+      ],
+      "choices": [
+        "一人",
+        "口頭同意",
+        "二人",
+        "簽名證明"
+      ],
+      "acceptedAnswers": [
+        [
+          "二人"
+        ],
+        [
+          "簽名證明"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.4.p1.text.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.4.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=4",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第4條第1項，補齊原文的關鍵用語。",
+      "explanation": "第4條第1項提供原文：關於一定之數量，同時以文字及號碼表示者，其文字與號碼有不符合時，如法院不能決定何者為當事人之原意，應以文字為準。 注意：適用本條文字優先或最低額規則，須保留「法院不能決定當事人原意」的前提。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "關於一定之數量，同時以文字及號碼表示者，其文字與號碼有不符合時，如法院不能決定何者為",
+        "，應以文字為準。"
+      ],
+      "choices": [
+        "號碼",
+        "當事人之原意",
+        "受領人之利益"
+      ],
+      "acceptedAnswers": [
+        [
+          "當事人之原意"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.4.p1.text.multi",
+      "type": "multi",
+      "knowledgePointIds": [
+        "kp.civil.4.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=4",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第4條第1項，依序填回原文中的用語與條件。",
+      "explanation": "第4條第1項提供原文：關於一定之數量，同時以文字及號碼表示者，其文字與號碼有不符合時，如法院不能決定何者為當事人之原意，應以文字為準。 注意：適用本條文字優先或最低額規則，須保留「法院不能決定當事人原意」的前提。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "關於一定之數量，同時以文字及號碼表示者，其文字與號碼有不符合時，如法院不能決定何者為",
+        "，應以",
+        "為準。"
+      ],
+      "choices": [
+        "文字",
+        "受領人之利益",
+        "號碼",
+        "當事人之原意"
+      ],
+      "acceptedAnswers": [
+        [
+          "當事人之原意"
+        ],
+        [
+          "文字"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.5.p1.text.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.5.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=5",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第5條第1項，補齊原文的關鍵用語。",
+      "explanation": "第5條第1項提供原文：關於一定之數量，以文字或號碼為數次之表示者，其表示有不符合時，如法院不能決定何者為當事人之原意，應以最低額為準。 注意：適用本條文字優先或最低額規則，須保留「法院不能決定當事人原意」的前提。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "關於一定之數量，以文字或號碼為數次之表示者，其表示有不符合時，如法院不能決定何者為",
+        "，應以最低額為準。"
+      ],
+      "choices": [
+        "當事人之原意",
+        "表意人之年齡",
+        "最高額"
+      ],
+      "acceptedAnswers": [
+        [
+          "當事人之原意"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.5.p1.text.multi",
+      "type": "multi",
+      "knowledgePointIds": [
+        "kp.civil.5.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=5",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第5條第1項，依序填回原文中的用語與條件。",
+      "explanation": "第5條第1項提供原文：關於一定之數量，以文字或號碼為數次之表示者，其表示有不符合時，如法院不能決定何者為當事人之原意，應以最低額為準。 注意：適用本條文字優先或最低額規則，須保留「法院不能決定當事人原意」的前提。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "關於一定之數量，以文字或號碼為數次之表示者，其表示有不符合時，如法院不能決定何者為",
+        "，應以",
+        "為準。"
+      ],
+      "choices": [
+        "表意人之年齡",
+        "最高額",
+        "當事人之原意",
+        "最低額"
+      ],
+      "acceptedAnswers": [
+        [
+          "當事人之原意"
+        ],
+        [
+          "最低額"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.6.p1.text.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.6.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=6",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第6條第1項，補齊原文的關鍵用語。",
+      "explanation": "第6條第1項提供原文：人之權利能力，始於出生，終於死亡。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "人之權利能力，始於",
+        "，終於死亡。"
+      ],
+      "choices": [
+        "成年",
+        "失蹤",
+        "出生"
+      ],
+      "acceptedAnswers": [
+        [
+          "出生"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.6.p1.text.multi",
+      "type": "multi",
+      "knowledgePointIds": [
+        "kp.civil.6.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=6",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第6條第1項，依序填回原文中的用語與條件。",
+      "explanation": "第6條第1項提供原文：人之權利能力，始於出生，終於死亡。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "人之權利能力，始於",
+        "，終於",
+        "。"
+      ],
+      "choices": [
+        "失蹤",
+        "出生",
+        "死亡",
+        "成年"
+      ],
+      "acceptedAnswers": [
+        [
+          "出生"
+        ],
+        [
+          "死亡"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.7.p1.text.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.7.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=7",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第7條第1項，補齊原文的關鍵用語。",
+      "explanation": "第7條第1項提供原文：胎兒以將來非死產者為限，關於其個人利益之保護，視為既已出生。 注意：「將來非死產」及「個人利益之保護」都是原文限制。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "胎兒以",
+        "為限，關於其個人利益之保護，視為既已出生。"
+      ],
+      "choices": [
+        "他人利益",
+        "將來非死產者",
+        "胎兒之性別"
+      ],
+      "acceptedAnswers": [
+        [
+          "將來非死產者"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.7.p1.text.multi",
+      "type": "multi",
+      "knowledgePointIds": [
+        "kp.civil.7.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=7",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第7條第1項，依序填回原文中的用語與條件。",
+      "explanation": "第7條第1項提供原文：胎兒以將來非死產者為限，關於其個人利益之保護，視為既已出生。 注意：「將來非死產」及「個人利益之保護」都是原文限制。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "胎兒以",
+        "為限，關於其",
+        "之保護，視為既已出生。"
+      ],
+      "choices": [
+        "將來非死產者",
+        "個人利益",
+        "胎兒之性別",
+        "他人利益"
+      ],
+      "acceptedAnswers": [
+        [
+          "將來非死產者"
+        ],
+        [
+          "個人利益"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.8.p1.text.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.8.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=8",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第8條第1項，補齊原文的關鍵用語。",
+      "explanation": "第8條第1項提供原文：失蹤人失蹤滿七年後，法院得因利害關係人或檢察官之聲請，為死亡之宣告。 注意：本題只問這一項期間，不混用其他項的年齡、災難或起算條件。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "失蹤人失蹤滿",
+        "後，法院得因利害關係人或檢察官之聲請，為死亡之宣告。"
+      ],
+      "choices": [
+        "七年",
+        "三年",
+        "同意"
+      ],
+      "acceptedAnswers": [
+        [
+          "七年"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.8.p1.text.multi",
+      "type": "multi",
+      "knowledgePointIds": [
+        "kp.civil.8.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=8",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第8條第1項，依序填回原文中的用語與條件。",
+      "explanation": "第8條第1項提供原文：失蹤人失蹤滿七年後，法院得因利害關係人或檢察官之聲請，為死亡之宣告。 注意：本題只問這一項期間，不混用其他項的年齡、災難或起算條件。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "失蹤人失蹤滿",
+        "後，法院得因利害關係人或檢察官之",
+        "，為死亡之宣告。"
+      ],
+      "choices": [
+        "聲請",
+        "三年",
+        "同意",
+        "七年"
+      ],
+      "acceptedAnswers": [
+        [
+          "七年"
+        ],
+        [
+          "聲請"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.8.p2.text.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.8.p2.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=8",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第8條第2項，補齊原文的關鍵用語。",
+      "explanation": "第8條第2項提供原文：失蹤人為八十歲以上者，得於失蹤滿三年後，為死亡之宣告。 注意：本題只問這一項期間，不混用其他項的年齡、災難或起算條件。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "失蹤人為",
+        "以上者，得於失蹤滿三年後，為死亡之宣告。"
+      ],
+      "choices": [
+        "七十歲",
+        "七年",
+        "八十歲"
+      ],
+      "acceptedAnswers": [
+        [
+          "八十歲"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.8.p2.text.multi",
+      "type": "multi",
+      "knowledgePointIds": [
+        "kp.civil.8.p2.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=8",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第8條第2項，依序填回原文中的用語與條件。",
+      "explanation": "第8條第2項提供原文：失蹤人為八十歲以上者，得於失蹤滿三年後，為死亡之宣告。 注意：本題只問這一項期間，不混用其他項的年齡、災難或起算條件。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "失蹤人為",
+        "以上者，得於失蹤滿",
+        "後，為死亡之宣告。"
+      ],
+      "choices": [
+        "七十歲",
+        "七年",
+        "八十歲",
+        "三年"
+      ],
+      "acceptedAnswers": [
+        [
+          "八十歲"
+        ],
+        [
+          "三年"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.8.p3.text.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.8.p3.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=8",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第8條第3項，補齊原文的關鍵用語。",
+      "explanation": "第8條第3項提供原文：失蹤人為遭遇特別災難者，得於特別災難終了滿一年後，為死亡之宣告。 注意：本題只問這一項期間，不混用其他項的年齡、災難或起算條件。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "失蹤人為遭遇特別災難者，得於",
+        "滿一年後，為死亡之宣告。"
+      ],
+      "choices": [
+        "三年",
+        "特別災難終了",
+        "特別災難發生"
+      ],
+      "acceptedAnswers": [
+        [
+          "特別災難終了"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.8.p3.text.multi",
+      "type": "multi",
+      "knowledgePointIds": [
+        "kp.civil.8.p3.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=8",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第8條第3項，依序填回原文中的用語與條件。",
+      "explanation": "第8條第3項提供原文：失蹤人為遭遇特別災難者，得於特別災難終了滿一年後，為死亡之宣告。 注意：本題只問這一項期間，不混用其他項的年齡、災難或起算條件。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "失蹤人為遭遇特別災難者，得於",
+        "滿",
+        "後，為死亡之宣告。"
+      ],
+      "choices": [
+        "三年",
+        "特別災難終了",
+        "一年",
+        "特別災難發生"
+      ],
+      "acceptedAnswers": [
+        [
+          "特別災難終了"
+        ],
+        [
+          "一年"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.9.p1.text.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.9.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=9",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第9條第1項，補齊原文的關鍵用語。",
+      "explanation": "第9條第1項提供原文：受死亡宣告者，以判決內所確定死亡之時，推定其為死亡。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "受死亡宣告者，以",
+        "所確定死亡之時，推定其為死亡。"
+      ],
+      "choices": [
+        "聲請書內",
+        "視為",
+        "判決內"
+      ],
+      "acceptedAnswers": [
+        [
+          "判決內"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.9.p1.text.multi",
+      "type": "multi",
+      "knowledgePointIds": [
+        "kp.civil.9.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=9",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第9條第1項，依序填回原文中的用語與條件。",
+      "explanation": "第9條第1項提供原文：受死亡宣告者，以判決內所確定死亡之時，推定其為死亡。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "受死亡宣告者，以",
+        "所確定死亡之時，",
+        "其為死亡。"
+      ],
+      "choices": [
+        "聲請書內",
+        "視為",
+        "判決內",
+        "推定"
+      ],
+      "acceptedAnswers": [
+        [
+          "判決內"
+        ],
+        [
+          "推定"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.9.p2.text.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.9.p2.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=9",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第9條第2項，補齊原文的關鍵用語。",
+      "explanation": "第9條第2項提供原文：前項死亡之時，應為前條各項所定期間最後日終止之時。但有反證者，不在此限。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "前項死亡之時，應為前條各項所定期間",
+        "之時。但有反證者，不在此限。"
+      ],
+      "choices": [
+        "聲請",
+        "最後日終止",
+        "第一日開始"
+      ],
+      "acceptedAnswers": [
+        [
+          "最後日終止"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.9.p2.text.multi",
+      "type": "multi",
+      "knowledgePointIds": [
+        "kp.civil.9.p2.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=9",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第9條第2項，依序填回原文中的用語與條件。",
+      "explanation": "第9條第2項提供原文：前項死亡之時，應為前條各項所定期間最後日終止之時。但有反證者，不在此限。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "前項死亡之時，應為前條各項所定期間",
+        "之時。但有",
+        "者，不在此限。"
+      ],
+      "choices": [
+        "聲請",
+        "最後日終止",
+        "反證",
+        "第一日開始"
+      ],
+      "acceptedAnswers": [
+        [
+          "最後日終止"
+        ],
+        [
+          "反證"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.10.p1.text.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.10.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=10",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第10條第1項，補齊原文的關鍵用語。",
+      "explanation": "第10條第1項提供原文：失蹤人失蹤後，未受死亡宣告前，其財產之管理，除其他法律另有規定者外，依家事事件法之規定。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "失蹤人失蹤後，",
+        "，其財產之管理，除其他法律另有規定者外，依家事事件法之規定。"
+      ],
+      "choices": [
+        "刑事訴訟法",
+        "未受死亡宣告前",
+        "受死亡宣告後"
+      ],
+      "acceptedAnswers": [
+        [
+          "未受死亡宣告前"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.10.p1.text.multi",
+      "type": "multi",
+      "knowledgePointIds": [
+        "kp.civil.10.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=10",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第10條第1項，依序填回原文中的用語與條件。",
+      "explanation": "第10條第1項提供原文：失蹤人失蹤後，未受死亡宣告前，其財產之管理，除其他法律另有規定者外，依家事事件法之規定。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "失蹤人失蹤後，",
+        "，其財產之管理，除其他法律另有規定者外，依",
+        "之規定。"
+      ],
+      "choices": [
+        "刑事訴訟法",
+        "未受死亡宣告前",
+        "家事事件法",
+        "受死亡宣告後"
+      ],
+      "acceptedAnswers": [
+        [
+          "未受死亡宣告前"
+        ],
+        [
+          "家事事件法"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.11.p1.text.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.11.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=11",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第11條第1項，補齊原文的關鍵用語。",
+      "explanation": "第11條第1項提供原文：二人以上同時遇難，不能證明其死亡之先後時，推定其為同時死亡。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "二人以上同時遇難，",
+        "其死亡之先後時，推定其為同時死亡。"
+      ],
+      "choices": [
+        "不能證明",
+        "已能證明",
+        "依年齡死亡"
+      ],
+      "acceptedAnswers": [
+        [
+          "不能證明"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.11.p1.text.multi",
+      "type": "multi",
+      "knowledgePointIds": [
+        "kp.civil.11.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=11",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第11條第1項，依序填回原文中的用語與條件。",
+      "explanation": "第11條第1項提供原文：二人以上同時遇難，不能證明其死亡之先後時，推定其為同時死亡。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "二人以上同時遇難，",
+        "其死亡之先後時，推定其為",
+        "。"
+      ],
+      "choices": [
+        "不能證明",
+        "同時死亡",
+        "已能證明",
+        "依年齡死亡"
+      ],
+      "acceptedAnswers": [
+        [
+          "不能證明"
+        ],
+        [
+          "同時死亡"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.12.p1.text.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.12.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=12",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第12條第1項，補齊原文的關鍵用語。",
+      "explanation": "第12條第1項提供原文：滿十八歲為成年。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "滿",
+        "為成年。"
+      ],
+      "choices": [
+        "二十歲",
+        "十六歲",
+        "十八歲"
+      ],
+      "acceptedAnswers": [
+        [
+          "十八歲"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.13.p1.text.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.13.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=13",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第13條第1項，補齊原文的關鍵用語。",
+      "explanation": "第13條第1項提供原文：未滿七歲之未成年人，無行為能力。 注意：條文的主體仍是「未成年人」，不能把滿七歲以上所有人都說成限制行為能力。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "",
+        "之未成年人，無行為能力。"
+      ],
+      "choices": [
+        "限制行為能力",
+        "未滿七歲",
+        "已滿七歲"
+      ],
+      "acceptedAnswers": [
+        [
+          "未滿七歲"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.13.p1.text.multi",
+      "type": "multi",
+      "knowledgePointIds": [
+        "kp.civil.13.p1.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=13",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第13條第1項，依序填回原文中的用語與條件。",
+      "explanation": "第13條第1項提供原文：未滿七歲之未成年人，無行為能力。 注意：條文的主體仍是「未成年人」，不能把滿七歲以上所有人都說成限制行為能力。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "",
+        "之未成年人，",
+        "。"
+      ],
+      "choices": [
+        "已滿七歲",
+        "限制行為能力",
+        "未滿七歲",
+        "無行為能力"
+      ],
+      "acceptedAnswers": [
+        [
+          "未滿七歲"
+        ],
+        [
+          "無行為能力"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.13.p2.text.single",
+      "type": "single",
+      "knowledgePointIds": [
+        "kp.civil.13.p2.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=13",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第13條第2項，補齊原文的關鍵用語。",
+      "explanation": "第13條第2項提供原文：滿七歲以上之未成年人，有限制行為能力。 注意：條文的主體仍是「未成年人」，不能把滿七歲以上所有人都說成限制行為能力。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "",
+        "之未成年人，有限制行為能力。"
+      ],
+      "choices": [
+        "滿七歲以上",
+        "未滿七歲",
+        "完全行為能力"
+      ],
+      "acceptedAnswers": [
+        [
+          "滿七歲以上"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    },
+    {
+      "id": "q.civil.13.p2.text.multi",
+      "type": "multi",
+      "knowledgePointIds": [
+        "kp.civil.13.p2.text"
+      ],
+      "chapterId": "tw.civil.general",
+      "reviewStatus": "user-authorized",
+      "mode": "formal",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=13",
+        "version": "使用者提供之民法第1至13條摘錄v1；整部法規所報修正日2026-08-17",
+        "amendedAt": null,
+        "checkedAt": null,
+        "verification": "user-provided-unverified",
+        "note": "依使用者擴充整部民法並逐條建立題目的指示製作；尚未獨立核對官方版本或完成專業法律審查。"
+      },
+      "releaseApproval": {
+        "basis": "explicit-user-instruction",
+        "instruction": "開始逐條建立題目",
+        "sourceId": "source.user-provided.civil.general.1-13.v1"
+      },
+      "prompt": "依所提供民法第13條第2項，依序填回原文中的用語與條件。",
+      "explanation": "第13條第2項提供原文：滿七歲以上之未成年人，有限制行為能力。 注意：條文的主體仍是「未成年人」，不能把滿七歲以上所有人都說成限制行為能力。",
+      "version": "general-excerpt-v1",
+      "segments": [
+        "",
+        "之未成年人，有",
+        "。"
+      ],
+      "choices": [
+        "完全行為能力",
+        "滿七歲以上",
+        "限制行為能力",
+        "未滿七歲"
+      ],
+      "acceptedAnswers": [
+        [
+          "滿七歲以上"
+        ],
+        [
+          "限制行為能力"
+        ]
+      ],
+      "hint": "保留題幹的條件，依提供原文作答。"
+    }
+  ]
+}

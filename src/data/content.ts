@@ -1,3 +1,4 @@
+import general from "./general-1-13-content.json";
 import released from "./released-content.json";
 import catalog from "./catalog.json";
 import statutes from "./statutes.json";
@@ -16,15 +17,16 @@ export const demoPack = validatePack({
 export const bundledPack = validatePack({
   ...demoPack,
   id: "pack.tw.civil.release",
-  version: "0.2.0",
+  version: "0.3.0",
   catalog: {
     ...catalog,
     chapters: catalog.chapters.map((c) => ({
       ...c,
-      enabled: c.enabled || c.id === "tw.civil.damages",
+      enabled:
+        c.enabled || c.id === "tw.civil.damages" || c.id === "tw.civil.general",
     })),
   },
-  statutes: released.statutes.map((s) => ({
+  statutes: [...released.statutes, ...general.statutes].map((s) => ({
     ...s,
     nodes: [
       ...s.nodes,
@@ -37,6 +39,7 @@ export const bundledPack = validatePack({
       reviewStatus: "user-authorized",
     })),
     ...released.knowledgePoints,
+    ...general.knowledgePoints,
   ],
   questions: [
     ...demoPack.questions.map((q) => ({
@@ -47,6 +50,7 @@ export const bundledPack = validatePack({
       releaseApproval: released.statutes[0].releaseApproval,
     })),
     ...released.questions,
+    ...general.questions,
   ],
 });
 export function mergePack(

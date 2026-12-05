@@ -8,14 +8,23 @@ const bundledPack = {
       new URL("../../src/data/questions.json", import.meta.url),
       "utf8",
     ),
-  ).concat(
-    JSON.parse(
-      readFileSync(
-        new URL("../../src/data/released-content.json", import.meta.url),
-        "utf8",
-      ),
-    ).questions,
-  ) as Question[],
+  )
+    .concat(
+      JSON.parse(
+        readFileSync(
+          new URL("../../src/data/released-content.json", import.meta.url),
+          "utf8",
+        ),
+      ).questions,
+    )
+    .concat(
+      JSON.parse(
+        readFileSync(
+          new URL("../../src/data/general-1-13-content.json", import.meta.url),
+          "utf8",
+        ),
+      ).questions,
+    ) as Question[],
 };
 async function saved(page: Page) {
   return page.evaluate(async () => {
@@ -455,10 +464,10 @@ test("existing Phase 1 save automatically receives formal content without conver
     page.getByRole("button", { name: /開始正式試煉/ }),
   ).toBeVisible();
   const upgraded = await saved(page);
-  expect(upgraded.content.version).toBe("0.2.0");
+  expect(upgraded.content.version).toBe("0.3.0");
   expect(
     upgraded.content.questions.filter((q: Question) => q.mode === "formal"),
-  ).toHaveLength(63);
+  ).toHaveLength(100);
   expect(upgraded.progress.demo).toEqual(state.progress.demo);
   expect(upgraded.progress.formal).toEqual({});
 });
@@ -575,4 +584,36 @@ test("legal hierarchy selects only article 217 and shows a persistent scope summ
         ),
     ),
   ).toBe(true);
+});
+
+test("new general provisions batch is selectable, answers correctly, and works offline", async ({
+  page,
+  context,
+}) => {
+  await page.goto("./");
+  await page.getByRole("button", { name: "試煉", exact: true }).click();
+  await page.getByRole("radio", { name: /民法總則/ }).check();
+  await expect
+    .poll(async () => (await saved(page)).settings.enabledChapters)
+    .toEqual(["tw.civil.general"]);
+  await expect(page.locator(".practice-selection")).toContainText("13條");
+  await page.getByRole("button", { name: /30 秒/ }).click();
+  const state = await saved(page);
+  expect(
+    state.session.queue.every(
+      (id: string) =>
+        state.content.questions.find((q: Question) => q.id === id).chapterId ===
+        "tw.civil.general",
+    ),
+  ).toBe(true);
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready;
+  });
+  await context.setOffline(true);
+  await answerCurrent(page);
+  await expect(page.locator(".answer-feedback")).toContainText("提供原文");
+  await page.screenshot({
+    path: "docs/screenshots/general-provisions-trial-iphone.png",
+  });
+  await context.setOffline(false);
 });
