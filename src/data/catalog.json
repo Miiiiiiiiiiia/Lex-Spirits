@@ -112,11 +112,63 @@
       "lawId": "tw.civil.code",
       "name": "契約效力",
       "enabled": true
+    },
+    {
+      "id": "tw.civil.multiple-parties",
+      "lawId": "tw.civil.code",
+      "name": "多數債務人及債權人",
+      "enabled": true
+    },
+    {
+      "id": "tw.civil.transfer",
+      "lawId": "tw.civil.code",
+      "name": "債之移轉",
+      "enabled": true
+    },
+    {
+      "id": "tw.civil.extinction",
+      "lawId": "tw.civil.code",
+      "name": "債之消滅／通則",
+      "enabled": true
+    },
+    {
+      "id": "tw.civil.payment",
+      "lawId": "tw.civil.code",
+      "name": "清償",
+      "enabled": true
+    },
+    {
+      "id": "tw.civil.deposit",
+      "lawId": "tw.civil.code",
+      "name": "提存",
+      "enabled": true
+    },
+    {
+      "id": "tw.civil.setoff",
+      "lawId": "tw.civil.code",
+      "name": "抵銷",
+      "enabled": true
+    },
+    {
+      "id": "tw.civil.remission",
+      "lawId": "tw.civil.code",
+      "name": "免除",
+      "enabled": true
+    },
+    {
+      "id": "tw.civil.merger",
+      "lawId": "tw.civil.code",
+      "name": "混同",
+      "enabled": true
+    },
+    {
+      "id": "tw.civil.sale",
+      "lawId": "tw.civil.code",
+      "name": "買賣",
+      "enabled": true
     }
   ],
-  "pendingScope": [
-    "民法第251條以後，待後續建立。"
-  ],
+  "pendingScope": ["民法第346條以後，待後續建立。"],
   "expansionScope": [
     "民法184–198：本批擴充目標，來源與題庫審查待完成",
     "民法213–218之1：本批擴充目標，來源與題庫審查待完成"

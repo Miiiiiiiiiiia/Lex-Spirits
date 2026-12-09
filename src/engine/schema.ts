@@ -19,6 +19,11 @@ const Source = z.object({
 const ReleaseApproval = z.union([
   z.object({
     basis: z.literal("explicit-user-instruction"),
+    instruction: z.literal("繼續新增到345條"),
+    sourceId: z.literal("source.user-provided.civil.through345.v1"),
+  }),
+  z.object({
+    basis: z.literal("explicit-user-instruction"),
     instruction: z.literal("直接加入正式題庫"),
     sourceId: z.literal("source.user-provided.civil.phase2.v1"),
   }),

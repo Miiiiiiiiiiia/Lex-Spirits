@@ -1,3 +1,4 @@
+import through345 from "./through-345-content.json";
 import through250 from "./through-250-content.json";
 import general from "./general-1-13-content.json";
 import released from "./released-content.json";
@@ -18,7 +19,7 @@ export const demoPack = validatePack({
 export const bundledPack = validatePack({
   ...demoPack,
   id: "pack.tw.civil.release",
-  version: "0.4.0",
+  version: "0.5.0",
   catalog: {
     ...catalog,
     chapters: catalog.chapters.map((c) => ({
@@ -27,13 +28,15 @@ export const bundledPack = validatePack({
         c.enabled ||
         c.id === "tw.civil.damages" ||
         c.id === "tw.civil.general" ||
-        through250.statutes.some((s) => s.chapterId === c.id),
+        through250.statutes.some((s) => s.chapterId === c.id) ||
+        through345.statutes.some((s) => s.chapterId === c.id),
     })),
   },
   statutes: [
     ...released.statutes,
     ...general.statutes,
     ...through250.statutes,
+    ...through345.statutes,
   ].map((s) => ({
     ...s,
     nodes: [
@@ -49,6 +52,7 @@ export const bundledPack = validatePack({
     ...released.knowledgePoints,
     ...general.knowledgePoints,
     ...through250.knowledgePoints,
+    ...through345.knowledgePoints,
   ],
   questions: [
     ...demoPack.questions.map((q) => ({
@@ -61,6 +65,7 @@ export const bundledPack = validatePack({
     ...released.questions,
     ...general.questions,
     ...through250.questions,
+    ...through345.questions,
   ],
 });
 export function mergePack(
