@@ -11,3 +11,5 @@ civil-phase2-user-excerpts.v1.json 保存使用者貼上民法中的本批26條�
 civil-general-1-13-user-excerpts.v1.json 保存使用者先前提供的民法第1至13條、19個項次摘錄。依最新逐條建立題目的指示產出37題；來源標示與獨立查核狀態保持分離。每題的挖空還原必須等於對應項次的完整原文，相關驗證見tests/general-batch.test.ts。
 
 第14～250條的新增部分保存於civil-through250-user-selected-excerpts.v1.json與同名sha256。上游檔civil-14-250-selected-excerpts.txt使用[[正確用語|干擾用語]]表示出題標記，標記不屬於法規原文；產生器保存去除標記後的節錄。每條選擇一個項次或款作基礎題，並非逐項款窮盡。219、228、166之1的處理見src/data/through-250-coverage.json。
+
+第251～345條接續批次保存於civil-through345-user-selected-excerpts.v1.json及SHA-256，來源標記檔civil-251-345-selected-excerpts.txt僅供出題，不是完整法規全文。每條選定一個項次或款，共95條190題；259、310、314、322等款節錄的前提於教學說明保留，不拼成法規原文。新批次依「繼續新增到345條」發布，仍無獨立官方查核或法律審查。

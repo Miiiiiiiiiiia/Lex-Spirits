@@ -1,0 +1,1723 @@
+{
+  "schemaVersion": 1,
+  "id": "source.user-provided.civil.through345.v1",
+  "provenance": "user-provided",
+  "officialVerified": false,
+  "legalReviewed": false,
+  "archiveScope": "selected-paragraph-or-item-excerpts",
+  "normalization": "使用者先前提供民法文字之選定項次／款節錄；合併排版換行，不是完整法規存檔。",
+  "reportedLawRevision": "2026-08-17",
+  "coverageNote": "每一未刪除且非提示未生效的條文至少有基礎題；不代表所有項、款與實務適用均已覆蓋。",
+  "articles": [
+    {
+      "statuteId": "tw.civil.code.art251",
+      "articleKey": "251",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art251.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "債務已為一部履行者，法院得比照債權人因一部履行所受之利益，減少違約金。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art252",
+      "articleKey": "252",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art252.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "約定之違約金額過高者，法院得減至相當之數額。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art253",
+      "articleKey": "253",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art253.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "前三條之規定，於約定違約時應為金錢以外之給付者準用之。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art254",
+      "articleKey": "254",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art254.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "契約當事人之一方遲延給付者，他方當事人得定相當期限催告其履行，如於期限內不履行時，得解除其契約。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art255",
+      "articleKey": "255",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art255.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "依契約之性質或當事人之意思表示，非於一定時期為給付不能達其契約之目的，而契約當事人之一方不按照時期給付者，他方當事人得不為前條之催告，解除其契約。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art256",
+      "articleKey": "256",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art256.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "債權人於有第二百二十六條之情形時，得解除其契約。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art257",
+      "articleKey": "257",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art257.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "解除權之行使，未定有期間者，他方當事人得定相當期限，催告解除權人於期限內確答是否解除；如逾期未受解除之通知，解除權即消滅。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art258",
+      "articleKey": "258",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art258.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "解除權之行使，應向他方當事人以意思表示為之。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art259",
+      "articleKey": "259",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art259.p1.item2.excerpt",
+          "paragraph": 1,
+          "item": "2",
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "受領之給付為金錢者，應附加自受領時起之利息償還之。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art260",
+      "articleKey": "260",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art260.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "解除權之行使，不妨礙損害賠償之請求。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art261",
+      "articleKey": "261",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art261.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "當事人因契約解除而生之相互義務，準用第二百六十四條至第二百六十七條之規定。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art262",
+      "articleKey": "262",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art262.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "有解除權人，因可歸責於自己之事由，致其所受領之給付物有毀損、滅失或其他情形不能返還者，解除權消滅；因加工或改造，將所受領之給付物變其種類者亦同。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art263",
+      "articleKey": "263",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art263.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "第二百五十八條及第二百六十條之規定，於當事人依法律之規定終止契約者準用之。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art264",
+      "articleKey": "264",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art264.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "因契約互負債務者，於他方當事人未為對待給付前，得拒絕自己之給付。但自己有先為給付之義務者，不在此限。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art265",
+      "articleKey": "265",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art265.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "當事人之一方，應向他方先為給付者，如他方之財產，於訂約後顯形減少，有難為對待給付之虞時，如他方未為對待給付或提出擔保前，得拒絕自己之給付。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art266",
+      "articleKey": "266",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art266.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "因不可歸責於雙方當事人之事由，致一方之給付全部不能者，他方免為對待給付之義務；如僅一部不能者，應按其比例減少對待給付。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art267",
+      "articleKey": "267",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art267.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "當事人之一方因可歸責於他方之事由，致不能給付者，得請求對待給付。但其因免給付義務所得之利益或應得之利益，均應由其所得請求之對待給付中扣除之。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art268",
+      "articleKey": "268",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art268.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "契約當事人之一方，約定由第三人對於他方為給付者，於第三人不為給付時，應負損害賠償責任。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art269",
+      "articleKey": "269",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art269.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "以契約訂定向第三人為給付者，要約人得請求債務人向第三人為給付，其第三人對於債務人，亦有直接請求給付之權。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art270",
+      "articleKey": "270",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art270.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "前條債務人，得以由契約所生之一切抗辯，對抗受益之第三人。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art271",
+      "articleKey": "271",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art271.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "數人負同一債務或有同一債權，而其給付可分者，除法律另有規定或契約另有訂定外，應各平均分擔或分受之；其給付本不可分而變為可分者亦同。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art272",
+      "articleKey": "272",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art272.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "數人負同一債務，明示對於債權人各負全部給付之責任者，為連帶債務。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art273",
+      "articleKey": "273",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art273.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "連帶債務之債權人，得對於債務人中之一人或數人或其全體，同時或先後請求全部或一部之給付。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art274",
+      "articleKey": "274",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art274.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "因連帶債務人中之一人為清償、代物清償、提存、抵銷或混同而債務消滅者，他債務人亦同免其責任。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art275",
+      "articleKey": "275",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art275.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "連帶債務人中之一人受確定判決，而其判決非基於該債務人之個人關係者，為他債務人之利益，亦生效力。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art276",
+      "articleKey": "276",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art276.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "債權人向連帶債務人中之一人免除債務，而無消滅全部債務之意思表示者，除該債務人應分擔之部分外，他債務人仍不免其責任。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art277",
+      "articleKey": "277",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art277.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "連帶債務人中之一人，對於債權人有債權者，他債務人以該債務人應分擔之部分為限，得主張抵銷。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art278",
+      "articleKey": "278",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art278.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "債權人對於連帶債務人中之一人有遲延時，為他債務人之利益，亦生效力。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art279",
+      "articleKey": "279",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art279.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "就連帶債務人中之一人所生之事項，除前五條規定或契約另有訂定者外，其利益或不利益，對他債務人不生效力。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art280",
+      "articleKey": "280",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art280.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "連帶債務人相互間，除法律另有規定或契約另有訂定外，應平均分擔義務。但因債務人中之一人應單獨負責之事由所致之損害及支付之費用，由該債務人負擔。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art281",
+      "articleKey": "281",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art281.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "連帶債務人中之一人，因清償、代物清償、提存、抵銷或混同，致他債務人同免責任者，得向他債務人請求償還各自分擔之部分，並自免責時起之利息。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art282",
+      "articleKey": "282",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art282.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "連帶債務人中之一人，不能償還其分擔額者，其不能償還之部分，由求償權人與他債務人按照比例分擔之。但其不能償還，係由求償權人之過失所致者，不得對於他債務人請求其分擔。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art283",
+      "articleKey": "283",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art283.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "數人依法律或法律行為，有同一債權，而各得向債務人為全部給付之請求者，為連帶債權。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art284",
+      "articleKey": "284",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art284.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "連帶債權之債務人，得向債權人中之一人，為全部之給付。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art285",
+      "articleKey": "285",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art285.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "連帶債權人中之一人為給付之請求者，為他債權人之利益，亦生效力。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art286",
+      "articleKey": "286",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art286.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "因連帶債權人中之一人，已受領清償、代物清償、或經提存、抵銷、混同而債權消滅者，他債權人之權利，亦同消滅。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art287",
+      "articleKey": "287",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art287.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "連帶債權人中之一人，受有利益之確定判決者，為他債權人之利益，亦生效力。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art288",
+      "articleKey": "288",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art288.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "連帶債權人中之一人，向債務人免除債務者，除該債權人應享有之部分外，他債權人之權利，仍不消滅。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art289",
+      "articleKey": "289",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art289.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "連帶債權人中之一人有遲延者，他債權人亦負其責任。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art290",
+      "articleKey": "290",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art290.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "就連帶債權人中之一人所生之事項，除前五條規定或契約另有訂定者外，其利益或不利益，對他債權人不生效力。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art291",
+      "articleKey": "291",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art291.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "連帶債權人相互間，除法律另有規定或契約另有訂定外，應平均分受其利益。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art292",
+      "articleKey": "292",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art292.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "數人負同一債務，而其給付不可分者，準用關於連帶債務之規定。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art293",
+      "articleKey": "293",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art293.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "數人有同一債權，而其給付不可分者，各債權人僅得請求向債權人全體為給付，債務人亦僅得向債權人全體為給付。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art294",
+      "articleKey": "294",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art294.p2.excerpt",
+          "paragraph": 2,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "前項第二款不得讓與之特約，不得以之對抗善意第三人。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art295",
+      "articleKey": "295",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art295.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "讓與債權時，該債權之擔保及其他從屬之權利，隨同移轉於受讓人。但與讓與人有不可分離之關係者，不在此限。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art296",
+      "articleKey": "296",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art296.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "讓與人應將證明債權之文件，交付受讓人，並應告以關於主張該債權所必要之一切情形。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art297",
+      "articleKey": "297",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art297.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "債權之讓與，非經讓與人或受讓人通知債務人，對於債務人不生效力。但法律另有規定者，不在此限。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art298",
+      "articleKey": "298",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art298.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "讓與人已將債權之讓與通知債務人者，縱未為讓與或讓與無效，債務人仍得以其對抗受讓人之事由，對抗讓與人。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art299",
+      "articleKey": "299",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art299.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "債務人於受通知時，所得對抗讓與人之事由，皆得以之對抗受讓人。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art300",
+      "articleKey": "300",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art300.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "第三人與債權人訂立契約承擔債務人之債務者，其債務於契約成立時，移轉於該第三人。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art301",
+      "articleKey": "301",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art301.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "第三人與債務人訂立契約承擔其債務者，非經債權人承認，對於債權人不生效力。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art302",
+      "articleKey": "302",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art302.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "前條債務人或承擔人，得定相當期限，催告債權人於該期限內確答是否承認，如逾期不為確答者，視為拒絕承認。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art303",
+      "articleKey": "303",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art303.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "債務人因其法律關係所得對抗債權人之事由，承擔人亦得以之對抗債權人。但不得以屬於債務人之債權為抵銷。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art304",
+      "articleKey": "304",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art304.p2.excerpt",
+          "paragraph": 2,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "由第三人就債權所為之擔保，除該第三人對於債務之承擔已為承認外，因債務之承擔而消滅。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art305",
+      "articleKey": "305",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art305.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "就他人之財產或營業，概括承受其資產及負債者，因對於債權人為承受之通知或公告，而生承擔債務之效力。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art306",
+      "articleKey": "306",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art306.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "營業與他營業合併，而互相承受其資產及負債者，與前條之概括承受同，其合併之新營業，對於各營業之債務，負其責任。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art307",
+      "articleKey": "307",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art307.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "債之關係消滅者，其債權之擔保及其他從屬之權利亦同時消滅。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art308",
+      "articleKey": "308",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art308.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "債之全部消滅者，債務人得請求返還或塗銷負債之字據，其僅一部消滅或負債字據上載有債權人他項權利者，債務人得請求將消滅事由，記入字據。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art309",
+      "articleKey": "309",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art309.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "依債務本旨，向債權人或其他有受領權人為清償，經其受領者，債之關係消滅。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art310",
+      "articleKey": "310",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art310.p1.item1.excerpt",
+          "paragraph": 1,
+          "item": "1",
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "經債權人承認或受領人於受領後取得其債權者，有清償之效力。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art311",
+      "articleKey": "311",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art311.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "債之清償，得由第三人為之。但當事人另有訂定或依債之性質不得由第三人清償者，不在此限。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art312",
+      "articleKey": "312",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art312.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "就債之履行有利害關係之第三人為清償者，於其清償之限度內承受債權人之權利，但不得有害於債權人之利益。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art313",
+      "articleKey": "313",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art313.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "第二百九十七條及第二百九十九條之規定，於前條之承受權利準用之。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art314",
+      "articleKey": "314",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art314.p1.item1.excerpt",
+          "paragraph": 1,
+          "item": "1",
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "以給付特定物為標的者，於訂約時，其物所在地為之。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art315",
+      "articleKey": "315",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art315.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "清償期，除法律另有規定或契約另有訂定，或得依債之性質或其他情形決定者外，債權人得隨時請求清償，債務人亦得隨時為清償。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art316",
+      "articleKey": "316",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art316.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "定有清償期者，債權人不得於期前請求清償，如無反對之意思表示時，債務人得於期前為清償。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art317",
+      "articleKey": "317",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art317.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "清償債務之費用，除法律另有規定或契約另有訂定外，由債務人負擔。但因債權人變更住所或其他行為，致增加清償費用者，其增加之費用，由債權人負擔。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art318",
+      "articleKey": "318",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art318.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "債務人無為一部清償之權利。但法院得斟酌債務人之境況，許其於無甚害於債權人利益之相當期限內，分期給付，或緩期清償。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art319",
+      "articleKey": "319",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art319.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "債權人受領他種給付以代原定之給付者，其債之關係消滅。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art320",
+      "articleKey": "320",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art320.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "因清償債務而對於債權人負擔新債務者，除當事人另有意思表示外，若新債務不履行時，其舊債務仍不消滅。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art321",
+      "articleKey": "321",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art321.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "對於一人負擔數宗債務而其給付之種類相同者，如清償人所提出之給付，不足清償全部債額時，由清償人於清償時，指定其應抵充之債務。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art322",
+      "articleKey": "322",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art322.p1.item1.excerpt",
+          "paragraph": 1,
+          "item": "1",
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "債務已屆清償期者，儘先抵充。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art323",
+      "articleKey": "323",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art323.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "清償人所提出之給付，應先抵充費用，次充利息，次充原本；其依前二條之規定抵充債務者亦同。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art324",
+      "articleKey": "324",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art324.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "清償人對於受領清償人，得請求給與受領證書。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art325",
+      "articleKey": "325",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art325.p2.excerpt",
+          "paragraph": 2,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "如債權人給與受領原本之證書者，推定其利息亦已受領。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art326",
+      "articleKey": "326",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art326.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "債權人受領遲延，或不能確知孰為債權人而難為給付者，清償人得將其給付物，為債權人提存之。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art327",
+      "articleKey": "327",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art327.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "提存應於清償地之法院提存所為之。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art328",
+      "articleKey": "328",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art328.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "提存後，給付物毀損、滅失之危險，由債權人負擔，債務人亦無須支付利息，或賠償其孳息未收取之損害。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art329",
+      "articleKey": "329",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art329.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "債權人得隨時受取提存物，如債務人之清償，係對債權人之給付而為之者，在債權人未為對待給付或提出相當擔保前，得阻止其受取提存物。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art330",
+      "articleKey": "330",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art330.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "債權人關於提存物之權利，應於提存後十年內行使之，逾期其提存物歸屬國庫。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art331",
+      "articleKey": "331",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art331.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "給付物不適於提存，或有毀損滅失之虞，或提存需費過鉅者，清償人得聲請清償地之法院拍賣，而提存其價金。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art332",
+      "articleKey": "332",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art332.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "前條給付物有市價者，該管法院得許可清償人照市價出賣，而提存其價金。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art333",
+      "articleKey": "333",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art333.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "提存拍賣及出賣之費用，由債權人負擔。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art334",
+      "articleKey": "334",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art334.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "二人互負債務，而其給付種類相同，並均屆清償期者，各得以其債務，與他方之債務，互為抵銷。但依債之性質不能抵銷或依當事人之特約不得抵銷者，不在此限。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art335",
+      "articleKey": "335",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art335.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "抵銷，應以意思表示，向他方為之。其相互間債之關係，溯及最初得為抵銷時，按照抵銷數額而消滅。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art336",
+      "articleKey": "336",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art336.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "清償地不同之債務，亦得為抵銷。但為抵銷之人，應賠償他方因抵銷而生之損害。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art337",
+      "articleKey": "337",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art337.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "債之請求權雖經時效而消滅，如在時效未完成前，其債務已適於抵銷者，亦得為抵銷。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art338",
+      "articleKey": "338",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art338.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "禁止扣押之債，其債務人不得主張抵銷。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art339",
+      "articleKey": "339",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art339.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "因故意侵權行為而負擔之債，其債務人不得主張抵銷。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art340",
+      "articleKey": "340",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art340.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "受債權扣押命令之第三債務人，於扣押後，始對其債權人取得債權者，不得以其所取得之債權與受扣押之債權為抵銷。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art341",
+      "articleKey": "341",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art341.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "約定應向第三人為給付之債務人，不得以其債務，與他方當事人對於自己之債務為抵銷。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art342",
+      "articleKey": "342",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art342.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "第三百二十一條至第三百二十三條之規定，於抵銷準用之。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art343",
+      "articleKey": "343",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art343.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "債權人向債務人表示免除其債務之意思者，債之關係消滅。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art344",
+      "articleKey": "344",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art344.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "債權與其債務同歸一人時，債之關係消滅。但其債權為他人權利之標的或法律另有規定者，不在此限。"
+        }
+      ]
+    },
+    {
+      "statuteId": "tw.civil.code.art345",
+      "articleKey": "345",
+      "reviewStatus": "pending",
+      "officialVerified": false,
+      "amendedAt": null,
+      "nodes": [
+        {
+          "id": "tw.civil.code.art345.p1.excerpt",
+          "paragraph": 1,
+          "item": null,
+          "subitem": null,
+          "segment": "excerpt",
+          "kind": "statute-transcription",
+          "text": "稱買賣者，謂當事人約定，一方移轉財產權於他方，他方支付價金之契約。"
+        }
+      ]
+    }
+  ]
+}

@@ -16,9 +16,9 @@ import {
 describe("article foundation coverage through 250", () => {
   it("accounts for every base and inserted article, with explicit exclusions", () => {
     const actual = new Set(
-      bundledPack.statutes.map(
-        (s) => String(s.number) + (s.suffix ? "-" + s.suffix : ""),
-      ),
+      bundledPack.statutes
+        .filter((s) => s.number <= 250)
+        .map((s) => String(s.number) + (s.suffix ? "-" + s.suffix : "")),
     );
     const excluded = new Set(coverage.excluded.map((e) => e.articleKey));
     expect(actual.size).toBe(264);

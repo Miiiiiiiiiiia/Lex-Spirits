@@ -32,6 +32,14 @@ const bundledPack = {
           "utf8",
         ),
       ).questions,
+    )
+    .concat(
+      JSON.parse(
+        readFileSync(
+          new URL("../../src/data/through-345-content.json", import.meta.url),
+          "utf8",
+        ),
+      ).questions,
     ) as Question[],
 };
 async function saved(page: Page) {
@@ -470,10 +478,10 @@ test("existing Phase 1 save automatically receives formal content without conver
     page.getByRole("button", { name: /開始正式試煉/ }),
   ).toBeVisible();
   const upgraded = await saved(page);
-  expect(upgraded.content.version).toBe("0.4.0");
+  expect(upgraded.content.version).toBe("0.5.0");
   expect(
     upgraded.content.questions.filter((q: Question) => q.mode === "formal"),
-  ).toHaveLength(550);
+  ).toHaveLength(740);
   expect(upgraded.progress.demo).toEqual(state.progress.demo);
   expect(upgraded.progress.formal).toEqual({});
 });
@@ -704,8 +712,8 @@ test("an ongoing unchanged 0.3 trial survives immediate addition of through-250 
   await page.reload();
   await expect(page.getByRole("button", { name: /繼續未完成/ })).toBeVisible();
   const upgraded = await saved(page);
-  expect(upgraded.content.version).toBe("0.4.0");
-  expect(upgraded.content.statutes).toHaveLength(264);
+  expect(upgraded.content.version).toBe("0.5.0");
+  expect(upgraded.content.statutes).toHaveLength(359);
   expect(upgraded.session).toEqual(state.session);
   expect(upgraded.progress).toEqual(state.progress);
   expect(upgraded.xp).toBe(state.xp);
@@ -1134,4 +1142,80 @@ test("pairing instructions guide taps, reassignment stays usable, and wrong answ
   await page.evaluate(async () => navigator.serviceWorker.ready);
   await context.setOffline(true);
   await expect(page.locator(".answer-feedback.repair")).toBeVisible();
+});
+
+test("through-345 update keeps an ongoing 0.4 save and selects sale article 345 offline", async ({
+  page,
+  context,
+}) => {
+  await page.goto("./");
+  await page.getByRole("button", { name: /開始正式試煉/ }).click();
+  await answerCurrent(page);
+  await page.getByRole("button", { name: "暫停試煉並返回家園" }).click();
+  const old = await saved(page);
+  old.content.version = "0.4.0";
+  old.content.statutes = old.content.statutes.filter(
+    (s: any) => s.number <= 250,
+  );
+  const ids = new Set(old.content.statutes.map((s: any) => s.id));
+  old.content.knowledgePoints = old.content.knowledgePoints.filter((k: any) =>
+    ids.has(k.statuteId),
+  );
+  const points = new Set(old.content.knowledgePoints.map((k: any) => k.id));
+  old.content.questions = old.content.questions.filter((q: Question) =>
+    q.knowledgePointIds.every((id) => points.has(id)),
+  );
+  old.ownedDecorations = ["decor.moon-lantern"];
+  old.equippedDecoration = "decor.moon-lantern";
+  await replaceSaved(page, old);
+  await page.reload();
+  await expect(page.getByRole("button", { name: /繼續未完成/ })).toBeVisible();
+  const updated = await saved(page);
+  expect(updated.content.version).toBe("0.5.0");
+  expect(updated.content.statutes).toHaveLength(359);
+  expect(updated.session).toEqual(old.session);
+  expect(updated.progress).toEqual(old.progress);
+  expect(updated.xp).toBe(old.xp);
+  expect(updated.crystals).toBe(old.crystals);
+  expect(updated.equippedDecoration).toBe("decor.moon-lantern");
+  await page.getByRole("button", { name: "試煉", exact: true }).click();
+  const picker = page.getByRole("region", { name: "練習章節" });
+  await expect(picker).toContainText("第1～345");
+  for (const label of [
+    "民法（科目）",
+    "民法（法規）",
+    "第二編 債",
+    "第二章 各種之債",
+    "第一節 買賣",
+    "第一款 通則",
+  ]) {
+    const summary = picker.locator("summary:visible").filter({ hasText: label });
+    await summary.click();
+  }
+  await picker
+    .getByRole("button", { name: "第345條 · 2題", exact: true })
+    .click();
+  await expect
+    .poll(async () => (await saved(page)).settings.enabledStatuteIds)
+    .toEqual(["tw.civil.code.art345"]);
+  await expect(picker.locator(".practice-selection")).toContainText(
+    "第二章 各種之債 → 第一節 買賣 → 第一款 通則 → 第345條",
+  );
+  await page.reload();
+  await page.getByRole("button", { name: "試煉", exact: true }).click();
+  await page.getByRole("button", { name: /30 秒/ }).click();
+  await page.evaluate(async () => navigator.serviceWorker.ready);
+  await page.waitForFunction(() => !!navigator.serviceWorker.controller);
+  await context.setOffline(true);
+  const q = await answerCurrent(page);
+  expect(q.id).toMatch(/^q\.civil\.345\./);
+  await expect(page.locator(".answer-feedback.correct")).toContainText(
+    "移轉財產權",
+  );
+  await expect(page.locator(".answer-feedback")).toContainText("支付價金");
+  expect(
+    (await saved(page)).session.queue.every((id: string) =>
+      id.startsWith("q.civil.345."),
+    ),
+  ).toBe(true);
 });

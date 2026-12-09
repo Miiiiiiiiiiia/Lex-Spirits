@@ -269,6 +269,90 @@
       "start": 245,
       "end": 270,
       "startSuffix": 1
+    },
+    {
+      "id": "obligations.multiple-parties",
+      "parentId": "obligations.general",
+      "label": "第四節 多數債務人及債權人",
+      "start": 271,
+      "end": 293
+    },
+    {
+      "id": "obligations.transfer",
+      "parentId": "obligations.general",
+      "label": "第五節 債之移轉",
+      "start": 294,
+      "end": 306
+    },
+    {
+      "id": "obligations.extinction",
+      "parentId": "obligations.general",
+      "label": "第六節 債之消滅",
+      "start": 307,
+      "end": 344
+    },
+    {
+      "id": "obligations.extinction.common",
+      "parentId": "obligations.extinction",
+      "label": "第一款 通則",
+      "start": 307,
+      "end": 308
+    },
+    {
+      "id": "obligations.payment",
+      "parentId": "obligations.extinction",
+      "label": "第二款 清償",
+      "start": 309,
+      "end": 325
+    },
+    {
+      "id": "obligations.deposit",
+      "parentId": "obligations.extinction",
+      "label": "第三款 提存",
+      "start": 326,
+      "end": 333
+    },
+    {
+      "id": "obligations.setoff",
+      "parentId": "obligations.extinction",
+      "label": "第四款 抵銷",
+      "start": 334,
+      "end": 342
+    },
+    {
+      "id": "obligations.remission",
+      "parentId": "obligations.extinction",
+      "label": "第五款 免除",
+      "start": 343,
+      "end": 343
+    },
+    {
+      "id": "obligations.merger",
+      "parentId": "obligations.extinction",
+      "label": "第六款 混同",
+      "start": 344,
+      "end": 344
+    },
+    {
+      "id": "obligations.kinds",
+      "parentId": "book.obligations",
+      "label": "第二章 各種之債",
+      "start": 345,
+      "end": 756
+    },
+    {
+      "id": "obligations.sale",
+      "parentId": "obligations.kinds",
+      "label": "第一節 買賣",
+      "start": 345,
+      "end": 397
+    },
+    {
+      "id": "obligations.sale.common",
+      "parentId": "obligations.sale",
+      "label": "第一款 通則",
+      "start": 345,
+      "end": 347
     }
   ]
 }

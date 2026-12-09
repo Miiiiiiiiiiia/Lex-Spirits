@@ -1,5 +1,5 @@
 import companionRules from "../src/data/companion-rewards.json";
-import rangeCoverage from "../src/data/through-250-coverage.json";
+import rangeCoverage from "../src/data/through-345-coverage.json";
 import { contentScope, getScopeCoverage } from "../src/engine/scope";
 import { readFileSync, existsSync } from "node:fs";
 import { bundledPack } from "../src/data/content";
@@ -61,15 +61,15 @@ console.log(
 
 const actualKeys = new Set(
   p.statutes
-    .filter((s) => s.lawId === "tw.civil.code" && s.number <= 250)
+    .filter((s) => s.lawId === "tw.civil.code" && s.number <= 345)
     .map((s) => String(s.number) + (s.suffix ? "-" + s.suffix : "")),
 );
 const excludedKeys = new Set(rangeCoverage.excluded.map((e) => e.articleKey));
 for (const key of rangeCoverage.expectedKeys)
   if (actualKeys.has(key) === excludedKeys.has(key))
-    throw Error(`到250條覆蓋清單不一致：${key}`);
+    throw Error(`到345條覆蓋清單不一致：${key}`);
 console.log(
-  `PASS through-250: ${actualKeys.size} playable articles; ${excludedKeys.size} separately reported exclusions; selected excerpts, not exhaustive paragraph coverage.`,
+  `PASS through-345: ${actualKeys.size} playable articles; ${excludedKeys.size} separately reported exclusions; selected excerpts, not exhaustive paragraph coverage.`,
 );
 
 if (
